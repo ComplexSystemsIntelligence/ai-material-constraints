@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>aimat.inputs &#8212; AI material constraints</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=45f35ea7" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../_static/documentation_options.js?v=8d563738"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=f281be69"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/aimat/inputs';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../../_static/new-tab.js?v=4c3773f5"></script>
+    <script async="async" data-goatcounter="https://complexsystemsintelligence.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="icon" href="../../_static/favicon.png"/>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="1.0.0" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="../../_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">AI material constraints</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../model.html">
+    Model
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../results.html">
+    Results
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../data.html">
+    Data
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../reproduce.html">
+    Reproduction
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../api.html">
+    API reference
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../citing.html">
+    Citing and acknowledgements
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/ai-material-constraints" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../model.html">
+    Model
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../results.html">
+    Results
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../data.html">
+    Data
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../reproduce.html">
+    Reproduction
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../api.html">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../citing.html">
+    Citing and acknowledgements
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/ai-material-constraints" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">aimat.inputs</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for aimat.inputs</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Builds model configurations from the curated data tables in data/model/."""</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span><span class="o">,</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.supply</span><span class="w"> </span><span class="kn">import</span> <span class="n">PotentialSupply</span><span class="p">,</span> <span class="n">CapacitySupply</span><span class="p">,</span> <span class="n">CopperCycle</span>
+
+<span class="n">T</span><span class="p">,</span> <span class="n">Y0</span><span class="p">,</span> <span class="n">LOOK</span> <span class="o">=</span> <span class="mi">84</span><span class="p">,</span> <span class="mi">2025</span><span class="p">,</span> <span class="mi">44</span>            <span class="c1"># 2025Q1..2045Q4, look-ahead quarters beyond the horizon</span>
+<span class="n">OTH</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"CDC"</span><span class="p">,</span> <span class="s2">"GRID"</span><span class="p">,</span> <span class="s2">"EV"</span><span class="p">,</span> <span class="s2">"ROE"</span><span class="p">]</span>
+
+
+<div class="viewcode-block" id="load">
+<a class="viewcode-back" href="../../api.html#aimat.inputs.load">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">load</span><span class="p">(</span><span class="n">datadir</span><span class="o">=</span><span class="s2">"data/model"</span><span class="p">):</span>
+    <span class="n">D</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">CU</span><span class="o">=</span><span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">datadir</span><span class="si">}</span><span class="s2">/cu_forward_sets.csv"</span><span class="p">),</span> <span class="n">PH</span><span class="o">=</span><span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">datadir</span><span class="si">}</span><span class="s2">/cu_price_history_rel.csv"</span><span class="p">,</span> <span class="n">index_col</span><span class="o">=</span><span class="mi">0</span><span class="p">),</span>
+             <span class="n">UL</span><span class="o">=</span><span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">datadir</span><span class="si">}</span><span class="s2">/cu_use_long.csv"</span><span class="p">,</span> <span class="n">index_col</span><span class="o">=</span><span class="mi">0</span><span class="p">),</span>
+             <span class="n">H</span><span class="o">=</span><span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">datadir</span><span class="si">}</span><span class="s2">/cu_history.csv"</span><span class="p">,</span> <span class="n">index_col</span><span class="o">=</span><span class="mi">0</span><span class="p">),</span> <span class="n">PJ</span><span class="o">=</span><span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">datadir</span><span class="si">}</span><span class="s2">/cu_projections_iea.csv"</span><span class="p">,</span> <span class="n">index_col</span><span class="o">=</span><span class="mi">0</span><span class="p">),</span>
+             <span class="n">AI</span><span class="o">=</span><span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">datadir</span><span class="si">}</span><span class="s2">/ai_annual.csv"</span><span class="p">,</span> <span class="n">index_col</span><span class="o">=</span><span class="mi">0</span><span class="p">),</span> <span class="n">MP</span><span class="o">=</span><span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">datadir</span><span class="si">}</span><span class="s2">/model_parameters.csv"</span><span class="p">,</span> <span class="n">index_col</span><span class="o">=</span><span class="mi">0</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">D</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">which</span><span class="o">=</span><span class="s2">"value"</span><span class="p">):</span>
+    <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="n">D</span><span class="p">[</span><span class="s2">"MP"</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">name</span><span class="p">,</span> <span class="n">which</span><span class="p">])</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">flow_q</span><span class="p">(</span><span class="n">years</span><span class="p">,</span> <span class="n">vals</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="n">T</span><span class="p">,</span> <span class="n">y0</span><span class="o">=</span><span class="n">Y0</span><span class="p">,</span> <span class="n">tail</span><span class="o">=</span><span class="s2">"hold"</span><span class="p">,</span> <span class="n">tail_rate</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Annual flows at given years -&gt; quarterly flows (per quarter), linear in time."""</span>
+    <span class="n">years</span><span class="p">,</span> <span class="n">vals</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">years</span><span class="p">,</span> <span class="nb">float</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">vals</span><span class="p">,</span> <span class="nb">float</span><span class="p">)</span>
+    <span class="n">tq</span> <span class="o">=</span> <span class="n">y0</span> <span class="o">+</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">n</span><span class="p">)</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">)</span> <span class="o">/</span> <span class="mf">4.0</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">interp</span><span class="p">(</span><span class="n">tq</span><span class="p">,</span> <span class="n">years</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">vals</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">tail</span> <span class="o">==</span> <span class="s2">"trend"</span><span class="p">:</span>
+        <span class="n">r</span> <span class="o">=</span> <span class="p">(</span><span class="n">vals</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">/</span> <span class="n">vals</span><span class="p">[</span><span class="o">-</span><span class="mi">2</span><span class="p">])</span> <span class="o">**</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="p">(</span><span class="n">years</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">years</span><span class="p">[</span><span class="o">-</span><span class="mi">2</span><span class="p">]))</span> <span class="k">if</span> <span class="n">tail_rate</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="mf">1.0</span> <span class="o">+</span> <span class="n">tail_rate</span>
+        <span class="n">m</span> <span class="o">=</span> <span class="n">tq</span> <span class="o">&gt;</span> <span class="n">years</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="mf">0.5</span>
+        <span class="n">out</span><span class="p">[</span><span class="n">m</span><span class="p">]</span> <span class="o">=</span> <span class="n">vals</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="n">r</span> <span class="o">**</span> <span class="p">(</span><span class="n">tq</span><span class="p">[</span><span class="n">m</span><span class="p">]</span> <span class="o">-</span> <span class="n">years</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="mf">0.5</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">out</span> <span class="o">/</span> <span class="mf">4.0</span>
+
+
+<div class="viewcode-block" id="ai_block">
+<a class="viewcode-back" href="../../api.html#aimat.inputs.ai_block">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">ai_block</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">case</span><span class="o">=</span><span class="s2">"base"</span><span class="p">,</span> <span class="n">life_yr</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">LB</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">LH</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">post_g</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">site_life</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">theta</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">growth_mult</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span>
+             <span class="n">life_actual</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">shape_H</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">delay_kind</span><span class="o">=</span><span class="s2">"fixed"</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Desired AI IT capacity (GW) and initial cohorts. The desired path is the stock implied</span>
+<span class="sd">    by the shipment path with the model's own service life, so that ample supply reproduces</span>
+<span class="sd">    the published shipments."""</span>
+    <span class="n">life_yr</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"hw_life_yr"</span><span class="p">)</span> <span class="k">if</span> <span class="n">life_yr</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">life_yr</span>
+    <span class="n">LB</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"LB_q"</span><span class="p">))</span> <span class="k">if</span> <span class="n">LB</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="nb">int</span><span class="p">(</span><span class="n">LB</span><span class="p">)</span>
+    <span class="n">LH</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"LH_q"</span><span class="p">))</span> <span class="k">if</span> <span class="n">LH</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="nb">int</span><span class="p">(</span><span class="n">LH</span><span class="p">)</span>
+    <span class="n">post_g</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"post2035_growth"</span><span class="p">)</span> <span class="k">if</span> <span class="n">post_g</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">post_g</span>
+    <span class="n">site_life</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"site_life_yr"</span><span class="p">)</span> <span class="k">if</span> <span class="n">site_life</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">site_life</span>
+    <span class="n">A</span> <span class="o">=</span> <span class="n">D</span><span class="p">[</span><span class="s2">"AI"</span><span class="p">]</span>
+    <span class="n">ship</span> <span class="o">=</span> <span class="n">A</span><span class="p">[</span><span class="s2">"ship_base"</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="mi">2015</span><span class="p">:</span><span class="mi">2035</span><span class="p">]</span>
+    <span class="n">yrs</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">2015</span><span class="p">,</span> <span class="n">Y0</span> <span class="o">+</span> <span class="p">(</span><span class="n">T</span> <span class="o">+</span> <span class="n">LOOK</span><span class="p">)</span> <span class="o">//</span> <span class="mi">4</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">ship</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span> <span class="k">for</span> <span class="n">y</span> <span class="ow">in</span> <span class="n">yrs</span><span class="p">],</span> <span class="nb">float</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">s</span><span class="p">)):</span>
+        <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">isnan</span><span class="p">(</span><span class="n">s</span><span class="p">[</span><span class="n">i</span><span class="p">]):</span>
+            <span class="n">s</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">s</span><span class="p">[</span><span class="n">i</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">+</span> <span class="n">post_g</span><span class="p">)</span>
+    <span class="n">q</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">repeat</span><span class="p">(</span><span class="n">s</span> <span class="o">/</span> <span class="mf">4.0</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>                                   <span class="c1"># GW IT per quarter from 2015Q1</span>
+    <span class="n">Lq</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">round</span><span class="p">(</span><span class="n">life_yr</span> <span class="o">*</span> <span class="mi">4</span><span class="p">))</span>
+    <span class="n">cs</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">([[</span><span class="mf">0.0</span><span class="p">],</span> <span class="n">np</span><span class="o">.</span><span class="n">cumsum</span><span class="p">(</span><span class="n">q</span><span class="p">)])</span>
+    <span class="n">Cb</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">cs</span><span class="p">[</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">cs</span><span class="p">[</span><span class="nb">max</span><span class="p">(</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span> <span class="o">-</span> <span class="n">Lq</span><span class="p">,</span> <span class="mi">0</span><span class="p">)]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">q</span><span class="p">))])</span>   <span class="c1"># stock at end of quarter i</span>
+    <span class="n">h</span> <span class="o">=</span> <span class="p">(</span><span class="n">Y0</span> <span class="o">-</span> <span class="mi">2015</span><span class="p">)</span> <span class="o">*</span> <span class="mi">4</span>
+    <span class="n">C25</span> <span class="o">=</span> <span class="n">Cb</span><span class="p">[</span><span class="n">h</span> <span class="o">+</span> <span class="mi">3</span><span class="p">]</span>
+    <span class="c1"># scenario cases: scale the increments over end-2025 by the ratio of electricity increments</span>
+    <span class="n">r</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">q</span><span class="p">))</span>
+    <span class="k">if</span> <span class="n">case</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"liftoff"</span><span class="p">,</span> <span class="s2">"headwinds"</span><span class="p">,</span> <span class="s2">"higheff"</span><span class="p">):</span>
+        <span class="n">base</span><span class="p">,</span> <span class="n">cse</span> <span class="o">=</span> <span class="n">A</span><span class="p">[</span><span class="s2">"twh_base"</span><span class="p">],</span> <span class="n">A</span><span class="p">[</span><span class="sa">f</span><span class="s2">"twh_</span><span class="si">{</span><span class="n">case</span><span class="si">}</span><span class="s2">"</span><span class="p">]</span>
+        <span class="n">yy</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">2036</span><span class="p">)</span>
+        <span class="n">ratio</span> <span class="o">=</span> <span class="p">(</span><span class="n">cse</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">yy</span><span class="p">]</span><span class="o">.</span><span class="n">values</span> <span class="o">-</span> <span class="n">base</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="mi">2025</span><span class="p">])</span> <span class="o">/</span> <span class="p">(</span><span class="n">base</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">yy</span><span class="p">]</span><span class="o">.</span><span class="n">values</span> <span class="o">-</span> <span class="n">base</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="mi">2025</span><span class="p">])</span>
+        <span class="n">tq</span> <span class="o">=</span> <span class="mi">2015</span> <span class="o">+</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">q</span><span class="p">))</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="mf">4.0</span>
+        <span class="n">r</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">interp</span><span class="p">(</span><span class="n">tq</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">([[</span><span class="mf">2026.0</span><span class="p">],</span> <span class="n">yy</span> <span class="o">+</span> <span class="mf">1.0</span><span class="p">]),</span> <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">([[</span><span class="mf">1.0</span><span class="p">],</span> <span class="n">ratio</span><span class="p">]))</span>
+    <span class="n">C</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">q</span><span class="p">))</span> <span class="o">&gt;</span> <span class="n">h</span> <span class="o">+</span> <span class="mi">3</span><span class="p">,</span> <span class="n">C25</span> <span class="o">+</span> <span class="p">(</span><span class="n">Cb</span> <span class="o">-</span> <span class="n">C25</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">+</span> <span class="n">growth_mult</span> <span class="o">*</span> <span class="p">(</span><span class="n">r</span> <span class="o">-</span> <span class="mf">1.0</span><span class="p">))</span> <span class="k">if</span> <span class="n">case</span> <span class="o">!=</span> <span class="s2">"base"</span> <span class="k">else</span> <span class="n">C25</span> <span class="o">+</span> <span class="p">(</span><span class="n">Cb</span> <span class="o">-</span> <span class="n">C25</span><span class="p">)</span> <span class="o">*</span> <span class="n">growth_mult</span><span class="p">,</span> <span class="n">Cb</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">case</span> <span class="o">==</span> <span class="s2">"stall"</span><span class="p">:</span>
+        <span class="n">i30</span> <span class="o">=</span> <span class="n">h</span> <span class="o">+</span> <span class="p">(</span><span class="mi">2030</span> <span class="o">-</span> <span class="n">Y0</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">*</span> <span class="mi">4</span> <span class="o">-</span> <span class="mi">1</span>
+        <span class="n">C</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">q</span><span class="p">))</span> <span class="o">&gt;</span> <span class="n">i30</span><span class="p">,</span> <span class="n">Cb</span><span class="p">[</span><span class="n">i30</span><span class="p">],</span> <span class="n">Cb</span><span class="p">)</span>
+    <span class="n">hist_H</span> <span class="o">=</span> <span class="n">q</span><span class="p">[:</span><span class="n">h</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="n">inc</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">Cb</span><span class="p">[:</span> <span class="n">h</span> <span class="o">+</span> <span class="mi">1</span><span class="p">],</span> <span class="n">prepend</span><span class="o">=</span><span class="mf">0.0</span><span class="p">)</span>
+    <span class="n">hist_B</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">inc</span><span class="p">[:</span><span class="n">h</span><span class="p">],</span> <span class="mf">0.0</span><span class="p">)</span>
+    <span class="n">hist_B</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">+=</span> <span class="n">Cb</span><span class="p">[</span><span class="n">h</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">hist_B</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>                      <span class="c1"># site stock equals hardware stock at the start</span>
+    <span class="n">base_nb</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">Cb</span><span class="p">,</span> <span class="n">prepend</span><span class="o">=</span><span class="n">Cb</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span> <span class="mf">0.0</span><span class="p">)[</span><span class="n">h</span><span class="p">:]</span>   <span class="c1"># base-case net site additions per quarter</span>
+    <span class="n">base_nh</span> <span class="o">=</span> <span class="n">q</span><span class="p">[</span><span class="n">h</span><span class="p">:]</span>
+    <span class="c1"># shipments and net additions implied by the desired path of this case (equal to the base values in the Base Case)</span>
+    <span class="n">ship</span> <span class="o">=</span> <span class="n">q</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">h</span> <span class="o">+</span> <span class="mi">4</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">q</span><span class="p">)):</span>
+        <span class="n">ship</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">C</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">-</span> <span class="n">C</span><span class="p">[</span><span class="n">i</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="p">(</span><span class="n">ship</span><span class="p">[</span><span class="n">i</span> <span class="o">-</span> <span class="n">Lq</span><span class="p">]</span> <span class="k">if</span> <span class="n">i</span> <span class="o">-</span> <span class="n">Lq</span> <span class="o">&gt;=</span> <span class="mi">0</span> <span class="k">else</span> <span class="mf">0.0</span><span class="p">),</span> <span class="mf">0.0</span><span class="p">)</span>
+    <span class="n">case_nb</span><span class="p">,</span> <span class="n">case_nh</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">C</span><span class="p">,</span> <span class="n">prepend</span><span class="o">=</span><span class="n">C</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span> <span class="mf">0.0</span><span class="p">)[</span><span class="n">h</span><span class="p">:],</span> <span class="n">ship</span><span class="p">[</span><span class="n">h</span><span class="p">:]</span>
+    <span class="n">ai</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">Cstar</span><span class="o">=</span><span class="n">C</span><span class="p">[</span><span class="n">h</span><span class="p">:],</span> <span class="n">LB_q</span><span class="o">=</span><span class="n">LB</span><span class="p">,</span> <span class="n">LH_q</span><span class="o">=</span><span class="n">LH</span><span class="p">,</span> <span class="n">life_B_q</span><span class="o">=</span><span class="n">site_life</span> <span class="o">*</span> <span class="mf">4.0</span><span class="p">,</span> <span class="n">shape_B</span><span class="o">=</span><span class="mf">4.0</span><span class="p">,</span> <span class="n">life_H_q</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">Lq</span><span class="p">),</span> <span class="n">shape_H</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+              <span class="n">hist_B</span><span class="o">=</span><span class="n">hist_B</span><span class="p">,</span> <span class="n">hist_H</span><span class="o">=</span><span class="n">hist_H</span><span class="p">,</span> <span class="n">theta</span><span class="o">=</span><span class="n">theta</span><span class="p">,</span> <span class="n">wip_B</span><span class="o">=</span><span class="n">base_nb</span><span class="p">[:</span><span class="n">LB</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">(),</span> <span class="n">wip_H</span><span class="o">=</span><span class="n">base_nh</span><span class="p">[:</span><span class="n">LH</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">(),</span> <span class="n">look_q</span><span class="o">=</span><span class="n">LOOK</span> <span class="o">-</span> <span class="mi">4</span><span class="p">,</span> <span class="n">delay_kind</span><span class="o">=</span><span class="n">delay_kind</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">life_actual</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>          <span class="c1"># hardware kept in service longer than the life behind the desired path (life extension, reuse)</span>
+        <span class="n">ai</span><span class="p">[</span><span class="s2">"life_H_q"</span><span class="p">]</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">round</span><span class="p">(</span><span class="n">life_actual</span> <span class="o">*</span> <span class="mi">4</span><span class="p">))</span>
+    <span class="k">if</span> <span class="n">shape_H</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">ai</span><span class="p">[</span><span class="s2">"shape_H"</span><span class="p">]</span> <span class="o">=</span> <span class="n">shape_H</span>
+    <span class="k">return</span> <span class="n">ai</span><span class="p">,</span> <span class="nb">dict</span><span class="p">(</span><span class="n">base_nb</span><span class="o">=</span><span class="n">base_nb</span><span class="p">,</span> <span class="n">base_nh</span><span class="o">=</span><span class="n">base_nh</span><span class="p">,</span> <span class="n">Cbase</span><span class="o">=</span><span class="n">Cb</span><span class="p">[</span><span class="n">h</span><span class="p">:],</span> <span class="n">case_nb</span><span class="o">=</span><span class="n">case_nb</span><span class="p">,</span> <span class="n">case_nh</span><span class="o">=</span><span class="n">case_nh</span><span class="p">)</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">competing_cu</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">aux</span><span class="p">,</span> <span class="n">scen</span><span class="o">=</span><span class="s2">"steps"</span><span class="p">,</span> <span class="n">bom</span><span class="o">=</span><span class="s2">"central"</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Requested refined copper of competing uses (kt per quarter), net of the data-centre</span>
+<span class="sd">    copper that the IEA totals already contain (subtracted once, at central intensities)."""</span>
+    <span class="n">PJ</span><span class="p">,</span> <span class="n">A</span> <span class="o">=</span> <span class="n">D</span><span class="p">[</span><span class="s2">"PJ"</span><span class="p">],</span> <span class="n">D</span><span class="p">[</span><span class="s2">"AI"</span><span class="p">]</span>
+    <span class="n">yrs</span> <span class="o">=</span> <span class="n">PJ</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">values</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="n">flow_q</span><span class="p">(</span><span class="n">yrs</span><span class="p">,</span> <span class="n">PJ</span><span class="p">[</span><span class="sa">f</span><span class="s2">"grid_</span><span class="si">{</span><span class="n">scen</span><span class="si">}</span><span class="s2">"</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">);</span> <span class="n">e</span> <span class="o">=</span> <span class="n">flow_q</span><span class="p">(</span><span class="n">yrs</span><span class="p">,</span> <span class="n">PJ</span><span class="p">[</span><span class="sa">f</span><span class="s2">"ev_</span><span class="si">{</span><span class="n">scen</span><span class="si">}</span><span class="s2">"</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">);</span> <span class="n">o</span> <span class="o">=</span> <span class="n">flow_q</span><span class="p">(</span><span class="n">yrs</span><span class="p">,</span> <span class="n">PJ</span><span class="p">[</span><span class="sa">f</span><span class="s2">"roe_</span><span class="si">{</span><span class="n">scen</span><span class="si">}</span><span class="s2">"</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">)</span>
+    <span class="n">cH</span><span class="p">,</span> <span class="n">cB</span><span class="p">,</span> <span class="n">cG</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"cu_H"</span><span class="p">),</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"cu_B"</span><span class="p">),</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"cu_G"</span><span class="p">)</span>
+    <span class="n">conv</span> <span class="o">=</span> <span class="n">A</span><span class="p">[</span><span class="s2">"conv_add_mw"</span><span class="p">]</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span>
+    <span class="n">conv_q</span> <span class="o">=</span> <span class="n">flow_q</span><span class="p">(</span><span class="n">conv</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">conv</span><span class="o">.</span><span class="n">values</span> <span class="o">/</span> <span class="mf">1000.0</span><span class="p">)</span>                     <span class="c1"># GW IT per quarter</span>
+    <span class="n">cdc</span> <span class="o">=</span> <span class="n">conv_q</span> <span class="o">*</span> <span class="p">(</span><span class="n">cH</span> <span class="o">+</span> <span class="n">cB</span><span class="p">)</span> <span class="o">*</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"conv_cu_factor"</span><span class="p">)</span>
+    <span class="n">nb</span><span class="p">,</span> <span class="n">nh</span> <span class="o">=</span> <span class="n">aux</span><span class="p">[</span><span class="s2">"base_nb"</span><span class="p">][:</span><span class="n">T</span><span class="p">],</span> <span class="n">aux</span><span class="p">[</span><span class="s2">"base_nh"</span><span class="p">][:</span><span class="n">T</span><span class="p">]</span>
+    <span class="n">roe</span> <span class="o">=</span> <span class="n">o</span> <span class="o">-</span> <span class="p">(</span><span class="n">cB</span> <span class="o">*</span> <span class="n">nb</span> <span class="o">+</span> <span class="n">cH</span> <span class="o">*</span> <span class="n">nh</span><span class="p">)</span> <span class="o">-</span> <span class="n">cdc</span>
+    <span class="n">grid</span> <span class="o">=</span> <span class="n">g</span> <span class="o">-</span> <span class="n">cG</span> <span class="o">*</span> <span class="n">nb</span>
+    <span class="k">assert</span> <span class="n">roe</span><span class="o">.</span><span class="n">min</span><span class="p">()</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">grid</span><span class="o">.</span><span class="n">min</span><span class="p">()</span> <span class="o">&gt;</span> <span class="mi">0</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">vstack</span><span class="p">([</span><span class="n">cdc</span><span class="p">,</span> <span class="n">grid</span><span class="p">,</span> <span class="n">e</span><span class="p">,</span> <span class="n">roe</span><span class="p">])</span>
+
+
+<div class="viewcode-block" id="cu_potential">
+<a class="viewcode-back" href="../../api.html#aimat.inputs.cu_potential">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">cu_potential</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">sec_growth</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">mined_tail</span><span class="o">=</span><span class="s2">"trend"</span><span class="p">,</span> <span class="n">mined_mult</span><span class="o">=</span><span class="mf">1.0</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Exogenous refined-copper potential (kt per quarter): IEA base-case mined supply times the</span>
+<span class="sd">    primary yield plus secondary refined output on its measured trend, capped by refining."""</span>
+    <span class="n">PJ</span><span class="p">,</span> <span class="n">H</span> <span class="o">=</span> <span class="n">D</span><span class="p">[</span><span class="s2">"PJ"</span><span class="p">],</span> <span class="n">D</span><span class="p">[</span><span class="s2">"H"</span><span class="p">]</span>
+    <span class="n">m</span> <span class="o">=</span> <span class="n">PJ</span><span class="p">[</span><span class="s2">"mining_world_base"</span><span class="p">]</span><span class="o">.</span><span class="n">dropna</span><span class="p">();</span> <span class="n">rf</span> <span class="o">=</span> <span class="n">PJ</span><span class="p">[</span><span class="s2">"refining_world_base"</span><span class="p">]</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span>
+    <span class="n">mined</span> <span class="o">=</span> <span class="n">flow_q</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">tail</span><span class="o">=</span><span class="n">mined_tail</span><span class="p">)</span> <span class="o">*</span> <span class="n">mined_mult</span>
+    <span class="n">refcap</span> <span class="o">=</span> <span class="n">flow_q</span><span class="p">(</span><span class="n">rf</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">rf</span><span class="o">.</span><span class="n">values</span><span class="p">)</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"sec_growth"</span><span class="p">)</span> <span class="k">if</span> <span class="n">sec_growth</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">sec_growth</span>
+    <span class="n">tq</span> <span class="o">=</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">T</span><span class="p">)</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">)</span> <span class="o">/</span> <span class="mf">4.0</span>
+    <span class="n">sec</span> <span class="o">=</span> <span class="n">H</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="mi">2025</span><span class="p">,</span> <span class="s2">"ref_secondary"</span><span class="p">]</span> <span class="o">/</span> <span class="mf">4.0</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">+</span> <span class="n">g</span><span class="p">)</span> <span class="o">**</span> <span class="p">(</span><span class="n">tq</span> <span class="o">-</span> <span class="mf">0.5</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">minimum</span><span class="p">(</span><span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"prim_yield"</span><span class="p">)</span> <span class="o">*</span> <span class="n">mined</span> <span class="o">+</span> <span class="n">sec</span><span class="p">,</span> <span class="n">refcap</span><span class="p">),</span> <span class="nb">dict</span><span class="p">(</span><span class="n">mined</span><span class="o">=</span><span class="n">mined</span><span class="p">,</span> <span class="n">sec</span><span class="o">=</span><span class="n">sec</span><span class="p">,</span> <span class="n">refcap</span><span class="o">=</span><span class="n">refcap</span><span class="p">)</span></div>
+
+
+
+<span class="n">BOM</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"low"</span><span class="p">:</span> <span class="s2">"low"</span><span class="p">,</span> <span class="s2">"central"</span><span class="p">:</span> <span class="s2">"value"</span><span class="p">,</span> <span class="s2">"high"</span><span class="p">:</span> <span class="s2">"high"</span><span class="p">}</span>
+<span class="n">GROUPS</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"building"</span><span class="p">,</span> <span class="s2">"consumer"</span><span class="p">,</span> <span class="s2">"transport"</span><span class="p">,</span> <span class="s2">"infrastructure"</span><span class="p">,</span> <span class="s2">"industrial"</span><span class="p">,</span> <span class="s2">"other"</span><span class="p">)</span>
+
+
+<span class="n">WORLDS</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"announced_strong"</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">cset</span><span class="o">=</span><span class="s2">"strong"</span><span class="p">,</span> <span class="n">replenish</span><span class="o">=</span><span class="mf">0.0</span><span class="p">),</span>      <span class="c1"># announced projects only, literature elasticities</span>
+          <span class="s2">"replenish_weak"</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">cset</span><span class="o">=</span><span class="s2">"calibrated"</span><span class="p">,</span> <span class="n">replenish</span><span class="o">=</span><span class="mf">1.0</span><span class="p">),</span>    <span class="c1"># historical autonomous growth continues, calibrated elasticities</span>
+          <span class="s2">"announced_weak"</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">cset</span><span class="o">=</span><span class="s2">"calibrated"</span><span class="p">,</span> <span class="n">replenish</span><span class="o">=</span><span class="mf">0.0</span><span class="p">)}</span>    <span class="c1"># stress: announced projects only, calibrated elasticities</span>
+
+
+<div class="viewcode-block" id="cu_cycle">
+<a class="viewcode-back" href="../../api.html#aimat.inputs.cu_cycle">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">cu_cycle</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">cset</span><span class="o">=</span><span class="s2">"calibrated"</span><span class="p">,</span> <span class="n">over</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">mined_tail</span><span class="o">=</span><span class="s2">"trend"</span><span class="p">,</span> <span class="n">mined_mult</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">outage</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">replenish</span><span class="o">=</span><span class="mf">0.0</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Price-responsive copper cycle for 2025-2045 with in-use cohorts initialised from 1900-2024."""</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="n">D</span><span class="p">[</span><span class="s2">"CU"</span><span class="p">][</span><span class="n">D</span><span class="p">[</span><span class="s2">"CU"</span><span class="p">][</span><span class="s2">"set"</span><span class="p">]</span> <span class="o">==</span> <span class="n">cset</span><span class="p">]</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">"param"</span><span class="p">)[</span><span class="s2">"value"</span><span class="p">]</span><span class="o">.</span><span class="n">to_dict</span><span class="p">()</span>
+    <span class="n">c</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">over</span> <span class="ow">or</span> <span class="p">{})</span>
+    <span class="n">PJ</span> <span class="o">=</span> <span class="n">D</span><span class="p">[</span><span class="s2">"PJ"</span><span class="p">];</span> <span class="n">m</span> <span class="o">=</span> <span class="n">PJ</span><span class="p">[</span><span class="s2">"mining_world_base"</span><span class="p">]</span><span class="o">.</span><span class="n">dropna</span><span class="p">();</span> <span class="n">rf</span> <span class="o">=</span> <span class="n">PJ</span><span class="p">[</span><span class="s2">"refining_world_base"</span><span class="p">]</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span>
+    <span class="n">M</span> <span class="o">=</span> <span class="n">flow_q</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">tail</span><span class="o">=</span><span class="n">mined_tail</span><span class="p">)</span>
+    <span class="n">trend</span> <span class="o">=</span> <span class="n">M</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"replenish_rate"</span><span class="p">)</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">T</span><span class="p">)</span> <span class="o">/</span> <span class="mf">4.0</span><span class="p">)</span>
+    <span class="n">M</span> <span class="o">=</span> <span class="p">(</span><span class="n">M</span> <span class="o">+</span> <span class="n">replenish</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">trend</span> <span class="o">-</span> <span class="n">M</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">))</span> <span class="o">*</span> <span class="n">mined_mult</span>
+    <span class="k">if</span> <span class="n">outage</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">M</span> <span class="o">=</span> <span class="n">M</span> <span class="o">*</span> <span class="n">outage</span>
+    <span class="n">ph</span> <span class="o">=</span> <span class="n">D</span><span class="p">[</span><span class="s2">"PH"</span><span class="p">]</span>
+    <span class="c1"># announced refineries to 2030; a refinery takes about five years to build, so later capacity follows throughput</span>
+    <span class="n">K</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">T</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">24</span><span class="p">,</span> <span class="n">flow_q</span><span class="p">(</span><span class="n">rf</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">rf</span><span class="o">.</span><span class="n">values</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">inf</span><span class="p">)</span>
+    <span class="n">p</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">M_exo</span><span class="o">=</span><span class="n">M</span><span class="p">,</span> <span class="n">u_ref</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">K_ref</span><span class="o">=</span><span class="n">K</span><span class="p">,</span> <span class="n">rho_sec</span><span class="o">=</span><span class="n">c</span><span class="p">[</span><span class="s2">"rho_sec"</span><span class="p">],</span> <span class="n">eps_chi</span><span class="o">=</span><span class="n">c</span><span class="p">[</span><span class="s2">"eps_chi"</span><span class="p">],</span> <span class="n">eps_K</span><span class="o">=</span><span class="n">c</span><span class="p">[</span><span class="s2">"eps_K"</span><span class="p">],</span> <span class="n">eps_u</span><span class="o">=</span><span class="n">c</span><span class="p">[</span><span class="s2">"eps_u"</span><span class="p">],</span>
+             <span class="n">tau_d_q</span><span class="o">=</span><span class="n">c</span><span class="p">[</span><span class="s2">"tau_d_q"</span><span class="p">],</span> <span class="n">tau_brown_q</span><span class="o">=</span><span class="n">c</span><span class="p">[</span><span class="s2">"tau_brown_q"</span><span class="p">],</span> <span class="n">tau_green_q</span><span class="o">=</span><span class="n">c</span><span class="p">[</span><span class="s2">"tau_green_q"</span><span class="p">],</span> <span class="n">share_brown</span><span class="o">=</span><span class="n">c</span><span class="p">[</span><span class="s2">"share_brown"</span><span class="p">],</span> <span class="n">prim_yield</span><span class="o">=</span><span class="n">c</span><span class="p">[</span><span class="s2">"prim_yield"</span><span class="p">],</span>
+             <span class="n">closure</span><span class="o">=</span><span class="n">c</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"closure"</span><span class="p">,</span> <span class="s2">"level"</span><span class="p">),</span> <span class="n">price_A</span><span class="o">=</span><span class="n">c</span><span class="p">[</span><span class="s2">"price_A"</span><span class="p">],</span> <span class="n">price_b</span><span class="o">=</span><span class="n">c</span><span class="p">[</span><span class="s2">"price_b"</span><span class="p">],</span> <span class="n">tau_P_q</span><span class="o">=</span><span class="n">c</span><span class="p">[</span><span class="s2">"tau_P_q"</span><span class="p">],</span> <span class="n">beta</span><span class="o">=</span><span class="n">c</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"beta"</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">),</span> <span class="n">cov_star</span><span class="o">=</span><span class="n">c</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"cov_star"</span><span class="p">,</span> <span class="mf">0.3</span><span class="p">),</span>
+             <span class="n">P0</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">ph</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="mi">2024</span><span class="p">,</span> <span class="s2">"p_rel"</span><span class="p">]),</span> <span class="n">Pd0</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">ph</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="mi">2024</span><span class="p">,</span> <span class="s2">"pd_rel"</span><span class="p">]),</span> <span class="n">lnP_hist</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">repeat</span><span class="p">(</span><span class="n">ph</span><span class="o">.</span><span class="n">loc</span><span class="p">[:</span><span class="mi">2024</span><span class="p">,</span> <span class="s2">"p_rel"</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="mi">4</span><span class="p">)),</span> <span class="n">u_max</span><span class="o">=</span><span class="mf">1.25</span><span class="p">,</span>
+             <span class="n">rho_max</span><span class="o">=</span><span class="n">c</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"rho_max"</span><span class="p">,</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"rho_max"</span><span class="p">)))</span>
+    <span class="n">sup</span> <span class="o">=</span> <span class="n">CopperCycle</span><span class="p">(</span><span class="n">T</span><span class="p">,</span> <span class="n">p</span><span class="p">)</span>
+    <span class="n">hq</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">repeat</span><span class="p">(</span><span class="n">D</span><span class="p">[</span><span class="s2">"UL"</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[:</span><span class="mi">2024</span><span class="p">,</span> <span class="s2">"use_kt"</span><span class="p">]</span><span class="o">.</span><span class="n">values</span> <span class="o">/</span> <span class="mf">4.0</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
+    <span class="n">hist</span><span class="p">,</span> <span class="n">life</span><span class="p">,</span> <span class="n">shape</span> <span class="o">=</span> <span class="p">{},</span> <span class="p">{},</span> <span class="p">{}</span>
+    <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="n">GROUPS</span><span class="p">:</span>
+        <span class="n">hist</span><span class="p">[</span><span class="n">g</span><span class="p">]</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"share_</span><span class="si">{</span><span class="n">g</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span> <span class="o">*</span> <span class="n">hq</span><span class="p">;</span> <span class="n">life</span><span class="p">[</span><span class="n">g</span><span class="p">]</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"life_</span><span class="si">{</span><span class="n">g</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span> <span class="o">*</span> <span class="mf">4.0</span><span class="p">;</span> <span class="n">shape</span><span class="p">[</span><span class="n">g</span><span class="p">]</span> <span class="o">=</span> <span class="mf">3.0</span>
+    <span class="n">z</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">hq</span><span class="p">))</span>
+    <span class="n">hist</span><span class="p">[</span><span class="s2">"ai_hw"</span><span class="p">],</span> <span class="n">life</span><span class="p">[</span><span class="s2">"ai_hw"</span><span class="p">],</span> <span class="n">shape</span><span class="p">[</span><span class="s2">"ai_hw"</span><span class="p">]</span> <span class="o">=</span> <span class="n">z</span><span class="o">.</span><span class="n">copy</span><span class="p">(),</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"hw_life_yr"</span><span class="p">)</span> <span class="o">*</span> <span class="mf">4.0</span><span class="p">,</span> <span class="mf">6.0</span>
+    <span class="n">hist</span><span class="p">[</span><span class="s2">"ai_site"</span><span class="p">],</span> <span class="n">life</span><span class="p">[</span><span class="s2">"ai_site"</span><span class="p">],</span> <span class="n">shape</span><span class="p">[</span><span class="s2">"ai_site"</span><span class="p">]</span> <span class="o">=</span> <span class="n">z</span><span class="o">.</span><span class="n">copy</span><span class="p">(),</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"site_life_yr"</span><span class="p">)</span> <span class="o">*</span> <span class="mf">4.0</span><span class="p">,</span> <span class="mf">4.0</span>
+    <span class="n">roe</span> <span class="o">=</span> <span class="p">{</span><span class="n">g</span><span class="p">:</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"share_</span><span class="si">{</span><span class="n">g</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span> <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"building"</span><span class="p">,</span> <span class="s2">"consumer"</span><span class="p">,</span> <span class="s2">"industrial"</span><span class="p">,</span> <span class="s2">"other"</span><span class="p">)}</span>
+    <span class="n">roe</span><span class="p">[</span><span class="s2">"transport"</span><span class="p">]</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"share_transport"</span><span class="p">)</span> <span class="o">-</span> <span class="mf">0.03</span>          <span class="c1"># electric vehicles are a separate stream</span>
+    <span class="n">tot</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">roe</span><span class="o">.</span><span class="n">values</span><span class="p">())</span>
+    <span class="c1"># copper in AI hardware and sites leaves use with the asset vintage that holds it (same life as the asset, counted from commissioning);</span>
+    <span class="c1"># the grid attribution and the transformers follow the lifetime of infrastructure. The AI hardware installed before 2025 is part of</span>
+    <span class="c1"># the historical end-use stock and is not tracked separately.</span>
+    <span class="n">smap</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"AI_H"</span><span class="p">:</span> <span class="p">[(</span><span class="s2">"ai_hw"</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)],</span> <span class="s2">"AI_B"</span><span class="p">:</span> <span class="p">[(</span><span class="s2">"ai_site"</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)],</span> <span class="s2">"AI_G"</span><span class="p">:</span> <span class="p">[(</span><span class="s2">"infrastructure"</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)],</span> <span class="s2">"CDC"</span><span class="p">:</span> <span class="p">[(</span><span class="s2">"infrastructure"</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)],</span> <span class="s2">"GRID"</span><span class="p">:</span> <span class="p">[(</span><span class="s2">"infrastructure"</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)],</span>
+            <span class="s2">"EV"</span><span class="p">:</span> <span class="p">[(</span><span class="s2">"transport"</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)],</span> <span class="s2">"ROE"</span><span class="p">:</span> <span class="p">[(</span><span class="n">g</span><span class="p">,</span> <span class="n">v</span> <span class="o">/</span> <span class="n">tot</span><span class="p">)</span> <span class="k">for</span> <span class="n">g</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">roe</span><span class="o">.</span><span class="n">items</span><span class="p">()]}</span>
+    <span class="k">return</span> <span class="n">sup</span><span class="p">,</span> <span class="nb">dict</span><span class="p">(</span><span class="n">hist</span><span class="o">=</span><span class="n">hist</span><span class="p">,</span> <span class="n">life_q</span><span class="o">=</span><span class="n">life</span><span class="p">,</span> <span class="n">shape</span><span class="o">=</span><span class="n">shape</span><span class="p">,</span> <span class="nb">map</span><span class="o">=</span><span class="n">smap</span><span class="p">,</span> <span class="n">follow_asset</span><span class="o">=</span><span class="p">{</span><span class="s2">"ai_hw"</span><span class="p">:</span> <span class="s2">"H"</span><span class="p">,</span> <span class="s2">"ai_site"</span><span class="p">:</span> <span class="s2">"B"</span><span class="p">}),</span> <span class="n">c</span></div>
+
+
+
+<div class="viewcode-block" id="build">
+<a class="viewcode-back" href="../../api.html#aimat.inputs.build">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">build</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">variant</span><span class="o">=</span><span class="s2">"B1"</span><span class="p">,</span> <span class="n">case</span><span class="o">=</span><span class="s2">"base"</span><span class="p">,</span> <span class="n">bom</span><span class="o">=</span><span class="s2">"central"</span><span class="p">,</span> <span class="n">rule</span><span class="o">=</span><span class="s2">"prorata"</span><span class="p">,</span> <span class="n">protect</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">scen</span><span class="o">=</span><span class="s2">"steps"</span><span class="p">,</span> <span class="n">theta</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span>
+          <span class="n">life_yr</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">LB</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">LH</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">post_g</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">mined_mult</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">sec_growth</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">growth_mult</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">equip</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">eq_over</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+          <span class="n">retrofit</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">gallium</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">cu_over</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">cset</span><span class="o">=</span><span class="s2">"calibrated"</span><span class="p">,</span> <span class="n">cu_par</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">cu_outage</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">eps_ai</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">eps_target</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">world</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">replenish</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">flat_bom</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">life_actual</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">shape_H</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">delay_kind</span><span class="o">=</span><span class="s2">"fixed"</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Model configuration for one run.</span>
+
+<span class="sd">    variant     B0 no supply feedback, B1 fixed supply potential with an allocation rule,</span>
+<span class="sd">                B2 price-responsive copper cycle, B3 = B2 with the transformer and electrical-steel chain</span>
+<span class="sd">    case        AI demand case: base, liftoff, headwinds, higheff, stall</span>
+<span class="sd">    bom         copper intensity set: low, central, high; cu_over=(hardware, site, grid) in t/MW IT overrides it</span>
+<span class="sd">    rule        allocation in B1: prorata, ai_priority, ai_residual; protect = protected share of competing uses</span>
+<span class="sd">    scen        IEA scenario of competing copper demand: steps, cps, hds</span>
+<span class="sd">    world       supply world of B2/B3 (see WORLDS); cu_par overrides single copper-cycle parameters</span>
+<span class="sd">    growth_mult multiple of post-2025 AI capacity growth; post_g growth of shipments after 2035</span>
+<span class="sd">    life_yr     hardware life used to derive desired capacity; life_actual the life realised in operation</span>
+<span class="sd">    retrofit    share of hardware replacement that also renews site copper</span>
+<span class="sd">    flat_bom    comparison account in which every shipped MW of hardware carries hardware, site and grid copper</span>
+<span class="sd">    mined_mult, sec_growth, cu_outage   changes to the copper supply potential</span>
+<span class="sd">    equip, eq_over, gallium             transformer chain and gallium block with parameter overrides</span>
+<span class="sd">    eps_ai      price elasticity of AI site starts; eps_target price elasticity of the capacity target itself (lowered when copper is</span>
+<span class="sd">                dearer than at the start); delay_kind fixed or erlang; shape_H Weibull shape of hardware life</span>
+<span class="sd">    """</span>
+    <span class="n">ai</span><span class="p">,</span> <span class="n">aux</span> <span class="o">=</span> <span class="n">ai_block</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">case</span><span class="p">,</span> <span class="n">life_yr</span><span class="p">,</span> <span class="n">LB</span><span class="p">,</span> <span class="n">LH</span><span class="p">,</span> <span class="n">post_g</span><span class="p">,</span> <span class="n">theta</span><span class="o">=</span><span class="n">theta</span><span class="p">,</span> <span class="n">growth_mult</span><span class="o">=</span><span class="n">growth_mult</span><span class="p">,</span> <span class="n">life_actual</span><span class="o">=</span><span class="n">life_actual</span><span class="p">,</span> <span class="n">shape_H</span><span class="o">=</span><span class="n">shape_H</span><span class="p">,</span> <span class="n">delay_kind</span><span class="o">=</span><span class="n">delay_kind</span><span class="p">)</span>
+    <span class="n">ai</span><span class="p">[</span><span class="s2">"eps_price"</span><span class="p">]</span> <span class="o">=</span> <span class="n">eps_ai</span><span class="p">;</span> <span class="n">ai</span><span class="p">[</span><span class="s2">"eps_target"</span><span class="p">]</span> <span class="o">=</span> <span class="n">eps_target</span>
+    <span class="n">w</span> <span class="o">=</span> <span class="n">BOM</span><span class="p">[</span><span class="n">bom</span><span class="p">]</span>
+    <span class="n">cH</span><span class="p">,</span> <span class="n">cB</span><span class="p">,</span> <span class="n">cG</span> <span class="o">=</span> <span class="p">(</span><span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">k</span><span class="p">,</span> <span class="n">w</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"cu_H"</span><span class="p">,</span> <span class="s2">"cu_B"</span><span class="p">,</span> <span class="s2">"cu_G"</span><span class="p">))</span>
+    <span class="k">if</span> <span class="n">cu_over</span><span class="p">:</span>
+        <span class="n">cH</span><span class="p">,</span> <span class="n">cB</span><span class="p">,</span> <span class="n">cG</span> <span class="o">=</span> <span class="n">cu_over</span>
+    <span class="n">retrofit</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"retrofit_share"</span><span class="p">)</span> <span class="k">if</span> <span class="n">retrofit</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">retrofit</span>
+    <span class="c1"># share of the hardware started in quarter t that replaces retired hardware when it arrives (t + LH), in the demand case of this run</span>
+    <span class="n">LHq</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">ai</span><span class="p">[</span><span class="s2">"LH_q"</span><span class="p">]);</span> <span class="n">arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">T</span><span class="p">)</span> <span class="o">+</span> <span class="n">LHq</span>
+    <span class="n">repl</span> <span class="o">=</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">minimum</span><span class="p">(</span><span class="n">aux</span><span class="p">[</span><span class="s2">"case_nb"</span><span class="p">][</span><span class="n">arr</span><span class="p">]</span> <span class="o">/</span> <span class="n">np</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">aux</span><span class="p">[</span><span class="s2">"case_nh"</span><span class="p">][</span><span class="n">arr</span><span class="p">],</span> <span class="mf">1e-9</span><span class="p">),</span> <span class="mf">1.0</span><span class="p">)</span>
+    <span class="n">aH</span> <span class="o">=</span> <span class="n">cH</span> <span class="o">+</span> <span class="n">retrofit</span> <span class="o">*</span> <span class="n">cB</span> <span class="o">*</span> <span class="n">repl</span>
+    <span class="n">cB_site</span><span class="p">,</span> <span class="n">cG_site</span> <span class="o">=</span> <span class="n">cB</span><span class="p">,</span> <span class="n">cG</span>
+    <span class="k">if</span> <span class="n">flat_bom</span><span class="p">:</span>      <span class="c1"># flat-intensity account: every shipped MW carries the full bill of materials, and nothing is charged to site starts</span>
+        <span class="n">aH</span><span class="p">,</span> <span class="n">cB_site</span><span class="p">,</span> <span class="n">cG_site</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">full</span><span class="p">(</span><span class="n">T</span><span class="p">,</span> <span class="n">cH</span> <span class="o">+</span> <span class="n">cB</span> <span class="o">+</span> <span class="n">cG</span><span class="p">),</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span>
+    <span class="n">D0</span> <span class="o">=</span> <span class="n">competing_cu</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">aux</span><span class="p">,</span> <span class="n">scen</span><span class="p">)</span>
+    <span class="n">pot</span><span class="p">,</span> <span class="n">parts</span> <span class="o">=</span> <span class="n">cu_potential</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">sec_growth</span><span class="p">,</span> <span class="n">mined_mult</span><span class="o">=</span><span class="n">mined_mult</span><span class="p">)</span>
+    <span class="n">ample</span> <span class="o">=</span> <span class="n">variant</span> <span class="o">==</span> <span class="s2">"B0"</span>
+    <span class="n">mats</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"Cu"</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">I0</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">D</span><span class="p">[</span><span class="s2">"H"</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="mi">2024</span><span class="p">,</span> <span class="s2">"stocks_eoy"</span><span class="p">]),</span> <span class="n">aB</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">full</span><span class="p">(</span><span class="n">T</span><span class="p">,</span> <span class="n">cB_site</span><span class="p">),</span> <span class="n">aG</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">full</span><span class="p">(</span><span class="n">T</span><span class="p">,</span> <span class="n">cG_site</span><span class="p">),</span> <span class="n">aH</span><span class="o">=</span><span class="n">aH</span><span class="p">,</span> <span class="n">D0</span><span class="o">=</span><span class="n">D0</span><span class="p">)}</span>
+    <span class="k">if</span> <span class="n">variant</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"B2"</span><span class="p">,</span> <span class="s2">"B3"</span><span class="p">):</span>
+        <span class="n">w_</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">WORLDS</span><span class="p">[</span><span class="n">world</span><span class="p">])</span> <span class="k">if</span> <span class="n">world</span> <span class="k">else</span> <span class="nb">dict</span><span class="p">(</span><span class="n">cset</span><span class="o">=</span><span class="n">cset</span><span class="p">,</span> <span class="n">replenish</span><span class="o">=</span><span class="n">replenish</span><span class="p">)</span>
+        <span class="n">sup</span><span class="p">,</span> <span class="n">scrap</span><span class="p">,</span> <span class="n">c</span> <span class="o">=</span> <span class="n">cu_cycle</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">w_</span><span class="p">[</span><span class="s2">"cset"</span><span class="p">],</span> <span class="n">cu_par</span><span class="p">,</span> <span class="n">mined_mult</span><span class="o">=</span><span class="n">mined_mult</span><span class="p">,</span> <span class="n">outage</span><span class="o">=</span><span class="n">cu_outage</span><span class="p">,</span> <span class="n">replenish</span><span class="o">=</span><span class="n">w_</span><span class="p">[</span><span class="s2">"replenish"</span><span class="p">])</span>
+        <span class="n">e</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">c</span><span class="p">[</span><span class="s2">"eps_s"</span><span class="p">]]</span> <span class="o">*</span> <span class="mi">4</span><span class="p">);</span> <span class="n">el</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">c</span><span class="p">[</span><span class="s2">"eps_l"</span><span class="p">]]</span> <span class="o">*</span> <span class="mi">4</span><span class="p">)</span>
+        <span class="n">mats</span><span class="p">[</span><span class="s2">"Cu"</span><span class="p">]</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">supply</span><span class="o">=</span><span class="n">sup</span><span class="p">,</span> <span class="n">scrap</span><span class="o">=</span><span class="n">scrap</span><span class="p">,</span> <span class="n">eps_s</span><span class="o">=</span><span class="n">e</span><span class="p">,</span> <span class="n">eps_l</span><span class="o">=</span><span class="n">el</span><span class="p">,</span>
+                          <span class="n">D0</span><span class="o">=</span><span class="n">D0</span> <span class="o">*</span> <span class="n">sup</span><span class="o">.</span><span class="n">P</span> <span class="o">**</span> <span class="n">c</span><span class="p">[</span><span class="s2">"eps_s"</span><span class="p">]</span> <span class="o">*</span> <span class="n">sup</span><span class="o">.</span><span class="n">Pd</span> <span class="o">**</span> <span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="s2">"eps_l"</span><span class="p">]</span> <span class="o">-</span> <span class="n">c</span><span class="p">[</span><span class="s2">"eps_s"</span><span class="p">]))</span>      <span class="c1"># IEA path = requests at 2025 price conditions</span>
+        <span class="n">rule</span> <span class="o">=</span> <span class="s2">"price"</span> <span class="k">if</span> <span class="n">rule</span> <span class="o">==</span> <span class="s2">"prorata"</span> <span class="k">else</span> <span class="n">rule</span>
+        <span class="n">equip</span> <span class="o">=</span> <span class="n">equip</span> <span class="ow">or</span> <span class="n">variant</span> <span class="o">==</span> <span class="s2">"B3"</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">mats</span><span class="p">[</span><span class="s2">"Cu"</span><span class="p">][</span><span class="s2">"supply"</span><span class="p">]</span> <span class="o">=</span> <span class="n">PotentialSupply</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">full</span><span class="p">(</span><span class="n">T</span><span class="p">,</span> <span class="mf">1e12</span><span class="p">)</span> <span class="k">if</span> <span class="n">ample</span> <span class="k">else</span> <span class="n">pot</span><span class="p">,</span> <span class="n">I_target_q</span><span class="o">=</span><span class="n">D</span><span class="p">[</span><span class="s2">"H"</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="mi">2024</span><span class="p">,</span> <span class="s2">"stocks_eoy"</span><span class="p">]</span> <span class="o">/</span> <span class="n">D</span><span class="p">[</span><span class="s2">"H"</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="mi">2024</span><span class="p">,</span> <span class="s2">"usage"</span><span class="p">]</span> <span class="o">*</span> <span class="mf">4.0</span><span class="p">)</span>
+    <span class="n">cfg</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">T</span><span class="o">=</span><span class="n">T</span><span class="p">,</span> <span class="n">ai</span><span class="o">=</span><span class="n">ai</span><span class="p">,</span> <span class="n">materials</span><span class="o">=</span><span class="n">mats</span><span class="p">,</span> <span class="n">rule</span><span class="o">=</span><span class="n">rule</span><span class="p">,</span> <span class="n">protect</span><span class="o">=</span><span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"protect_share"</span><span class="p">)</span> <span class="k">if</span> <span class="n">protect</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">protect</span><span class="p">,</span> <span class="n">aux</span><span class="o">=</span><span class="n">aux</span><span class="p">,</span> <span class="n">potential</span><span class="o">=</span><span class="p">{</span><span class="s2">"Cu"</span><span class="p">:</span> <span class="n">pot</span><span class="p">},</span> <span class="n">parts</span><span class="o">=</span><span class="n">parts</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">equip</span><span class="p">:</span>
+        <span class="n">add_equipment</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">cfg</span><span class="p">,</span> <span class="n">scen</span><span class="p">,</span> <span class="o">**</span><span class="p">(</span><span class="n">eq_over</span> <span class="ow">or</span> <span class="p">{}))</span>
+    <span class="k">if</span> <span class="n">gallium</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">add_gallium</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">cfg</span><span class="p">,</span> <span class="o">**</span><span class="n">gallium</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">cfg</span></div>
+
+
+
+<div class="viewcode-block" id="add_equipment">
+<a class="viewcode-back" href="../../api.html#aimat.inputs.add_equipment">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">add_equipment</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">cfg</span><span class="p">,</span> <span class="n">scen</span><span class="o">=</span><span class="s2">"steps"</span><span class="p">,</span> <span class="n">lead0</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">pressure</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">expand</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">build_q</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">goes_util</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">goes_expand</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+                  <span class="n">goes_per_mva</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">goes_per_mva_dc</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">output_gva</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">prod_q</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">anticipate</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Transformer chain shared with the grid: one order book worked off in proportion to the two backlogs, plant capacity with delayed</span>
+<span class="sd">    expansion, a production time between the start and the completion of a unit, copper and core steel charged at the start of</span>
+<span class="sd">    production, GOES mill capacity with a 3-5 year expansion delay.</span>
+
+<span class="sd">    The scale of the chain is the annual output of the transformer pool in 2025 (`output_gva`, registry `tr_output_2025`), taken from</span>
+<span class="sd">    published estimates and independent of the steel content. Core steel per MVA (`goes_per_mva`, both classes; `goes_per_mva_dc`,</span>
+<span class="sd">    data-centre units only) therefore changes the steel requirement of a given output and nothing else. Electrical steel used outside the</span>
+<span class="sd">    pool (distribution transformers and other uses) is an exogenous request that brings the mills to the assumed utilisation in 2025; it</span>
+<span class="sd">    is computed at the central steel content and does not move with the steel content tested.</span>
+
+<span class="sd">    Initial state, identical with and without ordering ahead: the transformers of the sites under construction are in stock, the units of</span>
+<span class="sd">    the sites that are needed before a first order placed in 2025 could arrive are in the pipeline and arrive when needed, and the grid</span>
+<span class="sd">    order book corresponds to the initial waiting time."""</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span><span class="p">:</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">k</span><span class="p">)</span> <span class="k">if</span> <span class="n">v</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">v</span>
+    <span class="n">lead0</span><span class="p">,</span> <span class="n">pressure</span><span class="p">,</span> <span class="n">expand</span><span class="p">,</span> <span class="n">build_q</span> <span class="o">=</span> <span class="n">g</span><span class="p">(</span><span class="s2">"tr_lead0_q"</span><span class="p">,</span> <span class="n">lead0</span><span class="p">),</span> <span class="n">g</span><span class="p">(</span><span class="s2">"tr_order_pressure"</span><span class="p">,</span> <span class="n">pressure</span><span class="p">),</span> <span class="n">g</span><span class="p">(</span><span class="s2">"tr_expand"</span><span class="p">,</span> <span class="n">expand</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">g</span><span class="p">(</span><span class="s2">"tr_build_q"</span><span class="p">,</span> <span class="n">build_q</span><span class="p">))</span>
+    <span class="n">goes_util</span><span class="p">,</span> <span class="n">goes_expand</span> <span class="o">=</span> <span class="n">g</span><span class="p">(</span><span class="s2">"goes_util_2025"</span><span class="p">,</span> <span class="n">goes_util</span><span class="p">),</span> <span class="n">g</span><span class="p">(</span><span class="s2">"goes_expand_rate"</span><span class="p">,</span> <span class="n">goes_expand</span><span class="p">)</span>
+    <span class="n">gpm_c</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"tr_goes_per_mva"</span><span class="p">)</span> <span class="o">*</span> <span class="mf">1e-6</span>                          <span class="c1"># kt per MVA, central</span>
+    <span class="n">gpm</span> <span class="o">=</span> <span class="n">g</span><span class="p">(</span><span class="s2">"tr_goes_per_mva"</span><span class="p">,</span> <span class="n">goes_per_mva</span><span class="p">)</span> <span class="o">*</span> <span class="mf">1e-6</span>
+    <span class="n">gpm_dc</span> <span class="o">=</span> <span class="n">gpm</span> <span class="k">if</span> <span class="n">goes_per_mva_dc</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">goes_per_mva_dc</span> <span class="o">*</span> <span class="mf">1e-6</span>
+    <span class="n">cpm</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"tr_cu_per_mva"</span><span class="p">)</span> <span class="o">*</span> <span class="mf">1e-6</span>
+    <span class="n">b</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"mva_per_mw"</span><span class="p">)</span> <span class="o">*</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"pue_ai"</span><span class="p">)</span> <span class="o">*</span> <span class="mf">1000.0</span>              <span class="c1"># MVA per GW IT</span>
+    <span class="n">cap_q</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"goes_cap_2020"</span><span class="p">)</span> <span class="o">*</span> <span class="mf">1000.0</span> <span class="o">/</span> <span class="mf">4.0</span>                    <span class="c1"># kt per quarter</span>
+    <span class="n">PJ</span> <span class="o">=</span> <span class="n">D</span><span class="p">[</span><span class="s2">"PJ"</span><span class="p">];</span> <span class="n">idx</span> <span class="o">=</span> <span class="n">flow_q</span><span class="p">(</span><span class="n">PJ</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">PJ</span><span class="p">[</span><span class="sa">f</span><span class="s2">"grid_</span><span class="si">{</span><span class="n">scen</span><span class="si">}</span><span class="s2">"</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">);</span> <span class="n">idx</span> <span class="o">=</span> <span class="n">idx</span> <span class="o">/</span> <span class="n">idx</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+    <span class="n">F0</span> <span class="o">=</span> <span class="n">g</span><span class="p">(</span><span class="s2">"tr_output_2025"</span><span class="p">,</span> <span class="n">output_gva</span><span class="p">)</span> <span class="o">*</span> <span class="mf">1000.0</span> <span class="o">/</span> <span class="mf">4.0</span>               <span class="c1"># MVA per quarter produced in 2025</span>
+    <span class="n">Ogrid</span> <span class="o">=</span> <span class="n">pressure</span> <span class="o">*</span> <span class="n">F0</span> <span class="o">*</span> <span class="n">idx</span>                                       <span class="c1"># MVA per quarter ordered by the grid</span>
+    <span class="n">prod_q</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"tr_prod_weeks"</span><span class="p">)</span> <span class="o">/</span> <span class="mf">13.0</span> <span class="k">if</span> <span class="n">prod_q</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">prod_q</span>
+    <span class="n">mats</span><span class="p">,</span> <span class="n">ai</span><span class="p">,</span> <span class="n">aux</span> <span class="o">=</span> <span class="n">cfg</span><span class="p">[</span><span class="s2">"materials"</span><span class="p">],</span> <span class="n">cfg</span><span class="p">[</span><span class="s2">"ai"</span><span class="p">],</span> <span class="n">cfg</span><span class="p">[</span><span class="s2">"aux"</span><span class="p">]</span>
+    <span class="n">mats</span><span class="p">[</span><span class="s2">"Cu"</span><span class="p">][</span><span class="s2">"aB"</span><span class="p">]</span> <span class="o">=</span> <span class="n">mats</span><span class="p">[</span><span class="s2">"Cu"</span><span class="p">][</span><span class="s2">"aB"</span><span class="p">]</span> <span class="o">-</span> <span class="n">b</span> <span class="o">*</span> <span class="n">cpm</span>                     <span class="c1"># transformer copper is charged at manufacture</span>
+    <span class="n">mill_q</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">round</span><span class="p">(</span><span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"goes_mill_lead_yr"</span><span class="p">)</span> <span class="o">*</span> <span class="mi">4</span><span class="p">))</span>
+    <span class="n">other</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">goes_util</span> <span class="o">*</span> <span class="n">cap_q</span> <span class="o">-</span> <span class="n">gpm_c</span> <span class="o">*</span> <span class="n">F0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span> <span class="o">*</span> <span class="n">idx</span>     <span class="c1"># electrical steel used outside the transformer pool</span>
+    <span class="n">D0</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">((</span><span class="mi">4</span><span class="p">,</span> <span class="n">T</span><span class="p">));</span> <span class="n">D0</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="n">other</span>
+    <span class="n">mats</span><span class="p">[</span><span class="s2">"GOES"</span><span class="p">]</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">I0</span><span class="o">=</span><span class="n">cap_q</span> <span class="o">*</span> <span class="n">goes_util</span><span class="p">,</span> <span class="n">supply</span><span class="o">=</span><span class="n">CapacitySupply</span><span class="p">(</span><span class="n">T</span><span class="p">,</span> <span class="n">cap_q</span><span class="p">,</span> <span class="n">g_rate</span><span class="o">=</span><span class="n">goes_expand</span><span class="p">,</span> <span class="n">build_q</span><span class="o">=</span><span class="n">mill_q</span><span class="p">,</span> <span class="n">u_trigger</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span> <span class="n">I_target_q</span><span class="o">=</span><span class="mf">1.0</span><span class="p">),</span>
+                        <span class="n">aB</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">T</span><span class="p">),</span> <span class="n">aH</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">T</span><span class="p">),</span> <span class="n">D0</span><span class="o">=</span><span class="n">D0</span><span class="p">)</span>
+    <span class="n">LB</span> <span class="o">=</span> <span class="n">ai</span><span class="p">[</span><span class="s2">"LB_q"</span><span class="p">]</span>
+    <span class="n">wait0</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">lead0</span> <span class="o">-</span> <span class="n">prod_q</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span>
+    <span class="n">n_pre</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="n">lead0</span><span class="p">))</span> <span class="o">-</span> <span class="n">LB</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>                          <span class="c1"># quarters of site need that a first order in 2025 would miss</span>
+    <span class="n">wip_tr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">LB</span> <span class="o">+</span> <span class="n">n_pre</span><span class="p">);</span> <span class="n">wip_tr</span><span class="p">[</span><span class="n">LB</span><span class="p">:]</span> <span class="o">=</span> <span class="n">b</span> <span class="o">*</span> <span class="n">aux</span><span class="p">[</span><span class="s2">"case_nb"</span><span class="p">][</span><span class="n">LB</span><span class="p">:</span> <span class="n">LB</span> <span class="o">+</span> <span class="n">n_pre</span><span class="p">]</span>
+    <span class="n">cfg</span><span class="p">[</span><span class="s2">"equip"</span><span class="p">]</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">F0</span><span class="o">=</span><span class="n">F0</span><span class="p">,</span> <span class="n">b_mva_per_gw</span><span class="o">=</span><span class="n">b</span><span class="p">,</span> <span class="n">mat_per_mva</span><span class="o">=</span><span class="p">{</span><span class="s2">"Cu"</span><span class="p">:</span> <span class="n">cpm</span><span class="p">,</span> <span class="s2">"GOES"</span><span class="p">:</span> <span class="n">gpm</span><span class="p">},</span> <span class="n">mat_per_mva_dc</span><span class="o">=</span><span class="p">{</span><span class="s2">"Cu"</span><span class="p">:</span> <span class="n">cpm</span><span class="p">,</span> <span class="s2">"GOES"</span><span class="p">:</span> <span class="n">gpm_dc</span><span class="p">},</span>
+                        <span class="n">grid_request_from_orders</span><span class="o">=</span><span class="p">[</span><span class="s2">"GOES"</span><span class="p">],</span> <span class="n">Ogrid</span><span class="o">=</span><span class="n">Ogrid</span><span class="p">,</span> <span class="n">backlog_grid0</span><span class="o">=</span><span class="n">wait0</span> <span class="o">*</span> <span class="n">F0</span><span class="p">,</span> <span class="n">backlog_dc0</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">wip_tr_dc</span><span class="o">=</span><span class="n">wip_tr</span><span class="p">,</span>
+                        <span class="n">stock_dc0</span><span class="o">=</span><span class="n">b</span> <span class="o">*</span> <span class="n">aux</span><span class="p">[</span><span class="s2">"base_nb"</span><span class="p">][:</span><span class="n">LB</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="n">expand</span><span class="o">=</span><span class="n">expand</span><span class="p">,</span> <span class="n">build_q</span><span class="o">=</span><span class="n">build_q</span><span class="p">,</span> <span class="n">prod_q</span><span class="o">=</span><span class="n">prod_q</span><span class="p">,</span> <span class="n">anticipate</span><span class="o">=</span><span class="n">anticipate</span><span class="p">,</span>
+                        <span class="n">goes_other0</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">other</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span> <span class="n">F_path</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span>
+    <span class="n">cfg</span><span class="p">[</span><span class="s2">"potential"</span><span class="p">][</span><span class="s2">"GOES"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">full</span><span class="p">(</span><span class="n">T</span><span class="p">,</span> <span class="n">cap_q</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="add_gallium">
+<a class="viewcode-back" href="../../api.html#aimat.inputs.add_gallium">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">add_gallium</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">cfg</span><span class="p">,</span> <span class="n">per_mw</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">growth</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">expand</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">build_q</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">outage</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""High-purity gallium as a capacity-limited stress case (tonnes). Charged to hardware."""</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span><span class="p">:</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="n">k</span><span class="p">)</span> <span class="k">if</span> <span class="n">v</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">v</span>
+    <span class="n">per_mw</span><span class="p">,</span> <span class="n">growth</span><span class="p">,</span> <span class="n">expand</span><span class="p">,</span> <span class="n">build_q</span> <span class="o">=</span> <span class="n">g</span><span class="p">(</span><span class="s2">"ga_per_mw"</span><span class="p">,</span> <span class="n">per_mw</span><span class="p">),</span> <span class="n">g</span><span class="p">(</span><span class="s2">"ga_other_growth"</span><span class="p">,</span> <span class="n">growth</span><span class="p">),</span> <span class="n">g</span><span class="p">(</span><span class="s2">"ga_expand_rate"</span><span class="p">,</span> <span class="n">expand</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">g</span><span class="p">(</span><span class="s2">"ga_build_q"</span><span class="p">,</span> <span class="n">build_q</span><span class="p">))</span>
+    <span class="n">cap_q</span><span class="p">,</span> <span class="n">prod_q</span> <span class="o">=</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"ga_hp_cap_2024"</span><span class="p">)</span> <span class="o">/</span> <span class="mf">4.0</span><span class="p">,</span> <span class="n">par</span><span class="p">(</span><span class="n">D</span><span class="p">,</span> <span class="s2">"ga_hp_prod_2024"</span><span class="p">)</span> <span class="o">/</span> <span class="mf">4.0</span>
+    <span class="n">tq</span> <span class="o">=</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">T</span><span class="p">)</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">)</span> <span class="o">/</span> <span class="mf">4.0</span> <span class="o">+</span> <span class="mf">1.0</span>                              <span class="c1"># years since 2024</span>
+    <span class="n">other</span> <span class="o">=</span> <span class="n">prod_q</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">+</span> <span class="n">growth</span><span class="p">)</span> <span class="o">**</span> <span class="n">tq</span>
+    <span class="n">D0</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">((</span><span class="mi">4</span><span class="p">,</span> <span class="n">T</span><span class="p">));</span> <span class="n">D0</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="n">other</span>
+    <span class="n">cfg</span><span class="p">[</span><span class="s2">"materials"</span><span class="p">][</span><span class="s2">"Ga"</span><span class="p">]</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">I0</span><span class="o">=</span><span class="n">prod_q</span><span class="p">,</span> <span class="n">supply</span><span class="o">=</span><span class="n">CapacitySupply</span><span class="p">(</span><span class="n">T</span><span class="p">,</span> <span class="n">cap_q</span><span class="p">,</span> <span class="n">g_rate</span><span class="o">=</span><span class="n">expand</span><span class="p">,</span> <span class="n">build_q</span><span class="o">=</span><span class="n">build_q</span><span class="p">,</span> <span class="n">u_trigger</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span> <span class="n">I_target_q</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">outage</span><span class="o">=</span><span class="n">outage</span><span class="p">),</span>
+                                  <span class="n">aB</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">T</span><span class="p">),</span> <span class="n">aH</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">full</span><span class="p">(</span><span class="n">T</span><span class="p">,</span> <span class="n">per_mw</span><span class="p">),</span> <span class="n">D0</span><span class="o">=</span><span class="n">D0</span><span class="p">)</span>        <span class="c1"># kg per MW = t per GW</span>
+    <span class="n">cfg</span><span class="p">[</span><span class="s2">"potential"</span><span class="p">][</span><span class="s2">"Ga"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">full</span><span class="p">(</span><span class="n">T</span><span class="p">,</span> <span class="n">cap_q</span><span class="p">)</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, János Abonyi, András Gelencsér.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

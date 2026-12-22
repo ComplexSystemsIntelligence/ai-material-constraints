@@ -1,0 +1,14 @@
+.. list-table::
+   :header-rows: 1
+   :widths: 45 55
+
+   * - Question
+     - Answer in the Base Case
+   * - How much copper does AI growth need until 2045?
+     - about 8.8 Mt, a little over one third of what a simple per-megawatt estimate gives (24.5 Mt)
+   * - Is the planned capacity reached if price allocates copper?
+     - yes, in all three supply scenarios
+   * - What if the full demand of other users is protected?
+     - 39% of the planned AI capacity is not built
+   * - How much copper would close that gap?
+     - 5.2 Mt, or 0.9% of supply

@@ -1,0 +1,66 @@
+
+
+.. _sphx_glr_auto_examples_03_stress:
+
+Stress tests
+------------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The decline of ore grade is represented by a yearly factor on mine output after 2025. The factor comes on top of the decline that the list of known projects already contains.">
+
+.. only:: html
+
+  .. image:: /auto_examples/03_stress/images/thumb/sphx_glr_plot_01_ore_grade_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/03_stress/plot_01_ore_grade`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A faster decline of mine output</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A share of mine output is missing from the market between 2028 and 2032. Price allocates the remaining copper. The curves show yearly means, because the quarterly price swings strongly in the first year of the loss.">
+
+.. only:: html
+
+  .. image:: /auto_examples/03_stress/images/thumb/sphx_glr_plot_02_disruption_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/03_stress/plot_02_disruption`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Five years without part of the mine output</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/03_stress/plot_01_ore_grade
+   /auto_examples/03_stress/plot_02_disruption
+

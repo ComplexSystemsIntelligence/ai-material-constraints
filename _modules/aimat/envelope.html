@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>aimat.envelope &#8212; AI material constraints</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=45f35ea7" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../_static/documentation_options.js?v=8d563738"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=f281be69"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/aimat/envelope';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../../_static/new-tab.js?v=4c3773f5"></script>
+    <script async="async" data-goatcounter="https://complexsystemsintelligence.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="icon" href="../../_static/favicon.png"/>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="1.0.0" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="../../_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">AI material constraints</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../model.html">
+    Model
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../results.html">
+    Results
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../data.html">
+    Data
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../reproduce.html">
+    Reproduction
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../api.html">
+    API reference
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../citing.html">
+    Citing and acknowledgements
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/ai-material-constraints" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../model.html">
+    Model
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../results.html">
+    Results
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../data.html">
+    Data
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../reproduce.html">
+    Reproduction
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../api.html">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../citing.html">
+    Citing and acknowledgements
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/ai-material-constraints" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">aimat.envelope</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for aimat.envelope</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Feasibility bound: the largest cumulative AI capacity (GW-years) that satisfies the</span>
+<span class="sd">cohort, material and equipment balances over the whole horizon (linear programme with</span>
+<span class="sd">perfect foresight). The bound holds for the sum of served GW-years; the capacity path that</span>
+<span class="sd">attains it is one optimal path and is not an upper bound quarter by quarter."""</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.optimize</span><span class="w"> </span><span class="kn">import</span> <span class="n">linprog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy</span><span class="w"> </span><span class="kn">import</span> <span class="n">sparse</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.core</span><span class="w"> </span><span class="kn">import</span> <span class="n">_surv</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">_Vars</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">n</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="bp">self</span><span class="o">.</span><span class="n">idx</span> <span class="o">=</span> <span class="p">{};</span> <span class="bp">self</span><span class="o">.</span><span class="n">lb</span> <span class="o">=</span> <span class="p">[];</span> <span class="bp">self</span><span class="o">.</span><span class="n">ub</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">add</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">size</span><span class="p">,</span> <span class="n">lb</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">ub</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">inf</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">idx</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">n</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">n</span> <span class="o">+</span> <span class="n">size</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">n</span> <span class="o">+=</span> <span class="n">size</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">lb</span> <span class="o">+=</span> <span class="nb">list</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">broadcast_to</span><span class="p">(</span><span class="n">lb</span><span class="p">,</span> <span class="n">size</span><span class="p">));</span> <span class="bp">self</span><span class="o">.</span><span class="n">ub</span> <span class="o">+=</span> <span class="nb">list</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">broadcast_to</span><span class="p">(</span><span class="n">ub</span><span class="p">,</span> <span class="n">size</span><span class="p">))</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">idx</span><span class="p">[</span><span class="n">name</span><span class="p">]</span>
+
+
+<div class="viewcode-block" id="envelope">
+<a class="viewcode-back" href="../../api.html#aimat.envelope.envelope">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">envelope</span><span class="p">(</span><span class="n">cfg</span><span class="p">,</span> <span class="n">potential</span><span class="p">,</span> <span class="n">protect</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">equip</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">eps_start</span><span class="o">=</span><span class="mf">1e-4</span><span class="p">,</span> <span class="n">eps_other</span><span class="o">=</span><span class="mf">1e-3</span><span class="p">,</span> <span class="n">big</span><span class="o">=</span><span class="mf">1e3</span><span class="p">,</span> <span class="n">target_C</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">extra_quarters</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">extra_cap</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">method</span><span class="o">=</span><span class="s2">"highs"</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Maximise sum_t C_t * 0.25 subject to balances.</span>
+
+<span class="sd">    target_C, extra_quarters, extra_cap : finite-intervention mode. `extra_quarters` lists the</span>
+<span class="sd">                quarters in which additional supply of the first material may be injected. With</span>
+<span class="sd">                `target_C` the programme returns the least total injection that reaches the</span>
+<span class="sd">                target capacity path; with `extra_cap` it maximises capacity for a given budget.</span>
+<span class="sd">    method    : HiGHS method; if the solver does not report an optimum the programme is</span>
+<span class="sd">                solved again with the other HiGHS methods and the method used is returned.</span>
+
+<span class="sd">    potential : dict material -&gt; array[T] of qualified supply potential per quarter</span>
+<span class="sd">    protect   : competing uses have first call on current output up to this share of</span>
+<span class="sd">                their requests: X_other[t] &gt;= min(protect * D_other[t], potential[t])</span>
+<span class="sd">                (1 = AI is the residual user, 0 = AI has absolute priority)</span>
+<span class="sd">    equip     : if False, transformer manufacturing capacity is assumed sufficient and</span>
+<span class="sd">                transformer material is charged at site start (material-side envelope)</span>
+<span class="sd">    Returns dict with paths, duals of the supply-potential bounds (GW-years per unit of</span>
+<span class="sd">    extra supply in each quarter) and of the equipment capacity."""</span>
+    <span class="n">T</span><span class="p">,</span> <span class="n">ai</span><span class="p">,</span> <span class="n">mats</span> <span class="o">=</span> <span class="n">cfg</span><span class="p">[</span><span class="s2">"T"</span><span class="p">],</span> <span class="n">cfg</span><span class="p">[</span><span class="s2">"ai"</span><span class="p">],</span> <span class="n">cfg</span><span class="p">[</span><span class="s2">"materials"</span><span class="p">]</span>
+    <span class="n">names</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">mats</span><span class="p">);</span> <span class="n">K</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">names</span><span class="p">)</span>
+    <span class="n">eq</span> <span class="o">=</span> <span class="n">cfg</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"equip"</span><span class="p">)</span> <span class="k">if</span> <span class="n">equip</span> <span class="k">else</span> <span class="kc">None</span>
+    <span class="n">eq_all</span> <span class="o">=</span> <span class="n">cfg</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"equip"</span><span class="p">)</span>
+    <span class="n">LB</span><span class="p">,</span> <span class="n">LH</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">ai</span><span class="p">[</span><span class="s2">"LB_q"</span><span class="p">]),</span> <span class="nb">int</span><span class="p">(</span><span class="n">ai</span><span class="p">[</span><span class="s2">"LH_q"</span><span class="p">])</span>
+    <span class="n">Cstar</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">ai</span><span class="p">[</span><span class="s2">"Cstar"</span><span class="p">],</span> <span class="nb">float</span><span class="p">)[:</span><span class="n">T</span><span class="p">]</span>
+    <span class="n">hB</span><span class="p">,</span> <span class="n">hH</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">ai</span><span class="p">[</span><span class="s2">"hist_B"</span><span class="p">],</span> <span class="nb">float</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">ai</span><span class="p">[</span><span class="s2">"hist_H"</span><span class="p">],</span> <span class="nb">float</span><span class="p">)</span>
+    <span class="n">SB</span> <span class="o">=</span> <span class="n">_surv</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">hB</span><span class="p">)</span> <span class="o">+</span> <span class="n">T</span> <span class="o">+</span> <span class="mi">2</span><span class="p">,</span> <span class="n">ai</span><span class="p">[</span><span class="s2">"life_B_q"</span><span class="p">],</span> <span class="n">ai</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"shape_B"</span><span class="p">,</span> <span class="mf">3.0</span><span class="p">))</span>
+    <span class="n">SH</span> <span class="o">=</span> <span class="n">_surv</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">hH</span><span class="p">)</span> <span class="o">+</span> <span class="n">T</span> <span class="o">+</span> <span class="mi">2</span><span class="p">,</span> <span class="n">ai</span><span class="p">[</span><span class="s2">"life_H_q"</span><span class="p">],</span> <span class="n">ai</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"shape_H"</span><span class="p">,</span> <span class="mf">3.0</span><span class="p">))</span>
+    <span class="n">legB</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">hB</span> <span class="o">@</span> <span class="n">SB</span><span class="p">[</span><span class="nb">len</span><span class="p">(</span><span class="n">hB</span><span class="p">)</span> <span class="o">+</span> <span class="n">t</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">hB</span><span class="p">))]</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">T</span><span class="p">)])</span>
+    <span class="n">legH</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">hH</span> <span class="o">@</span> <span class="n">SH</span><span class="p">[</span><span class="nb">len</span><span class="p">(</span><span class="n">hH</span><span class="p">)</span> <span class="o">+</span> <span class="n">t</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">hH</span><span class="p">))]</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">T</span><span class="p">)])</span>
+    <span class="n">wipB</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">T</span><span class="p">);</span> <span class="n">wipH</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">T</span><span class="p">)</span>
+    <span class="k">if</span> <span class="s2">"wip_B"</span> <span class="ow">in</span> <span class="n">ai</span><span class="p">:</span> <span class="n">wipB</span><span class="p">[:</span> <span class="nb">len</span><span class="p">(</span><span class="n">ai</span><span class="p">[</span><span class="s2">"wip_B"</span><span class="p">])]</span> <span class="o">=</span> <span class="n">ai</span><span class="p">[</span><span class="s2">"wip_B"</span><span class="p">]</span>
+    <span class="k">if</span> <span class="s2">"wip_H"</span> <span class="ow">in</span> <span class="n">ai</span><span class="p">:</span> <span class="n">wipH</span><span class="p">[:</span> <span class="nb">len</span><span class="p">(</span><span class="n">ai</span><span class="p">[</span><span class="s2">"wip_H"</span><span class="p">])]</span> <span class="o">=</span> <span class="n">ai</span><span class="p">[</span><span class="s2">"wip_H"</span><span class="p">]</span>
+    <span class="n">aB</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">mats</span><span class="p">[</span><span class="n">n</span><span class="p">][</span><span class="s2">"aB"</span><span class="p">],</span> <span class="nb">float</span><span class="p">)</span> <span class="o">+</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">mats</span><span class="p">[</span><span class="n">n</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"aG"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">T</span><span class="p">)),</span> <span class="nb">float</span><span class="p">)</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">names</span><span class="p">])</span>
+    <span class="n">aH</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">mats</span><span class="p">[</span><span class="n">n</span><span class="p">][</span><span class="s2">"aH"</span><span class="p">]</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">names</span><span class="p">],</span> <span class="nb">float</span><span class="p">)</span>
+    <span class="n">Do</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">mats</span><span class="p">[</span><span class="n">n</span><span class="p">][</span><span class="s2">"D0"</span><span class="p">],</span> <span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">names</span><span class="p">])</span>     <span class="c1"># K x T</span>
+    <span class="n">mpm</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">K</span><span class="p">);</span> <span class="n">grid_dyn</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="nb">bool</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">eq_all</span><span class="p">:</span>
+        <span class="n">mpm</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">eq_all</span><span class="p">[</span><span class="s2">"mat_per_mva"</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">names</span><span class="p">],</span> <span class="nb">float</span><span class="p">)</span>
+        <span class="n">grid_dyn</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">n</span> <span class="ow">in</span> <span class="n">eq_all</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"grid_request_from_orders"</span><span class="p">,</span> <span class="p">[])</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">names</span><span class="p">])</span>
+        <span class="n">b</span> <span class="o">=</span> <span class="n">eq_all</span><span class="p">[</span><span class="s2">"b_mva_per_gw"</span><span class="p">]</span>
+        <span class="k">if</span> <span class="n">eq</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>                       <span class="c1"># fold transformer material into site starts</span>
+            <span class="n">aB</span> <span class="o">=</span> <span class="n">aB</span> <span class="o">+</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">eq_all</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"mat_per_mva_dc"</span><span class="p">,</span> <span class="n">eq_all</span><span class="p">[</span><span class="s2">"mat_per_mva"</span><span class="p">])</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">names</span><span class="p">],</span> <span class="nb">float</span><span class="p">)</span> <span class="o">*</span> <span class="n">b</span><span class="p">)[:,</span> <span class="kc">None</span><span class="p">]</span>
+    <span class="n">v</span> <span class="o">=</span> <span class="n">_Vars</span><span class="p">()</span>
+    <span class="n">NB</span> <span class="o">=</span> <span class="n">v</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"NB"</span><span class="p">,</span> <span class="n">T</span><span class="p">);</span> <span class="n">NH</span> <span class="o">=</span> <span class="n">v</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"NH"</span><span class="p">,</span> <span class="n">T</span><span class="p">);</span> <span class="n">JB</span> <span class="o">=</span> <span class="n">v</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"JB"</span><span class="p">,</span> <span class="n">T</span><span class="p">);</span> <span class="n">JH</span> <span class="o">=</span> <span class="n">v</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"JH"</span><span class="p">,</span> <span class="n">T</span><span class="p">)</span>
+    <span class="n">C</span> <span class="o">=</span> <span class="n">v</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"C"</span><span class="p">,</span> <span class="n">T</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">Cstar</span><span class="p">)</span>
+    <span class="n">pot</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">potential</span><span class="p">[</span><span class="n">n</span><span class="p">],</span> <span class="nb">float</span><span class="p">)[:</span><span class="n">T</span><span class="p">]</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">names</span><span class="p">])</span>
+    <span class="n">Xo</span> <span class="o">=</span> <span class="p">[</span><span class="n">v</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Xo</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="n">T</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">minimum</span><span class="p">(</span><span class="n">protect</span> <span class="o">*</span> <span class="n">Do</span><span class="p">[</span><span class="n">k</span><span class="p">],</span> <span class="n">pot</span><span class="p">[</span><span class="n">k</span><span class="p">]),</span> <span class="n">Do</span><span class="p">[</span><span class="n">k</span><span class="p">])</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">K</span><span class="p">)]</span>
+    <span class="n">S</span> <span class="o">=</span> <span class="p">[</span><span class="n">v</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="sa">f</span><span class="s2">"S</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="n">T</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">potential</span><span class="p">[</span><span class="n">names</span><span class="p">[</span><span class="n">k</span><span class="p">]],</span> <span class="nb">float</span><span class="p">)[:</span><span class="n">T</span><span class="p">])</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">K</span><span class="p">)]</span>
+    <span class="n">I</span> <span class="o">=</span> <span class="p">[</span><span class="n">v</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="sa">f</span><span class="s2">"I</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="n">T</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">K</span><span class="p">)]</span>
+    <span class="n">inj</span> <span class="o">=</span> <span class="kc">None</span>
+    <span class="k">if</span> <span class="n">extra_quarters</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>           <span class="c1"># additional supply of the first material, allowed in the listed quarters only</span>
+        <span class="n">ubx</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">T</span><span class="p">);</span> <span class="n">ubx</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">extra_quarters</span><span class="p">)]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">inf</span>
+        <span class="n">inj</span> <span class="o">=</span> <span class="n">v</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"inj"</span><span class="p">,</span> <span class="n">T</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">ubx</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">eq</span><span class="p">:</span>
+        <span class="n">Fpath</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">eq</span><span class="p">[</span><span class="s2">"F_path"</span><span class="p">],</span> <span class="nb">float</span><span class="p">)[:</span><span class="n">T</span><span class="p">]</span>
+        <span class="n">Pdc</span> <span class="o">=</span> <span class="n">v</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"Pdc"</span><span class="p">,</span> <span class="n">T</span><span class="p">);</span> <span class="n">Pgr</span> <span class="o">=</span> <span class="n">v</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"Pgr"</span><span class="p">,</span> <span class="n">T</span><span class="p">);</span> <span class="n">slg</span> <span class="o">=</span> <span class="n">v</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"slg"</span><span class="p">,</span> <span class="n">T</span><span class="p">)</span>
+    <span class="n">rows_eq</span><span class="p">,</span> <span class="n">b_eq</span><span class="p">,</span> <span class="n">rows_ub</span><span class="p">,</span> <span class="n">b_ub</span><span class="p">,</span> <span class="n">tags</span> <span class="o">=</span> <span class="p">[],</span> <span class="p">[],</span> <span class="p">[],</span> <span class="p">[],</span> <span class="p">[]</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">row</span><span class="p">(</span><span class="n">pairs</span><span class="p">):</span>
+        <span class="n">r</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">v</span><span class="o">.</span><span class="n">n</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">ix</span><span class="p">,</span> <span class="n">coef</span> <span class="ow">in</span> <span class="n">pairs</span><span class="p">:</span>
+            <span class="n">r</span><span class="p">[</span><span class="n">ix</span><span class="p">]</span> <span class="o">+=</span> <span class="n">coef</span>
+        <span class="k">return</span> <span class="n">r</span>
+    <span class="n">L</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">tril</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">((</span><span class="n">T</span><span class="p">,</span> <span class="n">T</span><span class="p">)))</span>
+    <span class="c1"># material balances</span>
+    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">K</span><span class="p">):</span>
+        <span class="n">I0</span> <span class="o">=</span> <span class="n">mats</span><span class="p">[</span><span class="n">names</span><span class="p">[</span><span class="n">k</span><span class="p">]][</span><span class="s2">"I0"</span><span class="p">]</span>
+        <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">T</span><span class="p">):</span>
+            <span class="n">pr</span> <span class="o">=</span> <span class="p">[(</span><span class="n">I</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">t</span><span class="p">],</span> <span class="mf">1.0</span><span class="p">),</span> <span class="p">(</span><span class="n">S</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">t</span><span class="p">],</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">),</span> <span class="p">(</span><span class="n">NB</span><span class="p">[</span><span class="n">t</span><span class="p">],</span> <span class="n">aB</span><span class="p">[</span><span class="n">k</span><span class="p">,</span> <span class="n">t</span><span class="p">]),</span> <span class="p">(</span><span class="n">NH</span><span class="p">[</span><span class="n">t</span><span class="p">],</span> <span class="n">aH</span><span class="p">[</span><span class="n">k</span><span class="p">,</span> <span class="n">t</span><span class="p">]),</span> <span class="p">(</span><span class="n">Xo</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">t</span><span class="p">],</span> <span class="mf">1.0</span><span class="p">)]</span>
+            <span class="k">if</span> <span class="n">inj</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">k</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span> <span class="n">pr</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">inj</span><span class="p">[</span><span class="n">t</span><span class="p">],</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">))</span>
+            <span class="k">if</span> <span class="n">t</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span> <span class="n">pr</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">I</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">t</span> <span class="o">-</span> <span class="mi">1</span><span class="p">],</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">))</span>
+            <span class="k">if</span> <span class="n">eq</span> <span class="ow">and</span> <span class="n">mpm</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="n">pr</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">Pdc</span><span class="p">[</span><span class="n">t</span><span class="p">],</span> <span class="n">mpm</span><span class="p">[</span><span class="n">k</span><span class="p">]))</span>
+                <span class="k">if</span> <span class="n">grid_dyn</span><span class="p">[</span><span class="n">k</span><span class="p">]:</span> <span class="n">pr</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">Pgr</span><span class="p">[</span><span class="n">t</span><span class="p">],</span> <span class="n">mpm</span><span class="p">[</span><span class="n">k</span><span class="p">]))</span>
+            <span class="n">rows_eq</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">(</span><span class="n">pr</span><span class="p">));</span> <span class="n">b_eq</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">I0</span> <span class="k">if</span> <span class="n">t</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="mf">0.0</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">T</span><span class="p">):</span>
+        <span class="c1"># construction complete before commissioning</span>
+        <span class="n">pr</span> <span class="o">=</span> <span class="p">[(</span><span class="n">JB</span><span class="p">[:</span> <span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">],</span> <span class="mf">1.0</span><span class="p">)]</span>
+        <span class="k">if</span> <span class="n">t</span> <span class="o">-</span> <span class="n">LB</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span> <span class="n">pr</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">NB</span><span class="p">[:</span> <span class="n">t</span> <span class="o">-</span> <span class="n">LB</span> <span class="o">+</span> <span class="mi">1</span><span class="p">],</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">))</span>
+        <span class="n">rows_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">(</span><span class="n">pr</span><span class="p">));</span> <span class="n">b_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">wipB</span><span class="p">[:</span> <span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">());</span> <span class="n">tags</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"constr_B"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+        <span class="n">pr</span> <span class="o">=</span> <span class="p">[(</span><span class="n">JH</span><span class="p">[:</span> <span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">],</span> <span class="mf">1.0</span><span class="p">)]</span>
+        <span class="k">if</span> <span class="n">t</span> <span class="o">-</span> <span class="n">LH</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span> <span class="n">pr</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">NH</span><span class="p">[:</span> <span class="n">t</span> <span class="o">-</span> <span class="n">LH</span> <span class="o">+</span> <span class="mi">1</span><span class="p">],</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">))</span>
+        <span class="n">rows_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">(</span><span class="n">pr</span><span class="p">));</span> <span class="n">b_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">wipH</span><span class="p">[:</span> <span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">());</span> <span class="n">tags</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"constr_H"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+        <span class="c1"># operating capacity limited by hardware and site stocks</span>
+        <span class="n">r</span> <span class="o">=</span> <span class="n">row</span><span class="p">([(</span><span class="n">C</span><span class="p">[</span><span class="n">t</span><span class="p">],</span> <span class="mf">1.0</span><span class="p">)]);</span> <span class="n">r</span><span class="p">[</span><span class="n">JH</span><span class="p">[:</span> <span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]]</span> <span class="o">-=</span> <span class="n">SH</span><span class="p">[</span><span class="n">t</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)]</span>
+        <span class="n">rows_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">r</span><span class="p">);</span> <span class="n">b_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">legH</span><span class="p">[</span><span class="n">t</span><span class="p">]);</span> <span class="n">tags</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"cap_H"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+        <span class="n">r</span> <span class="o">=</span> <span class="n">row</span><span class="p">([(</span><span class="n">C</span><span class="p">[</span><span class="n">t</span><span class="p">],</span> <span class="mf">1.0</span><span class="p">)]);</span> <span class="n">r</span><span class="p">[</span><span class="n">JB</span><span class="p">[:</span> <span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]]</span> <span class="o">-=</span> <span class="n">ai</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"headroom"</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)</span> <span class="o">*</span> <span class="n">SB</span><span class="p">[</span><span class="n">t</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)]</span>
+        <span class="n">rows_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">r</span><span class="p">);</span> <span class="n">b_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">ai</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"headroom"</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)</span> <span class="o">*</span> <span class="n">legB</span><span class="p">[</span><span class="n">t</span><span class="p">]);</span> <span class="n">tags</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"cap_B"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+        <span class="k">if</span> <span class="n">eq</span><span class="p">:</span>
+            <span class="n">rows_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">([(</span><span class="n">Pdc</span><span class="p">[</span><span class="n">t</span><span class="p">],</span> <span class="mf">1.0</span><span class="p">),</span> <span class="p">(</span><span class="n">Pgr</span><span class="p">[</span><span class="n">t</span><span class="p">],</span> <span class="mf">1.0</span><span class="p">)]));</span> <span class="n">b_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">Fpath</span><span class="p">[</span><span class="n">t</span><span class="p">]);</span> <span class="n">tags</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"F"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+            <span class="n">rows_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">([(</span><span class="n">JB</span><span class="p">[:</span> <span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">],</span> <span class="n">b</span><span class="p">),</span> <span class="p">(</span><span class="n">Pdc</span><span class="p">[:</span> <span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">],</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">)]));</span> <span class="n">b_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">eq</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"stock_dc0"</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">));</span> <span class="n">tags</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"tr_gate"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+            <span class="n">rows_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">([(</span><span class="n">Pdc</span><span class="p">[:</span> <span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">],</span> <span class="mf">1.0</span><span class="p">),</span> <span class="p">(</span><span class="n">NB</span><span class="p">[:</span> <span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">],</span> <span class="o">-</span><span class="n">b</span><span class="p">)]));</span> <span class="n">b_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">eq</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"backlog_dc0"</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">));</span> <span class="n">tags</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"tr_order"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+            <span class="n">Og</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">eq</span><span class="p">[</span><span class="s2">"Ogrid"</span><span class="p">],</span> <span class="nb">float</span><span class="p">)</span>
+            <span class="n">rows_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">([(</span><span class="n">Pgr</span><span class="p">[:</span> <span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">],</span> <span class="mf">1.0</span><span class="p">)]));</span> <span class="n">b_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">eq</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"backlog_grid0"</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span> <span class="o">+</span> <span class="n">Og</span><span class="p">[:</span> <span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">());</span> <span class="n">tags</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"gr_order"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+            <span class="n">lag</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">eq</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"grid_lag_q"</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+            <span class="n">need</span> <span class="o">=</span> <span class="n">protect</span> <span class="o">*</span> <span class="p">(</span><span class="n">Og</span><span class="p">[:</span> <span class="nb">max</span><span class="p">(</span><span class="n">t</span> <span class="o">-</span> <span class="n">lag</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">)]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+            <span class="n">rows_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">([(</span><span class="n">Pgr</span><span class="p">[:</span> <span class="n">t</span> <span class="o">+</span> <span class="mi">1</span><span class="p">],</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">),</span> <span class="p">(</span><span class="n">slg</span><span class="p">[</span><span class="n">t</span><span class="p">],</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">)]));</span> <span class="n">b_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="o">-</span><span class="n">need</span><span class="p">);</span> <span class="n">tags</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"gr_protect"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+    <span class="k">if</span> <span class="n">inj</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">extra_cap</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">rows_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">([(</span><span class="n">inj</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)]));</span> <span class="n">b_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">extra_cap</span><span class="p">);</span> <span class="n">tags</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"inj_cap"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">v</span><span class="o">.</span><span class="n">n</span><span class="p">)</span>
+    <span class="n">c</span><span class="p">[</span><span class="n">C</span><span class="p">]</span> <span class="o">=</span> <span class="o">-</span><span class="mf">0.25</span>
+    <span class="n">c</span><span class="p">[</span><span class="n">NB</span><span class="p">]</span> <span class="o">=</span> <span class="n">eps_start</span><span class="p">;</span> <span class="n">c</span><span class="p">[</span><span class="n">NH</span><span class="p">]</span> <span class="o">=</span> <span class="n">eps_start</span>
+    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">K</span><span class="p">):</span>
+        <span class="n">c</span><span class="p">[</span><span class="n">Xo</span><span class="p">[</span><span class="n">k</span><span class="p">]]</span> <span class="o">=</span> <span class="o">-</span><span class="n">eps_other</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span><span class="n">Do</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mf">1e-9</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">eq</span><span class="p">:</span>
+        <span class="n">c</span><span class="p">[</span><span class="n">slg</span><span class="p">]</span> <span class="o">=</span> <span class="n">big</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">eq</span><span class="p">[</span><span class="s2">"Ogrid"</span><span class="p">])</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mf">1e-9</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">target_C</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>                 <span class="c1"># finite intervention: least additional supply that reaches the target path</span>
+        <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">T</span><span class="p">):</span>
+            <span class="n">rows_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">([(</span><span class="n">C</span><span class="p">[</span><span class="n">t</span><span class="p">],</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">)]));</span> <span class="n">b_ub</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="o">-</span><span class="nb">float</span><span class="p">(</span><span class="n">target_C</span><span class="p">[</span><span class="n">t</span><span class="p">])</span> <span class="o">+</span> <span class="mf">1e-9</span><span class="p">);</span> <span class="n">tags</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"target"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+        <span class="n">c</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">v</span><span class="o">.</span><span class="n">n</span><span class="p">);</span> <span class="n">c</span><span class="p">[</span><span class="n">inj</span><span class="p">]</span> <span class="o">=</span> <span class="mf">1.0</span>
+    <span class="n">A_ub</span><span class="p">,</span> <span class="n">A_eq</span> <span class="o">=</span> <span class="n">sparse</span><span class="o">.</span><span class="n">csr_matrix</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">rows_ub</span><span class="p">)),</span> <span class="n">sparse</span><span class="o">.</span><span class="n">csr_matrix</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">rows_eq</span><span class="p">))</span>
+    <span class="n">tried</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">meth</span> <span class="ow">in</span> <span class="nb">dict</span><span class="o">.</span><span class="n">fromkeys</span><span class="p">((</span><span class="n">method</span><span class="p">,</span> <span class="s2">"highs-ipm"</span><span class="p">,</span> <span class="s2">"highs-ds"</span><span class="p">)):</span>     <span class="c1"># same programme, numerical fallback only</span>
+        <span class="n">res</span> <span class="o">=</span> <span class="n">linprog</span><span class="p">(</span><span class="n">c</span><span class="p">,</span> <span class="n">A_ub</span><span class="o">=</span><span class="n">A_ub</span><span class="p">,</span> <span class="n">b_ub</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">b_ub</span><span class="p">),</span> <span class="n">A_eq</span><span class="o">=</span><span class="n">A_eq</span><span class="p">,</span> <span class="n">b_eq</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">b_eq</span><span class="p">),</span> <span class="n">bounds</span><span class="o">=</span><span class="nb">list</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">v</span><span class="o">.</span><span class="n">lb</span><span class="p">,</span> <span class="n">v</span><span class="o">.</span><span class="n">ub</span><span class="p">)),</span> <span class="n">method</span><span class="o">=</span><span class="n">meth</span><span class="p">)</span>
+        <span class="n">tried</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">meth</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">res</span><span class="o">.</span><span class="n">status</span><span class="p">)))</span>
+        <span class="k">if</span> <span class="n">res</span><span class="o">.</span><span class="n">status</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">break</span>
+    <span class="k">if</span> <span class="n">res</span><span class="o">.</span><span class="n">status</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"feasibility bound: no optimum found, solver statuses </span><span class="si">{</span><span class="n">tried</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">res</span><span class="o">.</span><span class="n">message</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="n">x</span> <span class="o">=</span> <span class="n">res</span><span class="o">.</span><span class="n">x</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">status</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">solver</span><span class="o">=</span><span class="n">tried</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">0</span><span class="p">],</span> <span class="n">solver_fallback</span><span class="o">=</span><span class="nb">len</span><span class="p">(</span><span class="n">tried</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">1</span><span class="p">,</span> <span class="n">C</span><span class="o">=</span><span class="n">x</span><span class="p">[</span><span class="n">C</span><span class="p">],</span> <span class="n">Cstar</span><span class="o">=</span><span class="n">Cstar</span><span class="p">,</span> <span class="n">NB</span><span class="o">=</span><span class="n">x</span><span class="p">[</span><span class="n">NB</span><span class="p">],</span> <span class="n">NH</span><span class="o">=</span><span class="n">x</span><span class="p">[</span><span class="n">NH</span><span class="p">],</span> <span class="n">JB</span><span class="o">=</span><span class="n">x</span><span class="p">[</span><span class="n">JB</span><span class="p">],</span> <span class="n">JH</span><span class="o">=</span><span class="n">x</span><span class="p">[</span><span class="n">JH</span><span class="p">],</span>
+               <span class="n">served_GWyr</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="n">C</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">*</span> <span class="mf">0.25</span><span class="p">),</span> <span class="n">gap_GWyr</span><span class="o">=</span><span class="nb">float</span><span class="p">((</span><span class="n">Cstar</span> <span class="o">-</span> <span class="n">x</span><span class="p">[</span><span class="n">C</span><span class="p">])</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">*</span> <span class="mf">0.25</span><span class="p">),</span> <span class="n">names</span><span class="o">=</span><span class="n">names</span><span class="p">,</span>
+               <span class="n">extra</span><span class="o">=</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="n">inj</span><span class="p">]</span> <span class="k">if</span> <span class="n">inj</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="kc">None</span><span class="p">),</span> <span class="n">Xo</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">x</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">Xo</span><span class="p">]),</span> <span class="n">Do</span><span class="o">=</span><span class="n">Do</span><span class="p">,</span> <span class="n">S</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">x</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">S</span><span class="p">]),</span> <span class="n">I</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">x</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">I</span><span class="p">]),</span>
+               <span class="p">)</span>
+    <span class="n">up</span> <span class="o">=</span> <span class="o">-</span><span class="n">res</span><span class="o">.</span><span class="n">upper</span><span class="o">.</span><span class="n">marginals</span>                      <span class="c1"># &gt;= 0 : objective gain per unit of a relaxed upper bound</span>
+    <span class="n">out</span><span class="p">[</span><span class="s2">"dual_supply"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">up</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">S</span><span class="p">])</span>       <span class="c1"># GW-years per unit material per quarter</span>
+    <span class="n">um</span> <span class="o">=</span> <span class="o">-</span><span class="n">res</span><span class="o">.</span><span class="n">ineqlin</span><span class="o">.</span><span class="n">marginals</span>
+    <span class="n">tg</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">t</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">tags</span><span class="p">])</span>
+    <span class="k">if</span> <span class="n">eq</span><span class="p">:</span>
+        <span class="n">out</span><span class="p">[</span><span class="s2">"Pdc"</span><span class="p">],</span> <span class="n">out</span><span class="p">[</span><span class="s2">"Pgr"</span><span class="p">],</span> <span class="n">out</span><span class="p">[</span><span class="s2">"dual_F"</span><span class="p">]</span> <span class="o">=</span> <span class="n">x</span><span class="p">[</span><span class="n">Pdc</span><span class="p">],</span> <span class="n">x</span><span class="p">[</span><span class="n">Pgr</span><span class="p">],</span> <span class="n">um</span><span class="p">[</span><span class="n">tg</span> <span class="o">==</span> <span class="s2">"F"</span><span class="p">]</span>
+        <span class="n">out</span><span class="p">[</span><span class="s2">"slack_grid"</span><span class="p">]</span> <span class="o">=</span> <span class="n">x</span><span class="p">[</span><span class="n">slg</span><span class="p">]</span>
+    <span class="n">lo</span> <span class="o">=</span> <span class="n">res</span><span class="o">.</span><span class="n">lower</span><span class="o">.</span><span class="n">marginals</span>
+    <span class="n">out</span><span class="p">[</span><span class="s2">"dual_protect"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">lo</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">Xo</span><span class="p">])</span>      <span class="c1"># GW-years lost per unit of protected delivery</span>
+    <span class="k">return</span> <span class="n">out</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, János Abonyi, András Gelencsér.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

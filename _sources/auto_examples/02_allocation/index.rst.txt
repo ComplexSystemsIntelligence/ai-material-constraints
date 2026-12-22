@@ -1,0 +1,66 @@
+
+
+.. _sphx_glr_auto_examples_02_allocation:
+
+Allocation and protection
+-------------------------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The same fixed supply is shared out by three rules. The rule decides whether AI capacity or the other users absorb the shortage.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_allocation/images/thumb/sphx_glr_plot_01_rules_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_allocation/plot_01_rules`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Who gets the copper</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The linear programme finds the largest AI capacity when a given share of the requests of other users must be met. A small change in protection makes a large difference.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_allocation/images/thumb/sphx_glr_plot_02_protection_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_allocation/plot_02_protection`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">How much protection AI growth can bear</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/02_allocation/plot_01_rules
+   /auto_examples/02_allocation/plot_02_protection
+

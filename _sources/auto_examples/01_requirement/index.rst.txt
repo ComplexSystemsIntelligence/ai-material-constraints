@@ -1,0 +1,66 @@
+
+
+.. _sphx_glr_auto_examples_01_requirement:
+
+Copper requirement
+------------------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Most accelerators shipped after 2030 replace older hardware. New sites are only needed for growth. The example builds the Base Case with ample supply and splits hardware deliveries into the two parts.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_requirement/images/thumb/sphx_glr_plot_01_cohorts_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_requirement/plot_01_cohorts`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Replacement and growth</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="With ample supply, the simulation returns the copper that each demand case requires until 2045.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_requirement/images/thumb/sphx_glr_plot_02_demand_cases_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_requirement/plot_02_demand_cases`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Copper needed in the demand cases</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/01_requirement/plot_01_cohorts
+   /auto_examples/01_requirement/plot_02_demand_cases
+

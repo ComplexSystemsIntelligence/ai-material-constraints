@@ -1,0 +1,168 @@
+Results
+=======
+
+All numbers on this page are read from the result tables in ``results/``. "Not built" means the share of the
+planned capacity that is missing, summed over 2025–2045.
+
+Copper requirement
+------------------
+
+Most accelerators shipped after 2030 replace hardware at existing sites, and these sites need no new building
+and no new grid connection. Counting site and grid copper only for growth gives 8.8 Mt of copper
+until 2045. Applying the full copper content to every shipped megawatt gives 24.5 Mt.
+
+.. image:: _static/fig7_requirement_levers.png
+   :class: fc-figure
+   :alt: Copper requirement, prices and measures
+
+Allocation decides
+------------------
+
+.. list-table::
+   :header-rows: 1
+   :widths: 40 30 30
+
+   * - Rule
+     - AI capacity reached in 2035
+     - Requests of other users met in 2035
+   * - AI is served first
+     - 100%
+     - 82%
+   * - All users are cut equally
+     - 99%
+     - 82%
+   * - AI receives what is left
+     - 0%
+     - 83%
+   * - Price decides, strong response
+     - 100%
+     - 99%
+   * - Price decides, stress case
+     - 100%
+     - 90%
+
+The first three rows use a fixed supply that does not react to scarcity. The last two let price act on supply
+and demand. AI capacity is reached under price allocation because copper is only about
+1.3% of the cost of an AI data centre, so AI demand is assumed to react little to its price.
+If AI investment reacted much more strongly, less capacity would be built.
+
+.. image:: _static/fig5_bound.png
+   :class: fc-figure
+   :alt: AI capacity under alternative allocation rules
+
+Protection turns this around. With 99% of the requests of other users protected,
+26% of the planned AI capacity is not built. With 95% protected, the gap
+disappears in the Base Case.
+
+When copper begins to limit AI
+------------------------------
+
+The chart shows the share of capacity not built for different growth rates, levels of protection and copper
+content per megawatt. The Base Case has a growth multiple of 1.
+
+.. image:: _static/fig6_thresholds.png
+   :class: fc-figure
+   :alt: Capacity not built by growth, protection and copper intensity
+
+Falling ore grades
+------------------
+
+Known mine projects already imply a decline after 2030. Ore grades may fall faster. An additional decline of
+1.5% a year, close to the historical fall in ore grade, gives the following picture for 2045.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 44 28 28
+
+   * - 
+     - Known projects only
+     - Extra decline of 1.5% a year
+   * - Mine output
+     - 18.1 Mt
+     - 14.5 Mt
+   * - AI capacity reached
+     - 100%
+     - 99%
+   * - Requests of other users met
+     - 80%
+     - 69%
+   * - Not built if 95% of other requests are protected
+     - 0.0%
+     - 9.1%
+
+The first three rows assume price allocation with a weak response. Prices reach the upper limit of the model
+around 2035, so this is a stress test and not a forecast.
+
+.. image:: _static/fig_geology.png
+   :class: fc-figure
+   :alt: Effect of a faster decline of mine output
+
+Trade disruption
+----------------
+
+If 20% of mine output is missing from the market between 2028 and 2032, AI still reaches its planned capacity
+under price allocation. Other users receive 91% to
+97% of their requests. With 95% protection, the fast-growth case
+loses 22.7% of its capacity, compared with 1.6% without the
+disruption.
+
+Waiting for electricity
+-----------------------
+
+A finished site without a power connection adds no capacity. The table gives the share of planned capacity
+lost when new sites wait longer than expected.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Extra wait
+     - 25% of sites affected
+     - 50% of sites
+     - All new sites
+   * - 1 year
+     - 1.7%
+     - 3.5%
+     - 6.9%
+   * - 2 years
+     - 3.4%
+     - 6.8%
+     - 13.6%
+   * - 3 years
+     - 5.0%
+     - 10.0%
+     - 20.0%
+   * - 4 years
+     - 6.5%
+     - 13.1%
+     - 26.1%
+
+Even one extra year at a quarter of the sites costs more capacity than copper scarcity does under price
+allocation.
+
+Transformers and gallium
+------------------------
+
+Developers who order transformers early lose almost no capacity. Those who do not lose up to
+5.1% in the fast-growth case. Shortages of electrical steel affect grid equipment most.
+Gallium limits AI mainly through refining capacity, and its content in the hardware matters little.
+A two-year loss of almost all primary supply cuts capacity in 2028 to 61%–66% of the plan.
+
+.. image:: _static/figD2_stress.png
+   :class: fc-figure
+   :alt: Transformer and gallium stress tests
+
+What helps
+----------
+
+With full protection of other users, 20% more recycled copper almost closes the Base Case gap. Using less copper at
+sites, or keeping hardware one year longer, lowers it from 39% to 37%.
+Measures that act on the whole copper market therefore support more capacity than savings inside data
+centres. Their costs have not been compared.
+
+What the results do not say
+---------------------------
+
+- They are scenarios, not forecasts, and no probabilities are attached to them.
+- The model is global. It does not follow trade between regions.
+- It does not include financing, cancelled projects or the manufacture of gas turbines.
+- Capacity is measured as electrical power. Gains in computing per watt are not counted.
