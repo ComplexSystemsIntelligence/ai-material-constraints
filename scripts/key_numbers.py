@@ -1,4 +1,4 @@
-"""Named key numbers quoted in the article, read from the result tables."""
+"""Named key key numbers, read from the result tables."""
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 import numpy as np, pandas as pd
@@ -125,7 +125,7 @@ kn("roll_mine_best_margin", (RO_[RO_.variable == "mine"].trend_mape - RO_[RO_.va
 kn("roll_epsK_max", RO_.eps_K.max(), "", "rolling origin"); kn("roll_epsl_max", RO_.eps_l.max(), "", "rolling origin")
 rc = pd.read_csv("data/model/cu_rate_closure.csv").set_index("param")["value"]
 for k in rc.index: kn(f"rate_{k}", rc[k], "", "rate closure")
-# ---- inputs quoted in the article ---------------------------------------------------------
+# ---- inputs reported ---------------------------------------------------------
 for k_, r_ in D["MP"].iterrows():
     for w_ in ("value", "low", "high"):
         if pd.notna(r_[w_]): kn(f"mp_{k_}_{w_}", r_[w_], r_["unit"], "model_parameters")

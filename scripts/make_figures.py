@@ -1,4 +1,4 @@
-"""Figures of the article. The result figures are drawn from the result tables; the two figures that
+"""Figures. The result figures are drawn from the result tables; the two figures that
 introduce the demand cases and the copper market are computed from the inputs and the parameter sets."""
 import sys, pathlib
 import numpy as np, pandas as pd

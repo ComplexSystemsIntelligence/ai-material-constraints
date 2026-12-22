@@ -1,0 +1,9 @@
+sphinx>=7
+pydata-sphinx-theme>=0.15
+sphinx-gallery>=0.15
+sphinx-design>=0.5
+sphinx-copybutton
+numpy
+scipy
+pandas
+matplotlib

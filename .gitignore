@@ -3,3 +3,10 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 .DS_Store
+
+docs/_build/
+docs/_generated/
+docs/results.rst
+docs/auto_examples/
+docs/sg_execution_times.rst
+docs/_static/fig*.png

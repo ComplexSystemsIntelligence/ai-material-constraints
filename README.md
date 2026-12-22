@@ -1,8 +1,8 @@
 # Material constraints on AI infrastructure growth
 
-Can material supply keep pace with the planned growth of AI data centres? This repository holds the model, the input data, the stored results and an executed notebook that reproduce the article
+Can material supply keep pace with the planned growth of AI data centres? This repository holds a global, quarterly stock-flow model of copper, transformers, electrical steel and gallium, with its input data, stored results and an executed notebook that reproduces them.
 
-J. Abonyi, A. Gelencsér. *Material constraints on AI infrastructure growth: a dynamic assessment of feasible data-centre capacity.* Manuscript for *Resources Policy* (2026).
+Documentation, results and examples: https://complexsystemsintelligence.github.io/ai-material-constraints/
 
 ## The model
 
@@ -34,7 +34,6 @@ python scripts/calibrate_copper.py      # about 6 minutes; optional, its outputs
 python scripts/run_experiments.py       # about 2 minutes
 python scripts/key_numbers.py
 python scripts/make_figures.py
-python scripts/make_tex_inputs.py       # numbers and table rows of the manuscript
 ```
 
 `AI_material_constraints_reproduction.ipynb` performs the same steps in one pass and also runs in [Google Colab](https://colab.research.google.com/github/ComplexSystemsIntelligence/ai-material-constraints/blob/main/AI_material_constraints_reproduction.ipynb). It takes about ten minutes.
@@ -44,12 +43,13 @@ python scripts/make_tex_inputs.py       # numbers and table rows of the manuscri
 | Path | Content |
 |---|---|
 | `aimat/` | cohorts, supply representations, simulation core, feasibility bound, scenario builder, historical copper run |
-| `scripts/` | calibration, experiments E1-E14, key numbers, figures, manuscript inputs, notebook builder |
+| `scripts/` | calibration, experiments E1-E14, key numbers, figures, notebook builder |
 | `tests/` | unit tests of balances, allocation, order book, production pipeline, scrap flows and limit cases |
 | `data/model/` | input tables of the model; `model_parameters.csv` gives value, range, unit, status and source of each parameter |
 | `data/registry/` | parameter registry with source locators, bibliography of the sources, log and coding of the literature search |
-| `results/` | one CSV per experiment and `key_numbers.csv` with every number quoted in the article |
-| `figures/` | figures of the article (PDF and PNG) |
+| `results/` | one CSV per experiment and `key_numbers.csv` with the key numbers |
+| `examples/`, `docs/` | example gallery and sources of the documentation site |
+| `figures/` | figures (PDF and PNG) |
 
 | Experiment | Content |
 |---|---|
@@ -80,4 +80,4 @@ This work was supported by the National Research, Development and Innovation Off
 
 ## Citation and licence
 
-Please cite the article and this repository (`CITATION.cff`). Code: MIT. Data compiled by the authors and results: CC BY 4.0. Values taken from third parties remain subject to the terms of their sources; see [data/README.md](data/README.md).
+Please cite this repository (`CITATION.cff`). Code: MIT. Data compiled by the authors and results: CC BY 4.0. Values taken from third parties remain subject to the terms of their sources; see [data/README.md](data/README.md).

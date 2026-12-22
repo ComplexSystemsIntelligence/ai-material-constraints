@@ -9,19 +9,17 @@ wf = lambda path: code(f"%%writefile {path}\n" + (R / path).read_text().rstrip("
 md("""
 # Material constraints on AI infrastructure growth: reproduction notebook
 
-This notebook contains the complete implementation and reproduces every table and figure of the article
-*Material constraints on AI infrastructure growth: a dynamic assessment of feasible data-centre capacity*
-(J. Abonyi and A. Gelencsér).
+This notebook contains the complete implementation and reproduces every result table and figure (J. Abonyi and A. Gelencsér).
 
 The model is global and quarterly (2025Q1–2045Q4). Its endpoint is the AI IT capacity (GW) that the supply of
-copper, grain-oriented electrical steel, power transformers and gallium can support. The notebook proceeds in the order of the article:
+copper, grain-oriented electrical steel, power transformers and gallium can support. The notebook proceeds in this order:
 
 1. input tables (public sources; each row carries its source and status),
 2. the model code (cohorts, supply, simulation core, feasibility bound, scenario builder),
 3. calibration and validation of the copper cycle on 1997–2025 data,
 4. unit tests of the balances,
 5. simulation experiments E1–E12,
-6. the figures and the numbers quoted in the article.
+6. the figures and the key numbers.
 
 Running all cells takes about ten minutes on a standard Colab instance; the calibration with its rolling-origin and
 synthetic-recovery tests accounts for most of it. Nothing is downloaded except the `SALib` package (and `pytest` if it is missing).
@@ -208,19 +206,19 @@ E14 = pd.read_csv('results/E14_trade_power.csv')
 for k in ('trade_market', 'trade_bound', 'power'): display(E14[E14.kind == k].dropna(axis=1, how='all').drop(columns='kind').round(3))
 """)
 
-md("## 7. Numbers quoted in the article\nEvery number in the text of the article is read from `results/key_numbers.csv`, which the next script derives from the result tables.")
+md("## 7. Key numbers\nEvery number in the text of the study is read from `results/key_numbers.csv`, which the next script derives from the result tables.")
 wf("scripts/key_numbers.py")
 code("%run scripts/key_numbers.py\nKN = pd.read_csv('results/key_numbers.csv', index_col=0)\nKN.loc[['C2030_base', 'C2035_base', 'C2035_liftoff', 'aicu_base', 'E4_flat_cum_Mt', 'pot_over_comp_2035', 'env_base_central_p1.0_gap', 'env_base_central_p0.95_gap', 'B2_announced_strong_base_P2035', 'B2_announced_weak_base_P2035', 'B2_replenish_weak_base_P2035', 'disp_median', 'dual_GWyr_per_Mt']]")
 
 
-md("## 8. Figures\nFigure 3 of the article (structure of the model) and Figure B.1 (transformer chain) are drawn in the manuscript source and are not produced here.")
+md("## 8. Figures\nThe next script draws all figures from the result tables and the inputs.")
 wf("scripts/make_figures.py")
 code("%run scripts/make_figures.py")
-for f, t in (("fig1_demand_cases", "Figure 1. Demand cases and the composition of hardware shipments."), ("fig2_screening", "Figure 2. Screening of material demand against world supply."),
-             ("fig4_copper_response", "Figure 4. The three relations of the copper market: price against stocks, and the response of demand and of mine capacity to a doubling of the price."),
-             ("fig5_bound", "Figure 5. Served AI capacity by allocation rule and the feasibility bound."), ("fig6_thresholds", "Figure 6. Activation thresholds of the copper constraint."),
-             ("fig_geology", "Figure 7. Mine output that declines faster than the project list."), ("fig7_requirement_levers", "Figure 8. Cohort accounting, price paths and levers."), ("figC1_history", "Figure C.1. Copper cycle against history; the shaded years were not used in the fit."),
-             ("figD1_sensitivity", "Figure D.1. Global sensitivity analysis."), ("figD2_stress", "Figure D.2. Gallium and transformer stress tests.")):
+for f, t in (("fig1_demand_cases", "Demand cases and the composition of hardware shipments."), ("fig2_screening", "Screening of material demand against world supply."),
+             ("fig4_copper_response", "The three relations of the copper market: price against stocks, and the response of demand and of mine capacity to a doubling of the price."),
+             ("fig5_bound", "Served AI capacity by allocation rule and the feasibility bound."), ("fig6_thresholds", "Activation thresholds of the copper constraint."),
+             ("fig_geology", "Mine output that declines faster than the project list."), ("fig7_requirement_levers", "Cohort accounting, price paths and levers."), ("figC1_history", "Copper cycle against history; the shaded years were not used in the fit."),
+             ("figD1_sensitivity", "Global sensitivity analysis."), ("figD2_stress", "Gallium and transformer stress tests.")):
     md(f"**{t}**"); code(f"from IPython.display import Image\nImage('figures/{f}.png', width=900)")
 md("""
 ## 9. Changing an assumption
