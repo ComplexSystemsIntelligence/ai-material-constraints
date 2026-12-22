@@ -1,0 +1,6 @@
+material,share,source,status,registry_id
+Ga,0.11,"IEA Energy and AI (2025): all data centres in 2030, share of 2024 demand",scenario,ai_iea_dc_mineral_share_2030_ga
+REE,0.03,"IEA Energy and AI (2025): all data centres in 2030, share of 2024 demand",scenario,ai_iea_dc_mineral_share_2030_ree
+Si,0.02,"IEA Energy and AI (2025): all data centres in 2030, share of 2024 demand",scenario,ai_iea_dc_mineral_share_2030_si
+Cu,0.02,"IEA Energy and AI (2025): all data centres in 2030, share of 2024 demand",scenario,ai_iea_dc_mineral_share_2030_cu
+Sn,0.1052287802967232,"trade press (1200-1500 t per GW), unconfirmed; with 2035 shipments",press_unconfirmed,min_Sn_per_GW_AI_press

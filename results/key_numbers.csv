@@ -1,0 +1,2356 @@
+,value,unit,source
+C2030_headwinds,62.4940684004482,GW IT,E1
+C2035_headwinds,77.93223268740198,GW IT,E1
+C2045_headwinds,82.28961363180271,GW IT,E1
+aicu_headwinds,6.247970106301955,Mt,E1
+B1_ai_priority_headwinds_r2030,0.9999963452152208,,E1
+B1_ai_priority_headwinds_r2035,0.9999983411351592,,E1
+B1_ai_priority_headwinds_r2045,0.9999982698609696,,E1
+B1_ai_priority_headwinds_gap,4.889662587942415e-05,,E1
+B1_ai_priority_headwinds_others2035,0.822953546644976,,E1
+B1_ai_priority_headwinds_others2045,0.6433484803437669,,E1
+B1_prorata_headwinds_r2030,0.999093866078356,,E1
+B1_prorata_headwinds_r2035,0.987870193894173,,E1
+B1_prorata_headwinds_r2045,0.9655611029048736,,E1
+B1_prorata_headwinds_gap,0.0145623873193257,,E1
+B1_prorata_headwinds_others2035,0.8230520046990777,,E1
+B1_prorata_headwinds_others2045,0.6435542495752866,,E1
+B1_ai_residual_headwinds_r2030,0.9334942339014703,,E1
+B1_ai_residual_headwinds_r2035,-1.359015404872983e-15,,E1
+B1_ai_residual_headwinds_r2045,5.027289562814337e-16,,E1
+B1_ai_residual_headwinds_gap,0.723978489144881,,E1
+B1_ai_residual_headwinds_others2035,0.8300725927521191,,E1
+B1_ai_residual_headwinds_others2045,0.6527202556436346,,E1
+B2_announced_strong_headwinds_r2035,0.9999983411351592,,E1
+B2_announced_strong_headwinds_gap,4.889662587942415e-05,,E1
+B3_announced_strong_headwinds_r2035,1.0,,E1
+B3_announced_strong_headwinds_gap,0.0002548148790153,,E1
+B2_announced_strong_headwinds_P2030,0.908207226079136,,E1
+B2_announced_strong_headwinds_P2035,1.2144804420781543,,E1
+B2_announced_strong_headwinds_P2040,1.4307186776902698,,E1
+B2_announced_strong_headwinds_P2045,1.6039119831780435,,E1
+B2_announced_strong_headwinds_others_2035,0.9856677134978276,,E1
+B2_announced_strong_headwinds_others_2045,0.8738125808465569,,E1
+B2_announced_strong_headwinds_mine_2035,23.97481278035022,,E1
+B2_announced_strong_headwinds_sec_2035,7.10571336651484,,E1
+B2_announced_strong_headwinds_mine_2045,21.109256713576627,,E1
+B2_announced_strong_headwinds_sec_2045,9.171899408135424,,E1
+B2_replenish_weak_headwinds_r2035,0.9999983411351592,,E1
+B2_replenish_weak_headwinds_gap,4.889662587942415e-05,,E1
+B3_replenish_weak_headwinds_r2035,1.0,,E1
+B3_replenish_weak_headwinds_gap,0.0002548148790153,,E1
+B2_replenish_weak_headwinds_P2030,0.674052835867325,,E1
+B2_replenish_weak_headwinds_P2035,0.5487078683657202,,E1
+B2_replenish_weak_headwinds_P2040,0.3961565933571597,,E1
+B2_replenish_weak_headwinds_P2045,0.2984958291123454,,E1
+B2_replenish_weak_headwinds_others_2035,1.0637517717547924,,E1
+B2_replenish_weak_headwinds_others_2045,1.13380978312985,,E1
+B2_replenish_weak_headwinds_mine_2035,29.605430283442512,,E1
+B2_replenish_weak_headwinds_sec_2035,6.693947151191809,,E1
+B2_replenish_weak_headwinds_mine_2045,35.509677370854,,E1
+B2_replenish_weak_headwinds_sec_2045,7.143137253211237,,E1
+B2_announced_weak_headwinds_r2035,0.9999983411351592,,E1
+B2_announced_weak_headwinds_gap,5.338319297756272e-05,,E1
+B3_announced_weak_headwinds_r2035,1.0,,E1
+B3_announced_weak_headwinds_gap,0.0002555509424903,,E1
+B2_announced_weak_headwinds_P2030,0.999208299777268,,E1
+B2_announced_weak_headwinds_P2035,2.4749540557034257,,E1
+B2_announced_weak_headwinds_P2040,5.950209993975557,,E1
+B2_announced_weak_headwinds_P2045,9.598453341066785,,E1
+B2_announced_weak_headwinds_others_2035,0.8976457074638835,,E1
+B2_announced_weak_headwinds_others_2045,0.8074725950284679,,E1
+B2_announced_weak_headwinds_mine_2035,21.940338295821785,,E1
+B2_announced_weak_headwinds_sec_2035,8.52668307063524,,E1
+B2_announced_weak_headwinds_mine_2045,18.074384013631946,,E1
+B2_announced_weak_headwinds_sec_2045,11.9038908186281,,E1
+C2030_base,74.26863730670348,GW IT,E1
+C2035_base,106.43476279889305,GW IT,E1
+C2045_base,113.19982528738734,GW IT,E1
+aicu_base,8.829613051699276,Mt,E1
+B1_ai_priority_base_r2030,0.99999511649145,,E1
+B1_ai_priority_base_r2035,0.9999977713993808,,E1
+B1_ai_priority_base_r2045,0.9999984566023572,,E1
+B1_ai_priority_base_gap,8.300288975925834e-05,,E1
+B1_ai_priority_base_others2035,0.8208114300960068,,E1
+B1_ai_priority_base_others2045,0.6405052392073609,,E1
+B1_prorata_base_r2030,0.9977632876938032,,E1
+B1_prorata_base_r2035,0.9872264365967997,,E1
+B1_prorata_base_r2045,0.9669773289634684,,E1
+B1_prorata_base_gap,0.0155811162690737,,E1
+B1_prorata_base_others2035,0.8208995130045572,,E1
+B1_prorata_base_others2045,0.6407703927909913,,E1
+B1_ai_residual_base_r2030,0.7402399263500467,,E1
+B1_ai_residual_base_r2035,-5.888676546371022e-16,,E1
+B1_ai_residual_base_r2045,2.6632379446298867e-16,,E1
+B1_ai_residual_base_gap,0.7975066094745062,,E1
+B1_ai_residual_base_others2035,0.8300725927521191,,E1
+B1_ai_residual_base_others2045,0.6527202556436346,,E1
+B2_announced_strong_base_r2035,0.9999977713993808,,E1
+B2_announced_strong_base_gap,8.300288975925834e-05,,E1
+B3_announced_strong_base_r2035,1.0,,E1
+B3_announced_strong_base_gap,0.0003673807005234,,E1
+B2_announced_strong_base_P2030,0.920810908048243,,E1
+B2_announced_strong_base_P2035,1.2089002776570672,,E1
+B2_announced_strong_base_P2040,1.4329552613110588,,E1
+B2_announced_strong_base_P2045,1.6093186574526923,,E1
+B2_announced_strong_base_others_2035,0.9861245259650302,,E1
+B2_announced_strong_base_others_2045,0.8728208944540397,,E1
+B2_announced_strong_base_mine_2035,24.0520413358332,,E1
+B2_announced_strong_base_sec_2035,7.107042637844124,,E1
+B2_announced_strong_base_mine_2045,21.15113435694423,,E1
+B2_announced_strong_base_sec_2045,9.200546242598026,,E1
+B2_replenish_weak_base_r2035,0.9999977713993808,,E1
+B2_replenish_weak_base_gap,8.300288975925834e-05,,E1
+B3_replenish_weak_base_r2035,1.0,,E1
+B3_replenish_weak_base_gap,0.0003673807005234,,E1
+B2_replenish_weak_base_P2030,0.6983367345064925,,E1
+B2_replenish_weak_base_P2035,0.5451312362217837,,E1
+B2_replenish_weak_base_P2040,0.3970247162151445,,E1
+B2_replenish_weak_base_P2045,0.3010426876861147,,E1
+B2_replenish_weak_base_others_2035,1.0653453323422564,,E1
+B2_replenish_weak_base_others_2045,1.1329130254736883,,E1
+B2_replenish_weak_base_mine_2035,29.697144689970745,,E1
+B2_replenish_weak_base_sec_2035,6.728410211495388,,E1
+B2_replenish_weak_base_mine_2045,35.54220287222366,,E1
+B2_replenish_weak_base_sec_2045,7.180566598255702,,E1
+B2_announced_weak_base_r2035,0.9999977713993808,,E1
+B2_announced_weak_base_gap,8.300288975925834e-05,,E1
+B3_announced_weak_base_r2035,1.0,,E1
+B3_announced_weak_base_gap,0.0003711525674944,,E1
+B2_announced_weak_base_P2030,1.0375644454841346,,E1
+B2_announced_weak_base_P2035,2.4706372106740884,,E1
+B2_announced_weak_base_P2040,5.928291413800503,,E1
+B2_announced_weak_base_P2045,8.770414843750144,,E1
+B2_announced_weak_base_others_2035,0.8990008139131266,,E1
+B2_announced_weak_base_others_2045,0.8032995633685731,,E1
+B2_announced_weak_base_mine_2035,22.01094528338397,,E1
+B2_announced_weak_base_sec_2035,8.559020257191554,,E1
+B2_announced_weak_base_mine_2045,18.084326817474423,,E1
+B2_announced_weak_base_sec_2045,11.92114193886718,,E1
+C2030_liftoff,80.93745498406446,GW IT,E1
+C2035_liftoff,156.68456626356436,GW IT,E1
+C2045_liftoff,167.69458347150226,GW IT,E1
+aicu_liftoff,13.062790348483606,Mt,E1
+B1_ai_priority_liftoff_r2030,0.999995015145794,,E1
+B1_ai_priority_liftoff_r2035,0.9999960523746908,,E1
+B1_ai_priority_liftoff_r2045,0.9999987268236732,,E1
+B1_ai_priority_liftoff_gap,8.282277974563987e-05,,E1
+B1_ai_priority_liftoff_others2035,0.8170596791254348,,E1
+B1_ai_priority_liftoff_others2045,0.636009491016525,,E1
+B1_prorata_liftoff_r2030,0.996273562626526,,E1
+B1_prorata_liftoff_r2035,0.9837917382193474,,E1
+B1_prorata_liftoff_r2045,0.9652078933734048,,E1
+B1_prorata_liftoff_gap,0.017576455720216,,E1
+B1_prorata_liftoff_others2035,0.8171021152227911,,E1
+B1_prorata_liftoff_others2045,0.6362552379157137,,E1
+B1_ai_residual_liftoff_r2030,0.6008178609361836,,E1
+B1_ai_residual_liftoff_r2035,-2.493450276221942e-16,,E1
+B1_ai_residual_liftoff_r2045,1.0375141821946548e-16,,E1
+B1_ai_residual_liftoff_gap,0.8641946750048307,,E1
+B1_ai_residual_liftoff_others2035,0.8300725927521191,,E1
+B1_ai_residual_liftoff_others2045,0.6527202556436346,,E1
+B2_announced_strong_liftoff_r2035,0.9999960523746908,,E1
+B2_announced_strong_liftoff_gap,8.282277974563987e-05,,E1
+B3_announced_strong_liftoff_r2035,1.0,,E1
+B3_announced_strong_liftoff_gap,0.000301756857103,,E1
+B2_announced_strong_liftoff_P2030,0.9515088201604152,,E1
+B2_announced_strong_liftoff_P2035,1.1732669483179168,,E1
+B2_announced_strong_liftoff_P2040,1.4259079880618777,,E1
+B2_announced_strong_liftoff_P2045,1.617313309602182,,E1
+B2_announced_strong_liftoff_others_2035,0.9912941824202164,,E1
+B2_announced_strong_liftoff_others_2045,0.8710532221591482,,E1
+B2_announced_strong_liftoff_mine_2035,24.30031051301432,,E1
+B2_announced_strong_liftoff_sec_2035,7.103670588442097,,E1
+B2_announced_strong_liftoff_mine_2045,21.21002587086642,,E1
+B2_announced_strong_liftoff_sec_2045,9.250798331349294,,E1
+B2_replenish_weak_liftoff_r2035,0.9999960523746908,,E1
+B2_replenish_weak_liftoff_gap,8.282277974563987e-05,,E1
+B3_replenish_weak_liftoff_r2035,1.0,,E1
+B3_replenish_weak_liftoff_gap,0.000301756857103,,E1
+B2_replenish_weak_liftoff_P2030,0.7623489107807645,,E1
+B2_replenish_weak_liftoff_P2035,0.5294661763190488,,E1
+B2_replenish_weak_liftoff_P2040,0.3976543639392864,,E1
+B2_replenish_weak_liftoff_P2045,0.3053045277986131,,E1
+B2_replenish_weak_liftoff_others_2035,1.070770500729041,,E1
+B2_replenish_weak_liftoff_others_2045,1.131383829104209,,E1
+B2_replenish_weak_liftoff_mine_2035,29.93896093223453,,E1
+B2_replenish_weak_liftoff_sec_2035,6.8180543495309855,,E1
+B2_replenish_weak_liftoff_mine_2045,35.590078483450384,,E1
+B2_replenish_weak_liftoff_sec_2045,7.246162539673144,,E1
+B2_announced_weak_liftoff_r2035,0.9999960523746908,,E1
+B2_announced_weak_liftoff_gap,8.282277974563987e-05,,E1
+B3_announced_weak_liftoff_r2035,1.0,,E1
+B3_announced_weak_liftoff_gap,0.000301756857103,,E1
+B2_announced_weak_liftoff_P2030,1.1378658072471814,,E1
+B2_announced_weak_liftoff_P2035,2.43738813062429,,E1
+B2_announced_weak_liftoff_P2040,5.910322437487044,,E1
+B2_announced_weak_liftoff_P2045,9.51636249122275,,E1
+B2_announced_weak_liftoff_others_2035,0.904918429597084,,E1
+B2_announced_weak_liftoff_others_2045,0.8016824192972213,,E1
+B2_announced_weak_liftoff_mine_2035,22.1956248114313,,E1
+B2_announced_weak_liftoff_sec_2035,8.667564317280842,,E1
+B2_announced_weak_liftoff_mine_2045,18.153911985514128,,E1
+B2_announced_weak_liftoff_sec_2045,11.977516360500664,,E1
+C2030_stall,74.26863730670348,GW IT,E1
+C2035_stall,74.26897468236687,GW IT,E1
+C2045_stall,74.26885142779524,GW IT,E1
+aicu_stall,5.852835693021023,Mt,E1
+B1_ai_priority_stall_r2030,0.99999511649145,,E1
+B1_ai_priority_stall_r2035,0.9999996591090078,,E1
+B1_ai_priority_stall_r2045,0.999997999539448,,E1
+B1_ai_priority_stall_gap,0.0001104718647146,,E1
+B1_ai_priority_stall_others2035,0.8252531394398962,,E1
+B1_ai_priority_stall_others2045,0.6436383343726075,,E1
+B1_prorata_stall_r2030,0.9987181685211376,,E1
+B1_prorata_stall_r2035,0.9862132726696043,,E1
+B1_prorata_stall_r2045,0.958129014150108,,E1
+B1_prorata_stall_gap,0.0138994295750063,,E1
+B1_prorata_stall_others2035,0.8252783152797643,,E1
+B1_prorata_stall_others2045,0.6435517097678902,,E1
+B1_ai_residual_stall_r2030,0.8698696109574369,,E1
+B1_ai_residual_stall_r2035,-3.8681498863690456e-15,,E1
+B1_ai_residual_stall_r2045,8.472915287368313e-16,,E1
+B1_ai_residual_stall_gap,0.6933160058304729,,E1
+B1_ai_residual_stall_others2035,0.8300725927521191,,E1
+B1_ai_residual_stall_others2045,0.6527202556436346,,E1
+B2_announced_strong_stall_r2035,0.9999996591090078,,E1
+B2_announced_strong_stall_gap,0.0001104718647146,,E1
+B3_announced_strong_stall_r2035,1.0,,E1
+B3_announced_strong_stall_gap,0.0004936115365542,,E1
+B2_announced_strong_stall_P2030,0.8745458704783984,,E1
+B2_announced_strong_stall_P2035,1.1907802197326411,,E1
+B2_announced_strong_stall_P2040,1.424350376225406,,E1
+B2_announced_strong_stall_P2045,1.596622956304152,,E1
+B2_announced_strong_stall_others_2035,0.9876714916620976,,E1
+B2_announced_strong_stall_others_2045,0.8741260693721123,,E1
+B2_announced_strong_stall_mine_2035,23.964294814640173,,E1
+B2_announced_strong_stall_sec_2035,7.113869551957367,,E1
+B2_announced_strong_stall_mine_2045,21.10577734201035,,E1
+B2_announced_strong_stall_sec_2045,9.180519028632553,,E1
+B2_replenish_weak_stall_r2035,0.9999996591090078,,E1
+B2_replenish_weak_stall_gap,0.0001104718647146,,E1
+B3_replenish_weak_stall_r2035,1.0,,E1
+B3_replenish_weak_stall_gap,0.0004936115365542,,E1
+B2_replenish_weak_stall_P2030,0.634488052661556,,E1
+B2_replenish_weak_stall_P2035,0.5480731043887517,,E1
+B2_replenish_weak_stall_P2040,0.397481977169173,,E1
+B2_replenish_weak_stall_P2045,0.2982669629425127,,E1
+B2_replenish_weak_stall_others_2035,1.063466984229507,,E1
+B2_replenish_weak_stall_others_2045,1.1336590165405254,,E1
+B2_replenish_weak_stall_mine_2035,29.540552274009947,,E1
+B2_replenish_weak_stall_sec_2035,6.678797557019617,,E1
+B2_replenish_weak_stall_mine_2045,35.50749187725012,,E1
+B2_replenish_weak_stall_sec_2045,7.1459360866014645,,E1
+B2_announced_weak_stall_r2035,0.9999996591090078,,E1
+B2_announced_weak_stall_gap,0.0001135171003771,,E1
+B3_announced_weak_stall_r2035,1.0,,E1
+B3_announced_weak_stall_gap,0.0004945431701348,,E1
+B2_announced_weak_stall_P2030,0.9390637327002876,,E1
+B2_announced_weak_stall_P2035,2.463673502406401,,E1
+B2_announced_weak_stall_P2040,5.940144219023702,,E1
+B2_announced_weak_stall_P2045,9.110800162560146,,E1
+B2_announced_weak_stall_others_2035,0.8978012483986927,,E1
+B2_announced_weak_stall_others_2045,0.8000727869891835,,E1
+B2_announced_weak_stall_mine_2035,21.893008584315943,,E1
+B2_announced_weak_stall_sec_2035,8.503895838822405,,E1
+B2_announced_weak_stall_mine_2045,18.0710807160922,,E1
+B2_announced_weak_stall_sec_2045,11.917220635471686,,E1
+env_headwinds_low_p0.0_gap,4.67263613226287e-05,,E2
+env_headwinds_low_p0.0_others,0.8322506413141508,,E2
+env_headwinds_low_p0.0_aicu,1.6164853091926783,Mt,E2
+env_headwinds_low_p0.9_gap,4.67263613226287e-05,,E2
+env_headwinds_low_p0.9_others,0.8322506415627882,,E2
+env_headwinds_low_p0.9_aicu,1.6164851387148922,Mt,E2
+env_headwinds_low_p0.95_gap,4.67263613226287e-05,,E2
+env_headwinds_low_p0.95_others,0.8322506409761559,,E2
+env_headwinds_low_p0.95_aicu,1.6164855409383927,Mt,E2
+env_headwinds_low_p0.98_gap,4.67263613226287e-05,,E2
+env_headwinds_low_p0.98_others,0.832250640976156,,E2
+env_headwinds_low_p0.98_aicu,1.616485540938393,Mt,E2
+env_headwinds_low_p0.99_gap,4.67263613226287e-05,,E2
+env_headwinds_low_p0.99_others,0.8322506411530787,,E2
+env_headwinds_low_p0.99_aicu,1.616485419631516,Mt,E2
+env_headwinds_low_p1.0_gap,4.67263613226287e-05,,E2
+env_headwinds_low_p1.0_others,0.8322506413758816,,E2
+env_headwinds_low_p1.0_aicu,1.6164852668671446,Mt,E2
+env_headwinds_central_p0.0_gap,4.67263613226287e-05,,E2
+env_headwinds_central_p0.0_others,0.8262880859667966,,E2
+env_headwinds_central_p0.0_aicu,5.704702248173157,Mt,E2
+env_headwinds_p0.0_r2030,1.0,,E2
+env_headwinds_p0.0_r2035,1.0,,E2
+env_headwinds_p0.0_r2045,1.0,,E2
+env_headwinds_central_p0.9_gap,4.67263613226287e-05,,E2
+env_headwinds_central_p0.9_others,0.826288083487986,,E2
+env_headwinds_central_p0.9_aicu,5.70470394776585,Mt,E2
+env_headwinds_p0.9_r2030,1.0,,E2
+env_headwinds_p0.9_r2035,1.0,,E2
+env_headwinds_p0.9_r2045,1.0,,E2
+env_headwinds_central_p0.95_gap,4.67263613226287e-05,,E2
+env_headwinds_central_p0.95_others,0.8262880842989337,,E2
+env_headwinds_central_p0.95_aicu,5.704703391740796,Mt,E2
+env_headwinds_p0.95_r2030,1.0,,E2
+env_headwinds_p0.95_r2035,1.0,,E2
+env_headwinds_p0.95_r2045,1.0,,E2
+env_headwinds_central_p0.98_gap,0.0008052855242373,,E2
+env_headwinds_central_p0.98_others,0.8265041835037213,,E2
+env_headwinds_central_p0.98_aicu,5.5565353030530025,Mt,E2
+env_headwinds_p0.98_r2030,1.0,,E2
+env_headwinds_p0.98_r2035,1.0,,E2
+env_headwinds_p0.98_r2045,0.9688487740164252,,E2
+env_headwinds_central_p0.99_gap,0.0741477233605056,,E2
+env_headwinds_central_p0.99_others,0.8286967364194846,,E2
+env_headwinds_central_p0.99_aicu,4.053214755460565,Mt,E2
+env_headwinds_p0.99_r2030,0.9734669289455108,,E2
+env_headwinds_p0.99_r2035,1.0,,E2
+env_headwinds_p0.99_r2045,0.6770928928321172,,E2
+env_headwinds_central_p1.0_gap,0.2137779389795797,,E2
+env_headwinds_central_p1.0_others,0.8304006471077885,,E2
+env_headwinds_central_p1.0_aicu,2.8849310025013954,Mt,E2
+env_headwinds_p1.0_r2030,0.9812674060452028,,E2
+env_headwinds_p1.0_r2035,0.8388390816285202,,E2
+env_headwinds_p1.0_r2045,0.4768766902698859,,E2
+env_headwinds_high_p0.0_gap,4.67263613226287e-05,,E2
+env_headwinds_high_p0.0_others,0.8175638340847277,,E2
+env_headwinds_high_p0.0_aicu,11.686472185123774,Mt,E2
+env_headwinds_high_p0.9_gap,4.67263613226287e-05,,E2
+env_headwinds_high_p0.9_others,0.817563833697522,,E2
+env_headwinds_high_p0.9_aicu,11.686472450610696,Mt,E2
+env_headwinds_high_p0.95_gap,0.0045327534000444,,E2
+env_headwinds_high_p0.95_others,0.8187792801783683,,E2
+env_headwinds_high_p0.95_aicu,10.853103433143117,Mt,E2
+env_headwinds_high_p0.98_gap,0.2352531409792599,,E2
+env_headwinds_high_p0.98_others,0.8265041835037213,,E2
+env_headwinds_high_p0.98_aicu,5.5565353030530025,Mt,E2
+env_headwinds_high_p0.99_gap,0.345072532145231,,E2
+env_headwinds_high_p0.99_others,0.8286967364194846,,E2
+env_headwinds_high_p0.99_aicu,4.053214755460565,Mt,E2
+env_headwinds_high_p1.0_gap,0.4329925821820288,,E2
+env_headwinds_high_p1.0_others,0.8304006471077885,,E2
+env_headwinds_high_p1.0_aicu,2.8849310025013954,Mt,E2
+env_base_low_p0.0_gap,8.06769186261882e-05,,E2
+env_base_low_p0.0_others,0.8313131008495909,,E2
+env_base_low_p0.0_aicu,2.2593084923593687,Mt,E2
+env_base_low_p0.9_gap,8.06769186261882e-05,,E2
+env_base_low_p0.9_others,0.8313131011599132,,E2
+env_base_low_p0.9_aicu,2.2593082795873665,Mt,E2
+env_base_low_p0.95_gap,8.06769186261882e-05,,E2
+env_base_low_p0.95_others,0.8313131004240101,,E2
+env_base_low_p0.95_aicu,2.259308784158154,Mt,E2
+env_base_low_p0.98_gap,8.06769186261882e-05,,E2
+env_base_low_p0.98_others,0.8313131004240102,,E2
+env_base_low_p0.98_aicu,2.259308784158154,Mt,E2
+env_base_low_p0.99_gap,8.06769186261882e-05,,E2
+env_base_low_p0.99_others,0.83131310064732,,E2
+env_base_low_p0.99_aicu,2.259308631046062,Mt,E2
+env_base_low_p1.0_gap,8.06769186261882e-05,,E2
+env_base_low_p1.0_others,0.8313131009282726,,E2
+env_base_low_p1.0_aicu,2.2593084384113817,Mt,E2
+env_base_central_p0.0_gap,8.06769186261882e-05,,E2
+env_base_central_p0.0_others,0.8227541663273119,,E2
+env_base_central_p0.0_aicu,8.127728834844222,Mt,E2
+env_base_p0.0_r2030,1.0,,E2
+env_base_p0.0_r2035,1.0,,E2
+env_base_p0.0_r2045,1.0,,E2
+env_base_central_p0.9_gap,8.06769186261882e-05,,E2
+env_base_central_p0.9_others,0.8227541632764663,,E2
+env_base_central_p0.9_aicu,8.127730926651815,Mt,E2
+env_base_p0.9_r2030,1.0,,E2
+env_base_p0.9_r2035,1.0,,E2
+env_base_p0.9_r2045,1.0,,E2
+env_base_central_p0.95_gap,8.06769186261882e-05,,E2
+env_base_central_p0.95_others,0.82275416422725,,E2
+env_base_central_p0.95_aicu,8.127730274748508,Mt,E2
+env_base_p0.95_r2030,1.0,,E2
+env_base_p0.95_r2035,1.0,,E2
+env_base_p0.95_r2045,1.0,,E2
+env_base_central_p0.98_gap,0.1135105672072903,,E2
+env_base_central_p0.98_others,0.8265041835037213,,E2
+env_base_central_p0.98_aicu,5.5565353030530025,Mt,E2
+env_base_p0.98_r2030,0.9646703839799872,,E2
+env_base_p0.98_r2035,0.9813921414785772,,E2
+env_base_p0.98_r2045,0.6377853680018827,,E2
+env_base_central_p0.99_gap,0.2593491464784712,,E2
+env_base_central_p0.99_others,0.8286967364194846,,E2
+env_base_central_p0.99_aicu,4.053214755460565,Mt,E2
+env_base_p0.99_r2030,0.9647370923730488,,E2
+env_base_p0.99_r2035,0.771488003465694,,E2
+env_base_p0.99_r2045,0.458578059084114,,E2
+env_base_central_p1.0_gap,0.3916490211185394,,E2
+env_base_central_p1.0_others,0.8304006471077885,,E2
+env_base_central_p1.0_aicu,2.8849310025013954,Mt,E2
+env_base_p1.0_r2030,0.9143799711602186,,E2
+env_base_p1.0_r2035,0.609668827909409,,E2
+env_base_p1.0_r2045,0.333321673364963,,E2
+env_base_high_p0.0_gap,8.06769186261882e-05,,E2
+env_base_high_p0.0_others,0.8102923693798869,,E2
+env_base_high_p0.0_aicu,16.672140819750254,Mt,E2
+env_base_high_p0.9_gap,8.06769186261882e-05,,E2
+env_base_high_p0.9_others,0.8102923689406754,,E2
+env_base_high_p0.9_aicu,16.672141120895,Mt,E2
+env_base_high_p0.95_gap,0.134613396196836,,E2
+env_base_high_p0.95_others,0.8187792801783683,,E2
+env_base_high_p0.95_aicu,10.853103433143117,Mt,E2
+env_base_high_p0.98_gap,0.4087725790074591,,E2
+env_base_high_p0.98_others,0.8265041835037213,,E2
+env_base_high_p0.98_aicu,5.5565353030530025,Mt,E2
+env_base_high_p0.99_gap,0.4948084900517676,,E2
+env_base_high_p0.99_others,0.8286967364194846,,E2
+env_base_high_p0.99_aicu,4.053214755460564,Mt,E2
+env_base_high_p1.0_gap,0.564406528769017,,E2
+env_base_high_p1.0_others,0.8304006471077885,,E2
+env_base_high_p1.0_aicu,2.8849310025013954,Mt,E2
+env_liftoff_low_p0.0_gap,8.030232934800109e-05,,E2
+env_liftoff_low_p0.0_others,0.8297683576878555,,E2
+env_liftoff_low_p0.0_aicu,3.318459274579383,Mt,E2
+env_liftoff_low_p0.9_gap,8.030232934800109e-05,,E2
+env_liftoff_low_p0.9_others,0.8297683580758486,,E2
+env_liftoff_low_p0.9_aicu,3.3184590085525554,Mt,E2
+env_liftoff_low_p0.95_gap,8.030232934800109e-05,,E2
+env_liftoff_low_p0.95_others,0.8297683571492264,,E2
+env_liftoff_low_p0.95_aicu,3.3184596438895557,Mt,E2
+env_liftoff_low_p0.98_gap,8.030232934800109e-05,,E2
+env_liftoff_low_p0.98_others,0.8297683571492266,,E2
+env_liftoff_low_p0.98_aicu,3.318459643889555,Mt,E2
+env_liftoff_low_p0.99_gap,8.030232934800109e-05,,E2
+env_liftoff_low_p0.99_others,0.829768357432805,,E2
+env_liftoff_low_p0.99_aicu,3.3184594494544672,Mt,E2
+env_liftoff_low_p1.0_gap,0.0313285490143154,,E2
+env_liftoff_low_p1.0_others,0.8304006471077885,,E2
+env_liftoff_low_p1.0_aicu,2.884931002501396,Mt,E2
+env_liftoff_central_p0.0_gap,8.030232934800109e-05,,E2
+env_liftoff_central_p0.0_others,0.8169067333180835,,E2
+env_liftoff_central_p0.0_aicu,12.137012319062045,Mt,E2
+env_liftoff_p0.0_r2030,1.0,,E2
+env_liftoff_p0.0_r2035,1.0,,E2
+env_liftoff_p0.0_r2045,1.0,,E2
+env_liftoff_central_p0.9_gap,8.030232934800109e-05,,E2
+env_liftoff_central_p0.9_others,0.8169067295768592,,E2
+env_liftoff_central_p0.9_aicu,12.137014884226668,Mt,E2
+env_liftoff_p0.9_r2030,1.0,,E2
+env_liftoff_p0.9_r2035,1.0,,E2
+env_liftoff_p0.9_r2045,1.0,,E2
+env_liftoff_central_p0.95_gap,0.0158602267663089,,E2
+env_liftoff_central_p0.95_others,0.8187792801783683,,E2
+env_liftoff_central_p0.95_aicu,10.853103433143117,Mt,E2
+env_liftoff_p0.95_r2030,0.9533772153298145,,E2
+env_liftoff_p0.95_r2035,0.9904626986391288,,E2
+env_liftoff_p0.95_r2045,0.871775375929836,,E2
+env_liftoff_central_p0.98_gap,0.3357812652092158,,E2
+env_liftoff_central_p0.98_others,0.8265041835037213,,E2
+env_liftoff_central_p0.98_aicu,5.5565353030530025,Mt,E2
+env_liftoff_p0.98_r2030,0.9273381544582788,,E2
+env_liftoff_p0.98_r2035,0.6657889029387205,,E2
+env_liftoff_p0.98_r2045,0.4204462218961087,,E2
+env_liftoff_central_p0.99_gap,0.4559220946515955,,E2
+env_liftoff_central_p0.99_others,0.8286967364194846,,E2
+env_liftoff_central_p0.99_aicu,4.053214755460565,Mt,E2
+env_liftoff_p0.99_r2030,0.9145497720429496,,E2
+env_liftoff_p0.99_r2035,0.5230776869448719,,E2
+env_liftoff_p0.99_r2045,0.3065787907884318,,E2
+env_liftoff_central_p1.0_gap,0.5545296005234175,,E2
+env_liftoff_central_p1.0_others,0.8304006471077885,,E2
+env_liftoff_central_p1.0_aicu,2.8849310025013954,Mt,E2
+env_liftoff_p1.0_r2030,0.8377512732921271,,E2
+env_liftoff_p1.0_r2035,0.4133874253253254,,E2
+env_liftoff_p1.0_r2045,0.2236309666570165,,E2
+env_liftoff_high_p0.0_gap,8.030232934800109e-05,,E2
+env_liftoff_high_p0.0_others,0.7982572816819979,,E2
+env_liftoff_high_p0.0_aicu,24.923980261451668,Mt,E2
+env_liftoff_high_p0.9_gap,0.0243933785316836,,E2
+env_liftoff_high_p0.9_others,0.8030258096502274,,E2
+env_liftoff_high_p0.9_aicu,21.65444636565849,Mt,E2
+env_liftoff_high_p0.95_gap,0.3544964772872211,,E2
+env_liftoff_high_p0.95_others,0.8187792801783683,,E2
+env_liftoff_high_p0.95_aicu,10.853103433143117,Mt,E2
+env_liftoff_high_p0.98_gap,0.5670800111541485,,E2
+env_liftoff_high_p0.98_others,0.8265041835037213,,E2
+env_liftoff_high_p0.98_aicu,5.556535303053001,Mt,E2
+env_liftoff_high_p0.99_gap,0.6302166427413568,,E2
+env_liftoff_high_p0.99_others,0.8286967364194846,,E2
+env_liftoff_high_p0.99_aicu,4.053214755460564,Mt,E2
+env_liftoff_high_p1.0_gap,0.6811428430925272,,E2
+env_liftoff_high_p1.0_others,0.8304006471077885,,E2
+env_liftoff_high_p1.0_aicu,2.8849310025013954,Mt,E2
+env_stall_low_p0.0_gap,0.0001084135460074,,E2
+env_stall_low_p0.0_others,0.8323811678641707,,E2
+env_stall_low_p0.0_aicu,1.5269899801447009,Mt,E2
+env_stall_low_p0.9_gap,0.0001084135460074,,E2
+env_stall_low_p0.9_others,0.8323811681218102,,E2
+env_stall_low_p0.9_aicu,1.5269898034946277,Mt,E2
+env_stall_low_p0.95_gap,0.0001084135460074,,E2
+env_stall_low_p0.95_others,0.8323811675155133,,E2
+env_stall_low_p0.95_aicu,1.5269902192011102,Mt,E2
+env_stall_low_p0.98_gap,0.0001084135460074,,E2
+env_stall_low_p0.98_others,0.8323811675155135,,E2
+env_stall_low_p0.98_aicu,1.5269902192011102,Mt,E2
+env_stall_low_p0.99_gap,0.0001084135460074,,E2
+env_stall_low_p0.99_others,0.8323811676977794,,E2
+env_stall_low_p0.99_aicu,1.5269900942306656,Mt,E2
+env_stall_low_p1.0_gap,0.0001084135460074,,E2
+env_stall_low_p1.0_others,0.8323811679274937,,E2
+env_stall_low_p1.0_aicu,1.5269899367274506,Mt,E2
+env_stall_central_p0.0_gap,0.0001084135460074,,E2
+env_stall_central_p0.0_others,0.8268473266539065,,E2
+env_stall_central_p0.0_aicu,5.321259727841006,Mt,E2
+env_stall_p0.0_r2030,1.0,,E2
+env_stall_p0.0_r2035,1.0,,E2
+env_stall_p0.0_r2045,1.0,,E2
+env_stall_central_p0.9_gap,0.0001084135460074,,E2
+env_stall_central_p0.9_others,0.8268473240687179,,E2
+env_stall_central_p0.9_aicu,5.321261500371528,Mt,E2
+env_stall_p0.9_r2030,1.0,,E2
+env_stall_p0.9_r2035,1.0,,E2
+env_stall_p0.9_r2045,1.0,,E2
+env_stall_central_p0.95_gap,0.0001084135460074,,E2
+env_stall_central_p0.95_others,0.826847324933429,,E2
+env_stall_central_p0.95_aicu,5.321260907483849,Mt,E2
+env_stall_p0.95_r2030,1.0,,E2
+env_stall_p0.95_r2035,1.0,,E2
+env_stall_p0.95_r2045,1.0,,E2
+env_stall_central_p0.98_gap,0.0001084135460074,,E2
+env_stall_central_p0.98_others,0.8268473257564215,,E2
+env_stall_central_p0.98_aicu,5.321260343200213,Mt,E2
+env_stall_p0.98_r2030,1.0,,E2
+env_stall_p0.98_r2035,1.0,,E2
+env_stall_p0.98_r2045,1.0,,E2
+env_stall_central_p0.99_gap,0.0428091435932905,,E2
+env_stall_central_p0.99_others,0.8286967364194846,,E2
+env_stall_central_p0.99_aicu,4.053214755460565,Mt,E2
+env_stall_p0.99_r2030,0.9740563248653852,,E2
+env_stall_p0.99_r2035,1.0,,E2
+env_stall_p0.99_r2045,0.715675715372546,,E2
+env_stall_central_p1.0_gap,0.1824986878437242,,E2
+env_stall_central_p1.0_others,0.8304006471077885,,E2
+env_stall_central_p1.0_aicu,2.884931002501394,Mt,E2
+env_stall_p1.0_r2030,0.9143799711602184,,E2
+env_stall_p1.0_r2035,0.8737171861548951,,E2
+env_stall_p1.0_r2045,0.5080452601342975,,E2
+env_stall_high_p0.0_gap,0.0001084135460074,,E2
+env_stall_high_p0.0_others,0.8187234788500476,,E2
+env_stall_high_p0.0_aicu,10.891363528415884,Mt,E2
+env_stall_high_p0.9_gap,0.0001084135460074,,E2
+env_stall_high_p0.9_others,0.8187234784319911,,E2
+env_stall_high_p0.9_aicu,10.891363815055538,Mt,E2
+env_stall_high_p0.95_gap,0.0001656596872692,,E2
+env_stall_high_p0.95_others,0.8187792801783683,,E2
+env_stall_high_p0.95_aicu,10.853103433143117,Mt,E2
+env_stall_high_p0.98_gap,0.2055093042952896,,E2
+env_stall_high_p0.98_others,0.8265041835037213,,E2
+env_stall_high_p0.98_aicu,5.5565353030530025,Mt,E2
+env_stall_high_p0.99_gap,0.3211242578548329,,E2
+env_stall_high_p0.99_others,0.8286967364194846,,E2
+env_stall_high_p0.99_aicu,4.053214755460565,Mt,E2
+env_stall_high_p1.0_gap,0.4146500183943608,,E2
+env_stall_high_p1.0_others,0.8304006471077885,,E2
+env_stall_high_p1.0_aicu,2.884931002501393,Mt,E2
+disp_min,0.3014659775390318,,E3
+disp_max,0.5510230682214977,,E3
+disp_median,0.3687594934040528,,E3
+aishare_min,0.0032630146816546,,E3
+aishare_max,0.041608537085931,,E3
+dP2030_base_central_min,0.1799693774158672,%,E3
+dP2030_base_central_max,5.663022935085516,%,E3
+dP2030_max,35.08034537195493,%,E3
+dP2035_absmax,5.074346481839276,%,E3
+aicu_extra_base_central,7.40343269730557,Mt,E3
+aicu_extra_min,1.9639044595530413,Mt,E3
+aicu_extra_max,23.95035347020977,Mt,E3
+E4_cohort_cu_kt_2026,599.5341651242558,,E4
+E4_cohort_cu_kt_2030,542.7514619406052,,E4
+E4_cohort_cu_kt_2035,307.6643110600941,,E4
+E4_cohort_cu_kt_2045,445.1317829602506,,E4
+E4_cohort_cum_Mt,8.829613051699276,,E4
+E4_cohort_C2045,113.19982528738734,,E4
+E4_flat_cu_kt_2026,686.1200198384017,,E4
+E4_flat_cu_kt_2030,1134.7672213950464,,E4
+E4_flat_cu_kt_2035,1306.5517150619808,,E4
+E4_flat_cu_kt_2045,1306.551155672456,,E4
+E4_flat_cum_Mt,24.45403865079648,,E4
+E4_flat_C2045,113.19982528738734,,E4
+E4_retro25_cu_kt_2026,616.3987269124754,,E4
+E4_retro25_cu_kt_2030,606.4923346765465,,E4
+E4_retro25_cu_kt_2035,430.3973194492351,,E4
+E4_retro25_cu_kt_2045,586.4111034265629,,E4
+E4_retro25_cum_Mt,10.905845814308757,,E4
+E4_retro25_C2045,113.19982528738734,,E4
+E4_retro50_cu_kt_2026,633.263288700695,,E4
+E4_retro50_cu_kt_2030,670.2332074124879,,E4
+E4_retro50_cu_kt_2035,553.1303278383762,,E4
+E4_retro50_cu_kt_2045,727.6904238928752,,E4
+E4_retro50_cum_Mt,12.982078576918235,,E4
+E4_retro50_C2045,113.19982528738734,,E4
+E4_lowbom_cu_kt_2026,139.14501458794095,,E4
+E4_lowbom_cu_kt_2030,139.1781010902596,,E4
+E4_lowbom_cu_kt_2035,95.95600668796244,,E4
+E4_lowbom_cu_kt_2045,123.81398376385536,,E4
+E4_lowbom_cum_Mt,2.418345824827468,,E4
+E4_lowbom_C2045,113.19982528738734,,E4
+E4_highbom_cu_kt_2026,1243.5914670175466,,E4
+E4_highbom_cu_kt_2030,1119.1882152664416,,E4
+E4_highbom_cu_kt_2035,625.8731926979534,,E4
+E4_highbom_cu_kt_2045,913.0448315487212,,E4
+E4_highbom_cum_Mt,18.129968606643256,,E4
+E4_highbom_C2045,113.19982528738734,,E4
+E4_cohort_lo_cu_kt_2026,596.855403113468,,E4
+E4_cohort_lo_cu_kt_2030,992.0884427047522,,E4
+E4_cohort_lo_cu_kt_2035,432.3009166884689,,E4
+E4_cohort_lo_cu_kt_2045,608.9629507992388,,E4
+E4_cohort_lo_cum_Mt,13.062790348483606,,E4
+E4_cohort_lo_C2045,167.69458347150226,,E4
+E4_flat_lo_cu_kt_2026,690.4412260271333,,E4
+E4_flat_lo_cu_kt_2030,1438.8613196800422,,E4
+E4_flat_lo_cu_kt_2035,1912.491344235436,,E4
+E4_flat_lo_cu_kt_2045,1912.4909498554284,,E4
+E4_flat_lo_cum_Mt,34.25776938470186,,E4
+E4_flat_lo_C2045,167.69458347150226,,E4
+E4_life4_cu_kt_2026,459.14663318931616,,E4
+E4_life4_cu_kt_2030,439.1743264503248,,E4
+E4_life4_cu_kt_2035,262.93361272940416,,E4
+E4_life4_cu_kt_2045,386.4100136493705,,E4
+E4_life4_cum_Mt,7.413474121170433,,E4
+E4_life4_C2045,90.55985258471948,,E4
+E4_life6_cu_kt_2026,670.5980610489612,,E4
+E4_life6_cu_kt_2030,632.6525991144363,,E4
+E4_life6_cu_kt_2035,349.1764053332398,,E4
+E4_life6_cu_kt_2045,498.7825309684383,,E4
+E4_life6_cum_Mt,10.230794480581372,,E4
+E4_life6_C2045,135.839801847587,,E4
+E4_postg_cu_kt_2026,599.5341651242558,,E4
+E4_postg_cu_kt_2030,542.7514619406052,,E4
+E4_postg_cu_kt_2035,384.68198677209534,,E4
+E4_postg_cu_kt_2045,739.1133553203831,,E4
+E4_postg_cum_Mt,11.223972509826709,,E4
+E4_postg_C2045,144.65034208908418,,E4
+ship_2030,19.63265088918765,GW/yr,E4
+site_add_2030,8.42023120255051,GW/yr,E4
+ship_2035,22.60470095262943,GW/yr,E4
+site_add_2035,3.6863789071391473,GW/yr,E4
+amoah_cu_2030,1866.7676347826084,kt,Amoah supplement
+amoah_cu_2035,2109.4718596227003,kt,Amoah supplement
+amoah_cap_2035,23.957658825925048,GW IT,Amoah supplement
+amoah_cu_per_mw_2035,88.05,t/MW IT,Amoah supplement
+dec_accounting_2035,4.246679475302484,,E4
+dec_intensity_2035,1.523356401384083,,"Amoah supplement, model_parameters"
+dec_path_2035,1.0598529428073784,,"Amoah supplement, E4"
+dec_total_2035,6.856407401801864,,E4
+amoah_cap_over_netgrowth_2035,6.498968073935091,,E4
+dual_GWyr_per_Mt,216.50378889335332,GW-yr/Mt,E8
+env_served_ref,1138.218521933553,GW-yr,E8
+env_desired_ref,1870.9898750000027,GW-yr,E8
+surplus_quarters,14.0,quarters,E8
+fd_gain_01,22.847392015605465,GW-yr,E8
+dual_gain_01,21.704401996826867,GW-yr,E8
+extra_Mt_01,0.5708488624766452,Mt,E8
+potential_cum_Mt,570.8488624766452,Mt,inputs
+gap_in_Mt,5.242796744376175,Mt,E8
+gap_in_Mt_anyq,5.242796744376175,Mt,E8
+gap_in_Mt_notbuilt,5.242799617251422,Mt,E8
+gap_in_pct_potential,0.9184211599599483,%,E8
+gap_ample_GWyr,0.1509456978957972,GW-yr,E8
+sim_above_bound_q,5.0,quarters,E8
+sim_above_bound_GW,7.726343146037301,GW,E8
+sim_resid_GWyr,378.86308342762,GW-yr,E8
+gap_in_Mt_liftoff,9.252079955404618,Mt,E8
+gap_in_Mt_anyq_liftoff,9.252079955404616,Mt,E8
+gap_in_Mt_notbuilt_liftoff,9.252081316560648,Mt,E8
+gap_in_pct_potential_liftoff,1.6207582362981658,%,E8
+gap_ample_GWyr_liftoff,0.2052556111134205,GW-yr,E8
+sim_above_bound_q_liftoff,4.0,quarters,E8
+sim_above_bound_GW_liftoff,6.01733492998903,GW,E8
+sim_resid_GWyr_liftoff,347.1232428830407,GW-yr,E8
+gap_dual_extrapolated_Mt,3.384565955228629,Mt,E8 (not used in the text: a local dual value does not give a finite quantity)
+pot_over_comp_2030,0.9803636432089959,,inputs
+potential_2030,30179.586792400783,kt,inputs
+competing_2030,30784.07385,kt,inputs
+pot_over_comp_2035,0.8300725927521191,,inputs
+potential_2035,27575.772272004844,kt,inputs
+competing_2035,33220.916475000005,kt,inputs
+pot_over_comp_2040,0.7258949553494197,,inputs
+potential_2040,25289.563124777487,kt,inputs
+competing_2040,34839.149849999994,kt,inputs
+pot_over_comp_2045,0.6527202556436346,,inputs
+potential_2045,23786.012297627123,kt,inputs
+competing_2045,36441.357675,kt,inputs
+tr_ai_orders_GVA_2026,14.57096428351363,GVA/yr,E6
+tr_ai_orders_share,0.0021138725900558,,E6
+tr_ai_share_goes,0.0007479657870178,,E6
+tr_goes_pool_Mt_2025,1.0054062474385563,Mt/yr,E6
+tr_goes_other_Mt_2025,2.2245937525614434,Mt/yr,E6
+tr_gap_default_lo,0.000301756857103,,E6
+tr_gap_default_base,0.0003673807005234,,E6
+tr_gap_ahead_queue_max,0.0021997680245115,,E6
+tr_r2035_ahead_queue_min,0.998021370300355,,E6
+tr_gap_noahead_min,0.0114584059391824,,E6
+tr_gap_noahead_max,0.0511416514798193,,E6
+tr_r2030_noahead_min,0.8304760986385862,,E6
+tr_r2030_noahead_max,0.9363311832359766,,E6
+tr_gap_noahead_default,0.0172509001906551,,E6
+tr_gap_noahead_base_min,0.009837454434172,,E6
+tr_gap_noahead_base_max,0.0396582602930123,,E6
+tr_gap_steel_high,0.004062757995788,,E6
+tr_r2030_steel_high,0.9630514685018632,,E6
+tr_grid_goes_steel_high,0.6975243916778675,,E6
+tr_grid_goes_default,0.9538099390989236,,E6
+tr_gap_dcsteel,0.0003017272282744,,E6
+tr_gap_noprod,0.0001256336054202,,E6
+tr_gap_prod2,0.0008170666985799,,E6
+tr_gap_prod2_noahead,0.042652247280982,,E6
+tr_lead_max_central,10.886699191272738,quarters,E6
+tr_output_2045,5298.4452751609615,GVA/yr,E6
+B3_gap_max,0.0004945431701348,,E1
+B3_r_min,0.9999469591773276,,E1
+ga_share_min,0.000116467743677,,E7
+ga_share_max,0.2824666239598255,,E7
+ga_default_r2045_min,0.9999984566023572,,E7
+ga_default_r2030_min,0.981518428311372,,E7
+ga_noexp_r2045_min,0.8805912272280276,,E7
+ga_noexp_r2045_max,0.9243190642935089,,E7
+ga_outage_r2028_min,0.6079881019355773,,E7
+ga_outage_r2028_max,0.6616939808490429,,E7
+ga_outage_r2030_min,0.967847425744632,,E7
+E9_base_ref_gap,0.3916490211185394,,E9
+E9_base_ref_aicu_strong,8.829613051699276,Mt,E9
+E9_base_ref_P2035_strong,1.2089002776570672,,E9
+E9_base_ref_P2035_weak,2.4706372106740884,,E9
+E9_base_site_gap,0.3667470623215029,,E9
+E9_base_site_aicu_strong,8.082529827590662,Mt,E9
+E9_base_site_P2035_strong,1.2085736913160336,,E9
+E9_base_site_P2035_weak,2.466903774893717,,E9
+E9_base_life_gap,0.3659135130881727,,E9
+E9_base_life_aicu_strong,8.50825716341047,Mt,E9
+E9_base_life_P2035_strong,1.2091975034449012,,E9
+E9_base_life_P2035_weak,2.4679621612479514,,E9
+E9_base_sec_gap,0.0018700337591899,,E9
+E9_base_sec_aicu_strong,8.829613051699276,Mt,E9
+E9_base_sec_P2035_strong,1.1418640838193932,,E9
+E9_base_sec_P2035_weak,2.0091563082730985,,E9
+E9_base_all_gap,8.06769186261882e-05,,E9
+E9_base_all_aicu_strong,7.761173939301855,Mt,E9
+E9_base_all_P2035_strong,1.1423592413489465,,E9
+E9_base_all_P2035_weak,2.00497520353931,,E9
+E9_liftoff_ref_gap,0.5545296005234175,,E9
+E9_liftoff_ref_aicu_strong,13.062790348483606,Mt,E9
+E9_liftoff_ref_P2035_strong,1.1732669483179168,,E9
+E9_liftoff_ref_P2035_weak,2.43738813062429,,E9
+E9_liftoff_site_gap,0.5363128679058577,,E9
+E9_liftoff_site_aicu_strong,11.939050225505106,Mt,E9
+E9_liftoff_site_P2035_strong,1.1766716822400107,,E9
+E9_liftoff_site_P2035_weak,2.437958820875969,,E9
+E9_liftoff_life_gap,0.5350474223197211,,E9
+E9_liftoff_life_aicu_strong,12.619201325252227,Mt,E9
+E9_liftoff_life_P2035_strong,1.1736291230631346,,E9
+E9_liftoff_life_P2035_weak,2.4316661213627007,,E9
+E9_liftoff_sec_gap,0.1755013689064765,,E9
+E9_liftoff_sec_aicu_strong,13.062790348483606,Mt,E9
+E9_liftoff_sec_P2035_strong,1.1083715933879057,,E9
+E9_liftoff_sec_P2035_weak,1.950972646002952,,E9
+E9_liftoff_all_gap,0.1037421996019613,,E9
+E9_liftoff_all_aicu_strong,11.495461202273727,Mt,E9
+E9_liftoff_all_P2035_strong,1.112473049806335,,E9
+E9_liftoff_all_P2035_weak,1.9527930572156031,,E9
+ai_hw_scrap_2030,23.383815817069408,kt,E9
+sec_supply_2030,6138.37783009854,kt,E9
+ai_hw_scrap_2035,96.45879461234016,kt,E9
+sec_supply_2035,7107.042637844124,kt,E9
+ai_hw_scrap_2045,112.85906487022828,kt,E9
+sec_supply_2045,9200.546242598026,kt,E9
+sobol_gap_mined_mult_ST,0.5578651848375925,,E10
+sobol_gap_protect_ST,0.2415078325700737,,E10
+sobol_gap_growth_mult_ST,0.1249498597177646,,E10
+sobol_gap_cu_G_ST,0.0819107702829675,,E10
+sobol_gap_cu_H_ST,0.0292617772836004,,E10
+sobol_gap_cu_B_ST,0.0177536211712248,,E10
+sobol_gap_demand_scen_ST,0.0678765635198592,,E10
+sobol_gap_LB_q_ST,0.0059637769813387,,E10
+sobol_price_eps_s_ST,0.6369360151738663,,E10
+sobol_price_eps_l_ST,0.2750699211415005,,E10
+sobol_price_replenish_ST,0.4491950048620107,,E10
+sobol_price_eps_K_ST,0.1302961678516527,,E10
+sobol_price_price_b_ST,0.2345861904577363,,E10
+sobol_price_mined_mult_ST,0.107616755263058,,E10
+sobol_price_growth_mult_ST,0.1191654864452496,,E10
+sobol_price_demand_scen_ST,0.0655420065522407,,E10
+sobol_gap_share_above_5pct,0.625390625,,E10
+morris_ai_ratio_min,0.9836482453199102,,E10
+morris_runs,1200.0,,E10
+morris_aicu_min,2.103433615949049,Mt,E10
+morris_aicu_max,39.66919918688075,Mt,E10
+struct_B2_r2035_min,0.9884534274175992,,E11
+struct_B2_gap_max,0.0082395779475875,,E11
+struct_P2035_min,0.5215710127914128,,E11
+struct_P2035_max,2.473912357551052,,E11
+struct_prorata_nocatch_gap,0.206383218553774,,E11
+struct_prorata_nocatch_r2045,0.4706732759343325,,E11
+struct_prorata_half_gap,0.1260259794197434,,E11
+aid_strong_e0.02_gap,0.0050032538212908,,E12
+aid_strong_e0.02_r2045,0.9898667809540558,,E12
+aid_strong_e0.02_r2035,0.9960580984469888,,E12
+aid_strong_e0.1_gap,0.0243040710098859,,E12
+aid_strong_e0.1_r2045,0.9504104106296068,,E12
+aid_strong_e0.1_r2035,0.9805014699426684,,E12
+aid_strong_e0.5_gap,0.1123668177857429,,E12
+aid_strong_e0.5_r2045,0.7764405415722492,,E12
+aid_strong_e0.5_r2035,0.9074558414607116,,E12
+aid_replenish_e0.02_gap,0.0001061609403142,,E12
+aid_replenish_e0.02_r2045,0.9999984566826744,,E12
+aid_replenish_e0.02_r2035,0.999997771418429,,E12
+aid_replenish_e0.1_gap,0.0001980691353171,,E12
+aid_replenish_e0.1_r2045,0.9999984570005008,,E12
+aid_replenish_e0.1_r2035,0.9999977714938892,,E12
+aid_replenish_e0.5_gap,0.000746727751763,,E12
+aid_replenish_e0.5_r2045,0.9999984585095708,,E12
+aid_replenish_e0.5_r2035,0.9999977718539682,,E12
+aid_stress_e0.02_gap,0.0152594038920842,,E12
+aid_stress_e0.02_r2045,0.9644347684445675,,E12
+aid_stress_e0.02_r2035,0.9904589780885028,,E12
+aid_stress_e0.1_gap,0.0730560664509678,,E12
+aid_stress_e0.1_r2045,0.8334240519303335,,E12
+aid_stress_e0.1_r2035,0.95374584288554,,E12
+aid_stress_e0.5_gap,0.2894278581937693,,E12
+aid_stress_e0.5_r2045,0.4085546316250215,,E12
+aid_stress_e0.5_r2035,0.7961566500900543,,E12
+aid_theta_gap_max,8.300288975925834e-05,,E12
+aid_e002_gap_max,0.0176018180066093,,E12
+aid_e002_r2045_min,0.963502958570834,,E12
+aid_e05_r2045_min,0.407132749551535,,E12
+aid_e01_r2045_min,0.8311745086811168,,E12
+aid_e01_gap_max,0.0850191862109203,,E12
+struct_resid_gap_min,0.777615749615312,,E11
+struct_resid_gap_max,0.7968466047288932,,E11
+val_calibrated_usage_cal,0.0459,,validation
+val_calibrated_usage_hold,0.0192,,validation
+val_calibrated_mine_cal,0.0538,,validation
+val_calibrated_mine_hold,0.0331,,validation
+val_calibrated_sec_cal,0.0659,,validation
+val_calibrated_sec_hold,0.1616,,validation
+val_calibrated_price_cal,0.1811,,validation
+val_calibrated_price_hold,0.2013,,validation
+val_calibrated_stocks_cal,0.1608,,validation
+val_calibrated_stocks_hold,0.1282,,validation
+val_calibrated_cap_cal,0.0483,,validation
+val_calibrated_cap_hold,0.0265,,validation
+val_strong_usage_cal,0.0789,,validation
+val_strong_usage_hold,0.1446,,validation
+val_strong_mine_cal,0.0847,,validation
+val_strong_mine_hold,0.1646,,validation
+val_strong_sec_cal,0.101,,validation
+val_strong_sec_hold,0.0453,,validation
+val_strong_price_cal,0.4311,,validation
+val_strong_price_hold,0.1162,,validation
+val_strong_stocks_cal,0.1717,,validation
+val_strong_stocks_hold,0.1057,,validation
+val_strong_cap_cal,0.081,,validation
+val_strong_cap_hold,0.1258,,validation
+par_calibrated_eps_K,0.16,,calibration
+par_calibrated_eps_u,1.894038541603289e-14,,calibration
+par_calibrated_eps_s,0.1333286027664588,,calibration
+par_calibrated_eps_l,0.09,,calibration
+par_calibrated_eps_chi,0.4004238799190234,,calibration
+par_calibrated_price_A,0.0952876438133492,,calibration
+par_calibrated_price_b,1.4801757319500908,,calibration
+par_calibrated_tau_P_q,1.0000000000006062,,calibration
+par_calibrated_rho_sec,0.3698363687742587,,calibration
+par_calibrated_tau_d_q,30.769230769230766,,calibration
+par_calibrated_tau_brown_q,15.2,,calibration
+par_calibrated_tau_green_q,40.0,,calibration
+par_calibrated_share_brown,0.5,,calibration
+par_calibrated_prim_yield,0.98,,calibration
+par_strong_eps_K,0.75,,calibration
+par_strong_eps_u,1.894038541603289e-14,,calibration
+par_strong_eps_s,0.1333286027664588,,calibration
+par_strong_eps_l,0.403,,calibration
+par_strong_eps_chi,0.4004238799190234,,calibration
+par_strong_price_A,0.0952876438133492,,calibration
+par_strong_price_b,1.4801757319500908,,calibration
+par_strong_tau_P_q,1.0000000000006062,,calibration
+par_strong_rho_sec,0.3449482093183776,,calibration
+par_strong_tau_d_q,30.769230769230766,,calibration
+par_strong_tau_brown_q,15.2,,calibration
+par_strong_tau_green_q,40.0,,calibration
+par_strong_share_brown,0.5,,calibration
+par_strong_prim_yield,0.98,,calibration
+diag_0_estimate,0.0926598103032495,"demand, open loop: long-run price elasticity",diagnostics
+diag_0_se,0.0342216974362646,"demand, open loop: long-run price elasticity",diagnostics
+diag_0_r2,0.6303896233774682,"demand, open loop: long-run price elasticity",diagnostics
+diag_1_estimate,0.1490457099802407,price change on lagged coverage (rate rule): slope,diagnostics
+diag_1_se,0.4730731616285247,price change on lagged coverage (rate rule): slope,diagnostics
+diag_1_r2,0.0058050367938689,price change on lagged coverage (rate rule): slope,diagnostics
+diag_2_estimate,-1.410372162037612,log price on log coverage (level rule): slope,diagnostics
+diag_2_se,0.2517479158869214,log price on log coverage (level rule): slope,diagnostics
+diag_2_r2,0.6355240863273255,log price on log coverage (level rule): slope,diagnostics
+diag_3_estimate,0.146839426514392,"level rule, hold-out 2016-2025: mean abs. error of price",diagnostics
+diag_3_se,,"level rule, hold-out 2016-2025: mean abs. error of price",diagnostics
+diag_3_r2,,"level rule, hold-out 2016-2025: mean abs. error of price",diagnostics
+diag_4_estimate,-0.0076538614055429,capacity growth on log price lagged 1-3 yr: slope,diagnostics
+diag_4_se,0.0054566837298809,capacity growth on log price lagged 1-3 yr: slope,diagnostics
+diag_4_r2,0.0679193250995743,capacity growth on log price lagged 1-3 yr: slope,diagnostics
+diag_5_estimate,-0.0093911343651,capacity growth on log price lagged 3-6 yr: slope,diagnostics
+diag_5_se,0.0054928773245328,capacity growth on log price lagged 3-6 yr: slope,diagnostics
+diag_5_r2,0.0976855766342666,capacity growth on log price lagged 3-6 yr: slope,diagnostics
+diag_6_estimate,-0.0055534721221542,capacity growth on log price lagged 5-10 yr: slope,diagnostics
+diag_6_se,0.0061234740264499,capacity growth on log price lagged 5-10 yr: slope,diagnostics
+diag_6_r2,0.0295622410658271,capacity growth on log price lagged 5-10 yr: slope,diagnostics
+diag_7_estimate,-0.0511356453242792,utilisation on log price (with trend): slope,diagnostics
+diag_7_se,0.0165866450566887,utilisation on log price (with trend): slope,diagnostics
+diag_7_r2,0.8102887457684051,utilisation on log price (with trend): slope,diagnostics
+diag_8_estimate,0.0251500062416006,"calibrated reference trend of mine capacity, 1/yr",diagnostics
+diag_8_se,,"calibrated reference trend of mine capacity, 1/yr",diagnostics
+diag_8_r2,,"calibrated reference trend of mine capacity, 1/yr",diagnostics
+diag_9_estimate,0.3002380091190554,"secondary refined output / end-of-life outflow, 2016-2025 mean",diagnostics
+diag_9_se,,"secondary refined output / end-of-life outflow, 2016-2025 mean",diagnostics
+diag_9_r2,,"secondary refined output / end-of-life outflow, 2016-2025 mean",diagnostics
+diag_10_estimate,278.1070402393617,"in-use stock 2010, Mt (literature 350)",diagnostics
+diag_10_se,,"in-use stock 2010, Mt (literature 350)",diagnostics
+diag_10_r2,,"in-use stock 2010, Mt (literature 350)",diagnostics
+diag_11_estimate,360.6931040496254,"in-use stock 2020, Mt (literature 470)",diagnostics
+diag_11_se,,"in-use stock 2020, Mt (literature 470)",diagnostics
+diag_11_r2,,"in-use stock 2020, Mt (literature 470)",diagnostics
+rec_eps_K_truth,0.4,,synthetic recovery
+rec_eps_K_mean,0.3946478957399968,,synthetic recovery
+rec_eps_K_sd,0.1974159788567488,,synthetic recovery
+rec_eps_K_p10,0.1954002921863977,,synthetic recovery
+rec_eps_K_p90,0.7353806854571954,,synthetic recovery
+rec_eps_K_full_mean,0.5867883159488559,,synthetic recovery
+rec_eps_K_full_sd,0.2282681575098893,,synthetic recovery
+rec_eps_K_full_p10,0.2540373072188981,,synthetic recovery
+rec_eps_K_full_p90,0.849999999999988,,synthetic recovery
+rec_eps_u_truth,0.05,,synthetic recovery
+rec_eps_u_mean,0.0684425178511242,,synthetic recovery
+rec_eps_u_sd,0.0568833746952016,,synthetic recovery
+rec_eps_u_p10,0.006458639791733,,synthetic recovery
+rec_eps_u_p90,0.1499880736040816,,synthetic recovery
+rec_eps_u_full_mean,0.0974888626121817,,synthetic recovery
+rec_eps_u_full_sd,0.0727376753628973,,synthetic recovery
+rec_eps_u_full_p10,0.0225594305461885,,synthetic recovery
+rec_eps_u_full_p90,0.1777720422966252,,synthetic recovery
+rec_eps_s_truth,0.13,,synthetic recovery
+rec_eps_s_mean,0.1667075739071375,,synthetic recovery
+rec_eps_s_sd,0.0855007168255592,,synthetic recovery
+rec_eps_s_p10,0.0729848808199232,,synthetic recovery
+rec_eps_s_p90,0.2643939825709753,,synthetic recovery
+rec_eps_s_full_mean,0.1352052253853065,,synthetic recovery
+rec_eps_s_full_sd,0.0690447391532244,,synthetic recovery
+rec_eps_s_full_p10,0.03938782882697,,synthetic recovery
+rec_eps_s_full_p90,0.1900937564368442,,synthetic recovery
+rec_eps_l_truth,0.25,,synthetic recovery
+rec_eps_l_mean,0.2491538564935026,,synthetic recovery
+rec_eps_l_sd,0.0851275425722594,,synthetic recovery
+rec_eps_l_p10,0.1340463621414322,,synthetic recovery
+rec_eps_l_p90,0.3451119246092513,,synthetic recovery
+rec_eps_l_full_mean,0.1621154663608099,,synthetic recovery
+rec_eps_l_full_sd,0.105063018499703,,synthetic recovery
+rec_eps_l_full_p10,0.0900000000000002,,synthetic recovery
+rec_eps_l_full_p90,0.3149684819425858,,synthetic recovery
+rec_eps_chi_truth,0.4,,synthetic recovery
+rec_eps_chi_mean,0.363123157126979,,synthetic recovery
+rec_eps_chi_sd,0.0952264557815072,,synthetic recovery
+rec_eps_chi_p10,0.2608841485472615,,synthetic recovery
+rec_eps_chi_p90,0.4474457875218105,,synthetic recovery
+rec_eps_chi_full_mean,0.3719294882563923,,synthetic recovery
+rec_eps_chi_full_sd,0.1075500825303421,,synthetic recovery
+rec_eps_chi_full_p10,0.2409758868153127,,synthetic recovery
+rec_eps_chi_full_p90,0.5175330717164304,,synthetic recovery
+rec_price_b_truth,1.5,,synthetic recovery
+rec_price_b_mean,1.744929950469393,,synthetic recovery
+rec_price_b_sd,0.4122493726306136,,synthetic recovery
+rec_price_b_p10,1.3357084464002658,,synthetic recovery
+rec_price_b_p90,2.09768593686518,,synthetic recovery
+rec_price_b_full_mean,1.5787007503956547,,synthetic recovery
+rec_price_b_full_sd,0.3276993694210577,,synthetic recovery
+rec_price_b_full_p10,1.2224675010415786,,synthetic recovery
+rec_price_b_full_p90,2.000496873571928,,synthetic recovery
+rec_lnA_truth,-2.350855132411644,,synthetic recovery
+rec_lnA_mean,-2.595135460132552,,synthetic recovery
+rec_lnA_sd,0.4988974006314313,,synthetic recovery
+rec_lnA_p10,-2.999999999999916,,synthetic recovery
+rec_lnA_p90,-2.100673134474277,,synthetic recovery
+rec_lnA_full_mean,-2.4942372012897485,,synthetic recovery
+rec_lnA_full_sd,0.4104739409616354,,synthetic recovery
+rec_lnA_full_p10,-2.9998962805439757,,synthetic recovery
+rec_lnA_full_p90,-1.9575324313574236,,synthetic recovery
+rec_tau_P_q_truth,2.0,,synthetic recovery
+rec_tau_P_q_mean,3.813727116879333,,synthetic recovery
+rec_tau_P_q_sd,2.1951065527759237,,synthetic recovery
+rec_tau_P_q_p10,1.3731695879921846,,synthetic recovery
+rec_tau_P_q_p90,6.612595640366098,,synthetic recovery
+rec_tau_P_q_full_mean,2.447965541972336,,synthetic recovery
+rec_tau_P_q_full_sd,1.231288879317075,,synthetic recovery
+rec_tau_P_q_full_p10,1.2188930335581731,,synthetic recovery
+rec_tau_P_q_full_p90,3.722166033483833,,synthetic recovery
+rec_d_a_truth,0.0,,synthetic recovery
+rec_d_a_mean,0.0037955512125871,,synthetic recovery
+rec_d_a_sd,0.0225935185007804,,synthetic recovery
+rec_d_a_p10,-0.0315420132770521,,synthetic recovery
+rec_d_a_p90,0.0355144061103677,,synthetic recovery
+rec_d_a_full_mean,0.0060424009803467,,synthetic recovery
+rec_d_a_full_sd,0.0155586158894328,,synthetic recovery
+rec_d_a_full_p10,-0.0112293578186431,,synthetic recovery
+rec_d_a_full_p90,0.0226338005509171,,synthetic recovery
+rec_full_starts,12.0,,synthetic recovery
+rec_full_replications,24.0,,synthetic recovery
+roll_usage_beats_both,2.0,windows of 3,rolling origin
+roll_usage_beats_trend,2.0,windows of 3,rolling origin
+roll_usage_beats_const,3.0,windows of 3,rolling origin
+roll_mine_beats_both,1.0,windows of 3,rolling origin
+roll_mine_beats_trend,1.0,windows of 3,rolling origin
+roll_mine_beats_const,3.0,windows of 3,rolling origin
+roll_sec_beats_both,1.0,windows of 3,rolling origin
+roll_sec_beats_trend,1.0,windows of 3,rolling origin
+roll_sec_beats_const,1.0,windows of 3,rolling origin
+roll_price_beats_both,1.0,windows of 3,rolling origin
+roll_price_beats_trend,3.0,windows of 3,rolling origin
+roll_price_beats_const,1.0,windows of 3,rolling origin
+roll_stocks_beats_both,0.0,windows of 3,rolling origin
+roll_stocks_beats_trend,1.0,windows of 3,rolling origin
+roll_stocks_beats_const,1.0,windows of 3,rolling origin
+roll_cap_beats_both,2.0,windows of 3,rolling origin
+roll_cap_beats_trend,2.0,windows of 3,rolling origin
+roll_cap_beats_const,2.0,windows of 3,rolling origin
+roll_mine_best_margin,0.00013075228964459784,,"rolling origin (largest advantage of the model over the trend, mine production)"
+roll_epsK_max,0.16,,rolling origin
+roll_epsl_max,0.09,,rolling origin
+rate_beta,0.3970145563028968,,rate closure
+rate_cov_star,0.3795464474154448,,rate closure
+rate_cal_cost,2.223379525166682,,rate closure
+rate_level_rule_cal_cost,0.9273563092876214,,rate closure
+rate_hold_mape_price,0.3328,,rate closure
+rate_hold_mape_stocks,0.8512,,rate closure
+rate_full_cal_cost,1.3408316038035766,,rate closure
+rate_full_hold_mape_price,0.222,,rate closure
+rate_full_hold_mape_usage,0.0187,,rate closure
+rate_full_hold_mape_mine,0.0315,,rate closure
+rate_full_beta,0.999999983067552,,rate closure
+rate_full_cov_star,0.3213020794487535,,rate closure
+rate_level_rule_free_parameters,9.0,,rate closure
+rate_rate_rule_free_parameters,8.0,,rate closure
+mp_cu_H_value,5.0,t/MW IT,model_parameters
+mp_cu_H_low,2.5,t/MW IT,model_parameters
+mp_cu_H_high,9.7,t/MW IT,model_parameters
+mp_cu_B_value,25.0,t/MW IT,model_parameters
+mp_cu_B_low,5.7,t/MW IT,model_parameters
+mp_cu_B_high,37.3,t/MW IT,model_parameters
+mp_cu_G_value,27.8,t/MW IT,model_parameters
+mp_cu_G_low,5.0,t/MW IT,model_parameters
+mp_cu_G_high,73.0,t/MW IT,model_parameters
+mp_ga_per_mw_value,0.03,kg/MW IT,model_parameters
+mp_ga_per_mw_low,0.0025,kg/MW IT,model_parameters
+mp_ga_per_mw_high,5.1,kg/MW IT,model_parameters
+mp_cu_al_subst_value,0.1,dimensionless,model_parameters
+mp_cu_al_subst_low,0.05,dimensionless,model_parameters
+mp_cu_al_subst_high,0.15,dimensionless,model_parameters
+mp_pue_ai_value,1.15,dimensionless,model_parameters
+mp_pue_ai_low,1.1,dimensionless,model_parameters
+mp_pue_ai_high,1.2,dimensionless,model_parameters
+mp_util_dc_value,0.488,dimensionless,model_parameters
+mp_util_dc_low,0.479,dimensionless,model_parameters
+mp_util_dc_high,0.488,dimensionless,model_parameters
+mp_eff_slow_value,1.26,1/yr,model_parameters
+mp_eff_central_value,1.34,1/yr,model_parameters
+mp_eff_fast_value,1.4,1/yr,model_parameters
+mp_cu_conv_value,7.621,t/MW IT,model_parameters
+mp_tr_cu_per_mva_value,280.416,kg/MVA,model_parameters
+mp_tr_goes_per_mva_value,376.2747932030526,kg/MVA,model_parameters
+mp_tr_goes_per_mva_low,199.3,kg/MVA,model_parameters
+mp_tr_goes_per_mva_high,710.4,kg/MVA,model_parameters
+mp_tr_prod_weeks_value,31.8,weeks,model_parameters
+mp_goes_mill_lead_yr_value,4.0,yr,model_parameters
+mp_goes_mill_lead_yr_low,3.0,yr,model_parameters
+mp_goes_mill_lead_yr_high,5.0,yr,model_parameters
+mp_goes_cap_2020_value,3.8,Mt/yr,model_parameters
+mp_eps_s_supply_value,0.35,dimensionless,model_parameters
+mp_eps_s_supply_low,0.18,dimensionless,model_parameters
+mp_eps_s_supply_high,0.4,dimensionless,model_parameters
+mp_eps_l_supply_value,0.75,dimensionless,model_parameters
+mp_eps_l_supply_low,0.16,dimensionless,model_parameters
+mp_eps_l_supply_high,0.85,dimensionless,model_parameters
+mp_eps_l_demand_value,-0.403,dimensionless,model_parameters
+mp_eps_l_demand_low,-0.567,dimensionless,model_parameters
+mp_eps_l_demand_high,-0.239,dimensionless,model_parameters
+mp_adj_demand_value,0.13,1/yr,model_parameters
+mp_adj_demand_low,0.064,1/yr,model_parameters
+mp_adj_demand_high,0.196,1/yr,model_parameters
+mp_eps_s_demand_value,-0.05,dimensionless,model_parameters
+mp_lead_studies_value,12.4,yr,model_parameters
+mp_lead_decision_value,1.4,yr,model_parameters
+mp_lead_construction_value,2.4,yr,model_parameters
+mp_lead_decision_to_prod_value,7.0,yr,model_parameters
+mp_lead_decision_to_prod_low,5.0,yr,model_parameters
+mp_lead_decision_to_prod_high,10.0,yr,model_parameters
+mp_grade_decline_value,-0.4,dimensionless (relative change),model_parameters
+mp_util_mine_2019_value,0.85,dimensionless,model_parameters
+mp_eol_rr_value,0.45,dimensionless,model_parameters
+mp_eol_rr_low,0.4,dimensionless,model_parameters
+mp_eol_rr_high,0.5,dimensionless,model_parameters
+mp_eol_cr_value,0.55,dimensionless,model_parameters
+mp_new_scrap_share_value,0.1587,dimensionless,model_parameters
+mp_inuse_2010_value,350.0,Mt,model_parameters
+mp_inuse_2020_value,470.0,Mt,model_parameters
+mp_share_building_value,0.25,dimensionless,model_parameters
+mp_life_building_value,45.0,yr,model_parameters
+mp_life_building_low,40.0,yr,model_parameters
+mp_life_building_high,50.0,yr,model_parameters
+mp_share_consumer_value,0.22,dimensionless,model_parameters
+mp_life_consumer_value,8.0,yr,model_parameters
+mp_share_transport_value,0.15,dimensionless,model_parameters
+mp_life_transport_value,12.0,yr,model_parameters
+mp_share_infrastructure_value,0.18,dimensionless,model_parameters
+mp_life_infrastructure_value,30.0,yr,model_parameters
+mp_share_industrial_value,0.11,dimensionless,model_parameters
+mp_life_industrial_value,15.0,yr,model_parameters
+mp_share_other_value,0.09,dimensionless,model_parameters
+mp_life_other_value,10.0,yr,model_parameters
+mp_mva_per_mw_value,1.25,MVA/MW,model_parameters
+mp_hw_life_yr_value,5.0,yr,model_parameters
+mp_hw_life_yr_low,3.0,yr,model_parameters
+mp_hw_life_yr_high,6.0,yr,model_parameters
+mp_site_life_yr_value,20.0,yr,model_parameters
+mp_site_life_yr_low,10.0,yr,model_parameters
+mp_site_life_yr_high,40.0,yr,model_parameters
+mp_LB_q_value,8.0,quarter,model_parameters
+mp_LB_q_low,6.0,quarter,model_parameters
+mp_LB_q_high,12.0,quarter,model_parameters
+mp_LH_q_value,2.0,quarter,model_parameters
+mp_LH_q_low,1.0,quarter,model_parameters
+mp_LH_q_high,4.0,quarter,model_parameters
+mp_sec_growth_value,0.0309,1/yr,model_parameters
+mp_sec_growth_low,0.02,1/yr,model_parameters
+mp_sec_growth_high,0.04,1/yr,model_parameters
+mp_prim_yield_value,0.98,dimensionless,model_parameters
+mp_prim_yield_low,0.96,dimensionless,model_parameters
+mp_prim_yield_high,1.0,dimensionless,model_parameters
+mp_post2035_growth_value,0.0,1/yr,model_parameters
+mp_post2035_growth_low,0.0,1/yr,model_parameters
+mp_post2035_growth_high,0.031,1/yr,model_parameters
+mp_protect_share_value,1.0,dimensionless,model_parameters
+mp_protect_share_low,0.9,dimensionless,model_parameters
+mp_protect_share_high,1.0,dimensionless,model_parameters
+mp_conv_cu_factor_value,0.729,dimensionless,model_parameters
+mp_conv_cu_factor_low,0.25,dimensionless,model_parameters
+mp_conv_cu_factor_high,1.0,dimensionless,model_parameters
+mp_retrofit_share_value,0.0,dimensionless,model_parameters
+mp_retrofit_share_low,0.0,dimensionless,model_parameters
+mp_retrofit_share_high,0.5,dimensionless,model_parameters
+mp_goes_util_2025_value,0.85,dimensionless,model_parameters
+mp_goes_util_2025_low,0.75,dimensionless,model_parameters
+mp_goes_util_2025_high,0.95,dimensionless,model_parameters
+mp_tr_lead0_q_value,8.0,quarter,model_parameters
+mp_tr_lead0_q_low,6.0,quarter,model_parameters
+mp_tr_lead0_q_high,15.0,quarter,model_parameters
+mp_tr_output_2025_value,2672.0,GVA/yr,model_parameters
+mp_tr_output_2025_low,803.0,GVA/yr,model_parameters
+mp_tr_output_2025_high,7153.0,GVA/yr,model_parameters
+mp_tr_order_pressure_value,1.2,dimensionless,model_parameters
+mp_tr_order_pressure_low,1.0,dimensionless,model_parameters
+mp_tr_order_pressure_high,1.43,dimensionless,model_parameters
+mp_tr_expand_value,1.0,dimensionless,model_parameters
+mp_tr_expand_low,0.5,dimensionless,model_parameters
+mp_tr_expand_high,1.0,dimensionless,model_parameters
+mp_tr_build_q_value,10.0,quarter,model_parameters
+mp_tr_build_q_low,8.0,quarter,model_parameters
+mp_tr_build_q_high,16.0,quarter,model_parameters
+mp_goes_expand_rate_value,0.01,1/quarter,model_parameters
+mp_goes_expand_rate_low,0.0,1/quarter,model_parameters
+mp_goes_expand_rate_high,0.02,1/quarter,model_parameters
+mp_ga_other_growth_value,0.05,1/yr,model_parameters
+mp_ga_other_growth_low,0.03,1/yr,model_parameters
+mp_ga_other_growth_high,0.08,1/yr,model_parameters
+mp_ga_expand_rate_value,0.03,1/quarter,model_parameters
+mp_ga_expand_rate_low,0.0,1/quarter,model_parameters
+mp_ga_expand_rate_high,0.06,1/quarter,model_parameters
+mp_ga_build_q_value,8.0,quarter,model_parameters
+mp_ga_build_q_low,6.0,quarter,model_parameters
+mp_ga_build_q_high,12.0,quarter,model_parameters
+mp_ga_hp_prod_2024_value,320.0,t,model_parameters
+mp_ga_hp_cap_2024_value,340.0,t/yr,model_parameters
+mp_replenish_rate_value,0.0252,1/yr,model_parameters
+mp_replenish_rate_low,0.0,1/yr,model_parameters
+mp_replenish_rate_high,0.0252,1/yr,model_parameters
+mp_rho_max_value,0.5,dimensionless,model_parameters
+mp_rho_max_low,0.4,dimensionless,model_parameters
+mp_rho_max_high,0.7,dimensionless,model_parameters
+mp_eps_ai_value,0.0,dimensionless,model_parameters
+mp_eps_ai_low,0.0,dimensionless,model_parameters
+mp_eps_ai_high,0.05,dimensionless,model_parameters
+mp_capex_ai_usd_per_kw_value,45000.0,USD/kW IT,model_parameters
+mp_capex_ai_usd_per_kw_low,40000.0,USD/kW IT,model_parameters
+mp_capex_ai_usd_per_kw_high,50000.0,USD/kW IT,model_parameters
+mp_cu_gap_2035_iea_value,0.25,dimensionless,model_parameters
+mp_cu_lead_time_iea_value,17.0,yr,model_parameters
+mp_ai_cap_2024_share_method_value,14.2,GW IT,model_parameters
+mp_ai_cap_2024_share_method_low,14.2,GW IT,model_parameters
+mp_ai_cap_2024_share_method_high,19.0,GW IT,model_parameters
+mp_tr_lead_lpt_2021_22_value,106.3,weeks,model_parameters
+mp_tr_lead_lpt_2023_24_value,194.7,weeks,model_parameters
+mp_ga_primary_cap_2025_value,1700.0,t/yr,model_parameters
+mp_ga_china_share_2025_value,0.99,dimensionless,model_parameters
+mp_amoah_cu_mass_share_2025_value,0.833,dimensionless,model_parameters
+mp_amoah_cu_mass_share_2025_low,0.819,dimensionless,model_parameters
+mp_amoah_cu_mass_share_2025_high,0.833,dimensionless,model_parameters
+hist_1997_mine,11514.0,,cu_history
+hist_1997_refined,13425.0,,cu_history
+hist_1997_ref_primary,11383.0,,cu_history
+hist_1997_ref_secondary,2103.0,,cu_history
+hist_1997_usage,13082.0,,cu_history
+hist_1997_stocks_eoy,1189.0,,cu_history
+hist_1997_price_real2024,3049.92,,cu_history
+hist_1997_price_nominal,2276.77,,cu_history
+hist_1997_mine_cap,12383.0,,cu_history
+hist_1997_ref_cap,15449.0,,cu_history
+hist_1997_gdp_real,43.6128353378314,,cu_history
+hist_1997_iva_real,11.1494242746203,,cu_history
+hist_2015_mine,19158.0,,cu_history
+hist_2015_refined,22808.0,,cu_history
+hist_2015_ref_primary,18897.0,,cu_history
+hist_2015_ref_secondary,3945.0,,cu_history
+hist_2015_usage,23046.0,,cu_history
+hist_2015_stocks_eoy,1505.0,,cu_history
+hist_2015_price_real2024,6480.71,,cu_history
+hist_2015_price_nominal,5510.46,,cu_history
+hist_2015_mine_cap,22321.0,,cu_history
+hist_2015_ref_cap,26551.0,,cu_history
+hist_2015_gdp_real,75.8393518286062,,cu_history
+hist_2015_iva_real,20.3133747705682,,cu_history
+hist_2024_mine,22955.0,,cu_history
+hist_2024_refined,27392.0,,cu_history
+hist_2024_ref_primary,22687.0,,cu_history
+hist_2024_ref_secondary,4705.0,,cu_history
+hist_2024_usage,27416.0,,cu_history
+hist_2024_stocks_eoy,1399.0,,cu_history
+hist_2024_price_real2024,9142.14,,cu_history
+hist_2024_price_nominal,9142.14,,cu_history
+hist_2024_mine_cap,27979.0,,cu_history
+hist_2024_ref_cap,33880.0,,cu_history
+hist_2024_gdp_real,96.8298878699846,,cu_history
+hist_2024_iva_real,25.7264629091752,,cu_history
+hist_2025_mine,23180.0,,cu_history
+hist_2025_refined,28578.0,,cu_history
+hist_2025_ref_primary,23229.0,,cu_history
+hist_2025_ref_secondary,5348.0,,cu_history
+hist_2025_usage,28159.0,,cu_history
+hist_2025_stocks_eoy,1809.0,,cu_history
+hist_2025_price_real2024,9861.63,,cu_history
+hist_2025_price_nominal,9947.3,,cu_history
+hist_2025_mine_cap,28807.0,,cu_history
+hist_2025_ref_cap,35646.0,,cu_history
+hist_2025_gdp_real,99.6585534197752,,cu_history
+hist_2025_iva_real,26.6051754437138,,cu_history
+iea_mining_world_base_2025,23227.0,kt,cu_projections_iea
+iea_refining_world_base_2025,27955.0,kt,cu_projections_iea
+iea_grid_cps_2025,7251.513,kt,cu_projections_iea
+iea_grid_steps_2025,7251.513,kt,cu_projections_iea
+iea_grid_hds_2025,7251.513,kt,cu_projections_iea
+iea_ev_cps_2025,793.825,kt,cu_projections_iea
+iea_ev_steps_2025,793.825,kt,cu_projections_iea
+iea_ev_hds_2025,793.825,kt,cu_projections_iea
+iea_roe_cps_2025,19772.301,kt,cu_projections_iea
+iea_roe_steps_2025,19772.301,kt,cu_projections_iea
+iea_roe_hds_2025,19772.301,kt,cu_projections_iea
+iea_mining_world_base_2030,24570.8,kt,cu_projections_iea
+iea_refining_world_base_2030,36383.0,kt,cu_projections_iea
+iea_grid_cps_2030,8657.66,kt,cu_projections_iea
+iea_grid_steps_2030,9072.441,kt,cu_projections_iea
+iea_grid_hds_2030,10423.217,kt,cu_projections_iea
+iea_ev_cps_2030,1623.123,kt,cu_projections_iea
+iea_ev_steps_2030,1763.435,kt,cu_projections_iea
+iea_ev_hds_2030,2017.324,kt,cu_projections_iea
+iea_roe_cps_2030,20560.447,kt,cu_projections_iea
+iea_roe_steps_2030,20604.623,kt,cu_projections_iea
+iea_roe_hds_2030,19665.15,kt,cu_projections_iea
+iea_mining_world_base_2035,20732.8,kt,cu_projections_iea
+iea_refining_world_base_2035,34501.0,kt,cu_projections_iea
+iea_grid_cps_2035,9157.725,kt,cu_projections_iea
+iea_grid_steps_2035,9804.15,kt,cu_projections_iea
+iea_grid_hds_2035,11283.626,kt,cu_projections_iea
+iea_ev_cps_2035,2146.482,kt,cu_projections_iea
+iea_ev_steps_2035,2561.248,kt,cu_projections_iea
+iea_ev_hds_2035,3257.643,kt,cu_projections_iea
+iea_roe_cps_2035,21062.703,kt,cu_projections_iea
+iea_roe_steps_2035,21158.395,kt,cu_projections_iea
+iea_roe_hds_2035,19742.246,kt,cu_projections_iea
+iea_mining_world_base_2040,17182.65,kt,cu_projections_iea
+iea_refining_world_base_2040,33710.0,kt,cu_projections_iea
+iea_grid_cps_2040,9439.159,kt,cu_projections_iea
+iea_grid_steps_2040,9989.856,kt,cu_projections_iea
+iea_grid_hds_2040,11470.702,kt,cu_projections_iea
+iea_ev_cps_2040,2359.246,kt,cu_projections_iea
+iea_ev_steps_2040,3046.362,kt,cu_projections_iea
+iea_ev_hds_2040,4142.614,kt,cu_projections_iea
+iea_roe_cps_2040,21757.201,kt,cu_projections_iea
+iea_roe_steps_2040,21911.168,kt,cu_projections_iea
+iea_roe_hds_2040,20051.352,kt,cu_projections_iea
+iea_grid_cps_2045,9700.851,kt,cu_projections_iea
+iea_grid_steps_2045,10063.726,kt,cu_projections_iea
+iea_grid_hds_2045,11272.859,kt,cu_projections_iea
+iea_ev_cps_2045,2385.18,kt,cu_projections_iea
+iea_ev_steps_2045,3288.25,kt,cu_projections_iea
+iea_ev_hds_2045,4472.598,kt,cu_projections_iea
+iea_roe_cps_2045,22999.342,kt,cu_projections_iea
+iea_roe_steps_2045,23217.557,kt,cu_projections_iea
+iea_roe_hds_2045,20945.031,kt,cu_projections_iea
+iea_grid_cps_2050,9798.933,kt,cu_projections_iea
+iea_grid_steps_2050,10103.372,kt,cu_projections_iea
+iea_grid_hds_2050,11867.481,kt,cu_projections_iea
+iea_ev_cps_2050,2391.095,kt,cu_projections_iea
+iea_ev_steps_2050,3475.731,kt,cu_projections_iea
+iea_ev_hds_2050,4749.921,kt,cu_projections_iea
+iea_roe_cps_2050,23714.418,kt,cu_projections_iea
+iea_roe_steps_2050,24013.564,kt,cu_projections_iea
+iea_roe_hds_2050,21494.572,kt,cu_projections_iea
+ai_ship_base_2024,7.078,,ai_annual
+ai_twh_base_2024,415.6,,ai_annual
+ai_ship_base_2025,9.49,,ai_annual
+ai_twh_base_2025,485.1,,ai_annual
+ai_twh_liftoff_2025,484.0,,ai_annual
+ai_twh_headwinds_2025,484.0,,ai_annual
+ai_twh_higheff_2025,484.0,,ai_annual
+ai_conv_add_mw_2025,1440.0,,ai_annual
+ai_ship_base_2030,19.36,,ai_annual
+ai_twh_base_2030,945.0,,ai_annual
+ai_twh_liftoff_2030,1009.0,,ai_annual
+ai_twh_headwinds_2030,832.0,,ai_annual
+ai_twh_higheff_2030,868.0,,ai_annual
+ai_conv_add_mw_2030,1669.354666992,,ai_annual
+ai_ship_base_2035,22.64,,ai_annual
+ai_twh_base_2035,1192.9,,ai_annual
+ai_twh_liftoff_2035,1637.0,,ai_annual
+ai_twh_headwinds_2035,941.0,,ai_annual
+ai_twh_higheff_2035,1012.0,,ai_annual
+ai_conv_add_mw_2035,1935.239586255536,,ai_annual
+scr_Cu_share2035,0.0738145377431135,,screening
+scr_Cu_share2030,0.0653218431934568,,screening
+scr_Cu_low2035,0.013275995996962855,,screening
+scr_Cu_high2035,0.1938295415556578,,screening
+scr_Cu_supply_t,28578000.0,t,screening
+scr_GOES_share2035,0.0598058820059802,,screening
+scr_GOES_share2030,0.052032856201373,,screening
+scr_GOES_low2035,0.035883529203588116,,screening
+scr_GOES_high2035,0.08372823480837227,,screening
+scr_GOES_supply_t,3800000.0,t,screening
+scr_Li_share2035,0.0166218509153936,,screening
+scr_Li_share2030,0.0129726160778337,,screening
+scr_Li_low2035,0.015644094979193977,,screening
+scr_Li_high2035,0.0373991645596356,,screening
+scr_Li_supply_t,290000.0,t,screening
+scr_C_share2035,0.013416288942518,,screening
+scr_C_share2030,0.0104708173913043,,screening
+scr_C_low2035,0.0100622167068885,,screening
+scr_C_high2035,0.0167703611781475,,screening
+scr_C_supply_t,1800000.0,t,screening
+scr_Ta_share2035,0.0058600948059032,,screening
+scr_Ta_share2030,0.0051409401786353,,screening
+scr_Ta_low2035,0.003606212188248123,,screening
+scr_Ta_high2035,0.008113977423558277,,screening
+scr_Ta_supply_t,2500.0,t,screening
+scr_Ge_share2035,0.0048297484664038,,screening
+scr_Ge_share2030,0.0042370386087653,,screening
+scr_Ge_low2035,0.0016099161554679333,,screening
+scr_Ge_high2035,0.008049580777339667,,screening
+scr_Ge_supply_t,140.0,t,screening
+scr_Al_share2035,0.001156648321515,,screening
+scr_Al_share2030,0.0010061997200909,,screening
+scr_Al_low2035,0.0005783241607575,,screening
+scr_Al_high2035,0.0017349724822725001,,screening
+scr_Al_supply_t,74000000.0,t,screening
+scr_Co_share2035,0.0008763866164064,,screening
+scr_Co_share2030,0.0010259712201963,,screening
+scr_Co_low2035,0.0006816340349827556,,screening
+scr_Co_high2035,0.0010711391978300445,,screening
+scr_Co_supply_t,310000.0,t,screening
+scr_Zn_share2035,0.0008273880861431,,screening
+scr_Zn_share2030,0.0007198643663189,,screening
+scr_Zn_low2035,0.00041369404307155,,screening
+scr_Zn_high2035,0.00124108212921465,,screening
+scr_Zn_supply_t,13000000.0,t,screening
+scr_Ga_share2035,0.000751294205885,,screening
+scr_Ga_share2030,0.0006590948946968,,screening
+scr_Ga_low2035,6.260785049041665e-05,,screening
+scr_Ga_high2035,0.12772001500045,,screening
+scr_Ga_supply_t,900.0,t,screening
+scr_Ni_share2035,0.000573271268816,,screening
+scr_Ni_share2030,0.0006617451667639,,screening
+scr_Ni_low2035,0.000286635634408,,screening
+scr_Ni_high2035,0.0008599069032240001,,screening
+scr_Ni_supply_t,3900000.0,t,screening
+scr_Pd_share2035,0.0004485545145616,,screening
+scr_Pd_share2030,0.0003830113849021,,screening
+scr_Pd_low2035,0.00014951817152053333,,screening
+scr_Pd_high2035,0.0007475908576026667,,screening
+scr_Pd_supply_t,190.0,t,screening
+scr_Sn_share2035,0.0003702880765996,,screening
+scr_Sn_share2030,0.0003183448120953,,screening
+scr_Sn_low2035,0.00012342935886653332,,screening
+scr_Sn_high2035,0.0006171467943326668,,screening
+scr_Sn_supply_t,290000.0,t,screening
+scr_In_share2035,0.000122939051872,,screening
+scr_In_share2030,0.0001078518918594,,screening
+scr_In_low2035,4.097968395733333e-05,,screening
+scr_In_high2035,0.00020489841978666665,,screening
+scr_In_supply_t,1100.0,t,screening
+scr_REE_share2035,8.251089990513584e-05,,screening
+scr_REE_share2030,9.004022740778496e-05,,screening
+scr_REE_low2035,1.4144725698023284e-05,,screening
+scr_REE_high2035,0.00016502179981027167,,screening
+scr_REE_supply_t,390000.0,t,screening
+scr_Fe_share2035,4.957477767039132e-05,,screening
+scr_Fe_share2030,4.313236520122729e-05,,screening
+scr_Fe_low2035,2.478738883519566e-05,,screening
+scr_Fe_high2035,7.436216650558698e-05,,screening
+scr_Fe_supply_t,1900000000.0,t,screening
+scr_Ag_share2035,1.3003168948010235e-05,,screening
+scr_Ag_share2030,1.140741163898368e-05,,screening
+scr_Ag_low2035,4.334389649336745e-06,,screening
+scr_Ag_high2035,2.1671948246683726e-05,,screening
+scr_Ag_supply_t,26000.0,t,screening
+scr_Si_share2035,9.799489641978729e-06,,screening
+scr_Si_share2030,8.59688993082828e-06,,screening
+scr_Si_low2035,4.899744820989364e-06,,screening
+scr_Si_high2035,1.4699234462968093e-05,,screening
+scr_Si_supply_t,4600000.0,t,screening
+scralt_Ga,0.11,,screening_alt
+scralt_REE,0.03,,screening_alt
+scralt_Si,0.02,,screening_alt
+scralt_Cu,0.02,,screening_alt
+scralt_Sn,0.1052287802967232,,screening_alt
+scr_Ga_conflict,146.4140134961158,,screening
+C2025_base,26.346999999999994,GW IT,inputs
+usage_growth_1997_2025,0.027757901573256305,1/yr,cu_history
+iea_gap_cover_2035,0.75,,model_parameters
+C2024_base,18.237000000000002,GW IT,inputs
+cohort_over_flat_cum,0.3610697266732132,,E4
+cohort_over_flat_2035,0.2354780966672253,,E4
+cohort_over_amoah_2035,0.14584897620541043,,E4
+thr_low_p0.9_g0.5,4.679662917719782e-05,,E5
+thr_low_p0.9_g1,8.06769186261882e-05,,E5
+thr_low_p0.9_g1.5,0.0011309408802769,,E5
+thr_low_p0.9_g2,0.0017466041023142,,E5
+thr_low_p0.9_g3,0.0024373405018768,,E5
+thr_low_p0.9_g4,0.0028152871593218,,E5
+thr_low_p0.9_g6,0.0032177731260431,,E5
+thr_low_p0.9_g8,0.0034289775268632,,E5
+thr_low_p0.9_g12,0.0111507472880938,,E5
+thr_low_p0.95_g0.5,4.679662917719782e-05,,E5
+thr_low_p0.95_g1,8.06769186261882e-05,,E5
+thr_low_p0.95_g1.5,0.0011309408802769,,E5
+thr_low_p0.95_g2,0.0017466041023142,,E5
+thr_low_p0.95_g3,0.0024373405018768,,E5
+thr_low_p0.95_g4,0.0028152871593218,,E5
+thr_low_p0.95_g6,0.0137886481603811,,E5
+thr_low_p0.95_g8,0.1767475573875835,,E5
+thr_low_p0.95_g12,0.4218356612993229,,E5
+thr_low_p0.98_g0.5,4.679662917719782e-05,,E5
+thr_low_p0.98_g1,8.06769186261882e-05,,E5
+thr_low_p0.98_g1.5,0.0011309408802769,,E5
+thr_low_p0.98_g2,0.0017466041023142,,E5
+thr_low_p0.98_g3,0.0142294214708325,,E5
+thr_low_p0.98_g4,0.1674828747641901,,E5
+thr_low_p0.98_g6,0.4061439035488638,,E5
+thr_low_p0.98_g8,0.5426490617193666,,E5
+thr_low_p0.98_g12,0.6855099487342031,,E5
+thr_low_p0.99_g0.5,4.679662917719782e-05,,E5
+thr_low_p0.99_g1,8.06769186261882e-05,,E5
+thr_low_p0.99_g1.5,0.0011309408802769,,E5
+thr_low_p0.99_g2,0.0028291434164357,,E5
+thr_low_p0.99_g3,0.1881604670465349,,E5
+thr_low_p0.99_g4,0.3553236805812754,,E5
+thr_low_p0.99_g6,0.5499865265242101,,E5
+thr_low_p0.99_g8,0.6532679238129063,,E5
+thr_low_p0.99_g12,0.763049860313131,,E5
+thr_low_p1_g0.5,4.679662917719782e-05,,E5
+thr_low_p1_g1,8.06769186261882e-05,,E5
+thr_low_p1_g1.5,0.0173835757207537,,E5
+thr_low_p1_g2,0.1562762663233732,,E5
+thr_low_p1_g3,0.3818211610176654,,E5
+thr_low_p1_g4,0.5173951747823073,,E5
+thr_low_p1_g6,0.6631074267073616,,E5
+thr_low_p1_g8,0.7417006283037407,,E5
+thr_low_p1_g12,0.8244687159600016,,E5
+thr_central_p0.9_g0.5,4.679662917719782e-05,,E5
+thr_central_p0.9_g1,8.06769186261882e-05,,E5
+thr_central_p0.9_g1.5,0.0011309408802769,,E5
+thr_central_p0.9_g2,0.0017466041023142,,E5
+thr_central_p0.9_g3,0.003868028314082,,E5
+thr_central_p0.9_g4,0.118572357830589,,E5
+thr_central_p0.9_g6,0.3646104818073132,,E5
+thr_central_p0.9_g8,0.5155950030654588,,E5
+thr_central_p0.9_g12,0.6716455468443452,,E5
+thr_central_p0.95_g0.5,4.679662917719782e-05,,E5
+thr_central_p0.95_g1,8.06769186261882e-05,,E5
+thr_central_p0.95_g1.5,0.0073483999370302,,E5
+thr_central_p0.95_g2,0.1200752354645484,,E5
+thr_central_p0.95_g3,0.3451673377135122,,E5
+thr_central_p0.95_g4,0.4869539252716212,,E5
+thr_central_p0.95_g6,0.6468623191600692,,E5
+thr_central_p0.95_g8,0.7307767089213111,,E5
+thr_central_p0.95_g12,0.8175066998104182,,E5
+thr_central_p0.98_g0.5,4.679662917719782e-05,,E5
+thr_central_p0.98_g1,0.1135105672072903,,E5
+thr_central_p0.98_g1.5,0.3134454465697415,,E5
+thr_central_p0.98_g2,0.4473526581987258,,E5
+thr_central_p0.98_g3,0.6024940167978691,,E5
+thr_central_p0.98_g4,0.6919713309673143,,E5
+thr_central_p0.98_g6,0.7879809952399732,,E5
+thr_central_p0.98_g8,0.8383620402757421,,E5
+thr_central_p0.98_g12,0.8904335334888658,,E5
+thr_central_p0.99_g0.5,0.0102785864927337,,E5
+thr_central_p0.99_g1,0.2593491464784712,,E5
+thr_central_p0.99_g1.5,0.4411331662682706,,E5
+thr_central_p0.99_g2,0.5510608831636193,,E5
+thr_central_p0.99_g3,0.6792256628484674,,E5
+thr_central_p0.99_g4,0.7516016319238091,,E5
+thr_central_p0.99_g6,0.8290250873436057,,E5
+thr_central_p0.99_g8,0.8696530243734868,,E5
+thr_central_p0.99_g12,0.9116441610363468,,E5
+thr_central_p1_g0.5,0.1094269567665592,,E5
+thr_central_p1_g1,0.3916490211185394,,E5
+thr_central_p1_g1.5,0.542998048286699,,E5
+thr_central_p1_g2,0.6348894396576302,,E5
+thr_central_p1_g3,0.7404680428300636,,E5
+thr_central_p1_g4,0.7991009837961824,,E5
+thr_central_p1_g6,0.8617193340913273,,E5
+thr_central_p1_g8,0.894578296261281,,E5
+thr_central_p1_g12,0.928539783650204,,E5
+thr_high_p0.9_g0.5,4.679662917719782e-05,,E5
+thr_high_p0.9_g1,8.06769186261882e-05,,E5
+thr_high_p0.9_g1.5,0.0124764610858737,,E5
+thr_high_p0.9_g2,0.1344434400230821,,E5
+thr_high_p0.9_g3,0.3629040522925629,,E5
+thr_high_p0.9_g4,0.5071537815045616,,E5
+thr_high_p0.9_g6,0.6607693528226177,,E5
+thr_high_p0.9_g8,0.7413790818056442,,E5
+thr_high_p0.9_g12,0.8246935297824838,,E5
+thr_high_p0.95_g0.5,4.679662917719782e-05,,E5
+thr_high_p0.95_g1,0.134613396196836,,E5
+thr_high_p0.95_g1.5,0.3334802250015828,,E5
+thr_high_p0.95_g2,0.4647802136058928,,E5
+thr_high_p0.95_g3,0.6209321271461014,,E5
+thr_high_p0.95_g4,0.706759761443429,,E5
+thr_high_p0.95_g6,0.7981600098146717,,E5
+thr_high_p0.95_g8,0.8461222651184158,,E5
+thr_high_p0.95_g12,0.8956938103247908,,E5
+thr_high_p0.98_g0.5,0.1294211668162686,,E5
+thr_high_p0.98_g1,0.4087725790074591,,E5
+thr_high_p0.98_g1.5,0.5563047298911717,,E5
+thr_high_p0.98_g2,0.6468224913515724,,E5
+thr_high_p0.98_g3,0.7501365029389447,,E5
+thr_high_p0.98_g4,0.8067099938247663,,E5
+thr_high_p0.98_g6,0.8669566866356069,,E5
+thr_high_p0.98_g8,0.8985711221901274,,E5
+thr_high_p0.98_g12,0.93124632504162,,E5
+thr_high_p0.99_g0.5,0.2406162076310078,,E5
+thr_high_p0.99_g1,0.4948084900517676,,E5
+thr_high_p0.99_g1.5,0.6231050063165325,,E5
+thr_high_p0.99_g2,0.7002568917076233,,E5
+thr_high_p0.99_g3,0.7879469037067715,,E5
+thr_high_p0.99_g4,0.8359594547658953,,E5
+thr_high_p0.99_g6,0.8870893633048925,,E5
+thr_high_p0.99_g8,0.9139197688093056,,E5
+thr_high_p0.99_g12,0.9416504218185172,,E5
+thr_high_p1_g0.5,0.3401718472492999,,E5
+thr_high_p1_g1,0.564406528769017,,E5
+thr_high_p1_g1.5,0.6765053119610538,,E5
+thr_high_p1_g2,0.7431637247274622,,E5
+thr_high_p1_g3,0.818336388673193,,E5
+thr_high_p1_g4,0.8594682257785194,,E5
+thr_high_p1_g6,0.90327066957382,,E5
+thr_high_p1_g8,0.9262559899605326,,E5
+thr_high_p1_g12,0.9500125427209692,,E5
+cu_total_per_mw,57.8,t/MW IT,model_parameters
+cu_cost_share_capex,0.012666715866666664,,"model_parameters, cu_history"
+cu_cost_per_mw_musd,0.570002214,million USD per MW IT,"model_parameters, cu_history"
+tr_grid_goes_min,0.6975243916778675,,E6
+tr_grid_goes_max,1.0,,E6
+ga_noexp8_r2045_min,0.7897634287971177,,E7
+ga_noexp8_r2045_max,0.8434198102060959,,E7
+ga_default_r2028_min,0.973429726861832,,E7
+ga_share_amoah,0.0013976543917082,,E7
+ga_share_iea,0.2272479900641488,,E7
+struct_rate_strong_P2035,2.346172487559797,,E11
+struct_rate_strong_others,0.8239999570357199,,E11
+struct_outage_strong_others,0.9326814964666874,,E11
+n_params_registry,79.0,,model_parameters
+hist_cal_last,2015.0,,calibration
+morris_gap_max,0.7984141187932146,,E10
+B1_prorata_gapmax,0.03302267103653156,,E1
+thr_p90,0.9,,experiment design
+thr_p95,0.95,,experiment design
+thr_p98,0.98,,experiment design
+thr_p99,0.99,,experiment design
+struct_B2_shortfall_max,0.011546572582400771,,E11
+hist_price_ratio,4.3900683330736525,,cu_history
+prof_epsK_075_price,0.5885,,cu_profiles
+rec_replications,24.0,,scripts/calibrate_copper.py (number of synthetic replications)
+rate_full_cost_ratio,1.4458645402796468,,rate closure
+rate_cost_ratio,2.397546124288131,,rate closure
+val_trend_usage_hold,0.0493240736750041,,log-linear trend fitted on 1997-2015
+val_const_usage_hold,0.0906125487135742,,2015 level held constant
+val_trend_mine_hold,0.019926708045180153,,log-linear trend fitted on 1997-2015
+val_const_mine_hold,0.10310123053110334,,2015 level held constant
+val_trend_sec_hold,0.1748673574690583,,log-linear trend fitted on 1997-2015
+val_const_sec_hold,0.075810587534961,,2015 level held constant
+val_trend_price_hold,1.0646065785134278,,log-linear trend fitted on 1997-2015
+val_const_price_hold,0.1963313609524428,,2015 level held constant
+val_trend_stocks_hold,0.11420502688725939,,log-linear trend fitted on 1997-2015
+val_const_stocks_hold,0.18026443266455203,,2015 level held constant
+val_trend_cap_hold,0.042579122723917874,,log-linear trend fitted on 1997-2015
+val_const_cap_hold,0.1289779593694531,,2015 level held constant
+wip_site_GW,16.787999999999986,GW IT,inputs
+wip_hw_GW,4.745,GW IT,inputs
+wip_site_cu_kt,886.4063999999992,kt,inputs
+horizon_quarters,84.0,quarters,inputs
+horizon_years,21.0,years,inputs
+flat_over_cohort_cum,2.769548167922291,,E4
+flat_over_cohort_cum_lo,2.6225460618127943,,E4
+retro50_over_flat_cum,0.5308766687704324,,E4
+ex_lag_half_yr,5.25,years,delay kernel of mine capacity: half of the weight
+ex_lag_90_yr,14.25,years,delay kernel: nine tenths of the weight
+ex_mine_double_weak,0.11728713807222002,,long-run rise of mine capacity after a doubling of price
+ex_mine_double_5y_weak,0.05239321034015365,,the same after five years
+ex_dem_double_long_weak,0.0604772507859882,,long-run fall of competing requests after a doubling of price
+ex_mine_double_strong,0.681792830507429,,long-run rise of mine capacity after a doubling of price
+ex_mine_double_5y_strong,0.2704557724473622,,the same after five years
+ex_dem_double_long_strong,0.24371600135801907,,long-run fall of competing requests after a doubling of price
+ex_dem_double_short,0.08827452191790464,,immediate fall of competing requests after a doubling of price
+ex_price_half_cover,2.7898271355637436,,factor on the price when stocks relative to use are halved
+ex_cover_ref_weeks,2.6557372773088237,weeks,stocks in weeks of use at the 2025 price
+ex_tau_d_yr,7.692307692307692,years,smoothing time of the price in long-run demand
+ex_tau_brown_yr,3.8,years,
+ex_tau_green_yr,10.0,years,
+geo_grade_rate_hist,0.015360371709490783,1/yr,average annual decline implied by a 40% fall of mine grade over 1991-2024 (BHP 2024)
+geo_yield2045_0,1.0,,metal output relative to the project list in mid-2045
+geo_gap_base_0_p0.9,8.06769186261882e-05,,E13
+geo_gap_base_0_p0.95,8.06769186261882e-05,,E13
+geo_gap_base_0_p0.99,0.2593491464784712,,E13
+geo_gap_base_0_p1.0,0.3916490211185394,,E13
+geo_base_0_weak_r2035,0.9999977713993808,,E13
+geo_base_0_weak_r2045,0.9999984566023572,,E13
+geo_base_0_weak_gap_share,8.300288975925834e-05,,E13
+geo_base_0_weak_others_2035,0.8990008139131266,,E13
+geo_base_0_weak_others_2045,0.8032995633685731,,E13
+geo_base_0_weak_P2035,2.4706372106740884,,E13
+geo_base_0_weak_mine_2035,22.01094528338397,,E13
+geo_base_0_weak_mine_2045,18.084326817474423,,E13
+geo_base_0_weak_first_ceiling_year,2039.0,,E13
+geo_base_0_weak_e002_r2035,0.9904589780885028,,E13
+geo_base_0_weak_e002_r2045,0.9644347684445675,,E13
+geo_base_0_weak_e002_gap_share,0.0152594038920842,,E13
+geo_base_0_weak_e002_others_2035,0.8992336054425704,,E13
+geo_base_0_weak_e002_others_2045,0.7985931603770755,,E13
+geo_base_0_weak_e002_P2035,2.464195824208901,,E13
+geo_base_0_weak_e002_mine_2035,22.00758936749768,,E13
+geo_base_0_weak_e002_mine_2045,18.07496280412655,,E13
+geo_base_0_weak_e002_first_ceiling_year,2039.0,,E13
+geo_base_0_weak_e01_r2035,0.95374584288554,,E13
+geo_base_0_weak_e01_r2045,0.8334240519303335,,E13
+geo_base_0_weak_e01_gap_share,0.0730560664509678,,E13
+geo_base_0_weak_e01_others_2035,0.9001065667101926,,E13
+geo_base_0_weak_e01_others_2045,0.7948823951676125,,E13
+geo_base_0_weak_e01_P2035,2.440108838409849,,E13
+geo_base_0_weak_e01_mine_2035,21.99466507712339,,E13
+geo_base_0_weak_e01_mine_2045,18.05423077125937,,E13
+geo_base_0_weak_e01_first_ceiling_year,2039.0,,E13
+geo_base_0_none_r2035,0.9999977713993808,,E13
+geo_base_0_none_r2045,0.99108567407397,,E13
+geo_base_0_none_gap_share,0.0012720034174195,,E13
+geo_base_0_none_others_2035,0.8744202287092004,,E13
+geo_base_0_none_others_2045,0.6906029982221384,,E13
+geo_base_0_none_P2035,3.201428209388634,,E13
+geo_base_0_none_mine_2035,20.73999625000044,,E13
+geo_base_0_none_mine_2045,14.24118953214433,,E13
+geo_base_0_none_first_ceiling_year,2037.0,,E13
+geo_base_0_none_e002_r2035,0.9881265200160896,,E13
+geo_base_0_none_e002_r2045,0.9509669395157692,,E13
+geo_base_0_none_e002_gap_share,0.0203021770265642,,E13
+geo_base_0_none_e002_others_2035,0.8748431730774727,,E13
+geo_base_0_none_e002_others_2045,0.691035943122935,,E13
+geo_base_0_none_e002_P2035,3.190084125583893,,E13
+geo_base_0_none_e002_mine_2035,20.73999625000044,,E13
+geo_base_0_none_e002_mine_2045,14.24118953214433,,E13
+geo_base_0_none_e002_first_ceiling_year,2037.0,,E13
+geo_base_0_none_e01_r2035,0.9428823054385608,,E13
+geo_base_0_none_e01_r2045,0.8023014003405415,,E13
+geo_base_0_none_e01_gap_share,0.0902156947157749,,E13
+geo_base_0_none_e01_others_2035,0.8765209256909712,,E13
+geo_base_0_none_e01_others_2045,0.6925722069265755,,E13
+geo_base_0_none_e01_P2035,3.154470956343168,,E13
+geo_base_0_none_e01_mine_2035,20.739996250000434,,E13
+geo_base_0_none_e01_mine_2045,14.24118953214433,,E13
+geo_base_0_none_e01_first_ceiling_year,2037.0,,E13
+geo_gap_liftoff_0_p0.9,8.030232934800109e-05,,E13
+geo_gap_liftoff_0_p0.95,0.0158602267663089,,E13
+geo_gap_liftoff_0_p0.99,0.4559220946515955,,E13
+geo_gap_liftoff_0_p1.0,0.5545296005234175,,E13
+geo_liftoff_0_weak_r2035,0.9999960523746908,,E13
+geo_liftoff_0_weak_r2045,0.9999987268236732,,E13
+geo_liftoff_0_weak_gap_share,8.282277974563987e-05,,E13
+geo_liftoff_0_weak_others_2035,0.904918429597084,,E13
+geo_liftoff_0_weak_others_2045,0.8016824192972213,,E13
+geo_liftoff_0_weak_P2035,2.43738813062429,,E13
+geo_liftoff_0_weak_mine_2035,22.1956248114313,,E13
+geo_liftoff_0_weak_mine_2045,18.153911985514128,,E13
+geo_liftoff_0_weak_first_ceiling_year,2038.0,,E13
+geo_liftoff_0_weak_e002_r2035,0.9898423436588064,,E13
+geo_liftoff_0_weak_e002_r2045,0.963502958570834,,E13
+geo_liftoff_0_weak_e002_gap_share,0.0176018180066093,,E13
+geo_liftoff_0_weak_e002_others_2035,0.9053427974476568,,E13
+geo_liftoff_0_weak_e002_others_2045,0.8080908670403681,,E13
+geo_liftoff_0_weak_e002_P2035,2.4386006491966983,,E13
+geo_liftoff_0_weak_e002_mine_2035,22.189948000012496,,E13
+geo_liftoff_0_weak_e002_mine_2045,18.14595009448183,,E13
+geo_liftoff_0_weak_e002_first_ceiling_year,2038.0,,E13
+geo_liftoff_0_weak_e01_r2035,0.9510820659646768,,E13
+geo_liftoff_0_weak_e01_r2045,0.8311745086811168,,E13
+geo_liftoff_0_weak_e01_gap_share,0.0850191862109203,,E13
+geo_liftoff_0_weak_e01_others_2035,0.907185147656038,,E13
+geo_liftoff_0_weak_e01_others_2045,0.8049748896958255,,E13
+geo_liftoff_0_weak_e01_P2035,2.460834054326101,,E13
+geo_liftoff_0_weak_e01_mine_2035,22.168307229601865,,E13
+geo_liftoff_0_weak_e01_mine_2045,18.119915456953457,,E13
+geo_liftoff_0_weak_e01_first_ceiling_year,2037.0,,E13
+geo_liftoff_0_none_r2035,0.9999960523746908,,E13
+geo_liftoff_0_none_r2045,0.9901921891743002,,E13
+geo_liftoff_0_none_gap_share,0.001502217537453,,E13
+geo_liftoff_0_none_others_2035,0.8879430198946018,,E13
+geo_liftoff_0_none_others_2045,0.6873712666251302,,E13
+geo_liftoff_0_none_P2035,4.87068863652388,,E13
+geo_liftoff_0_none_mine_2035,20.739996250000416,,E13
+geo_liftoff_0_none_mine_2045,14.24118953214433,,E13
+geo_liftoff_0_none_first_ceiling_year,2035.0,,E13
+geo_liftoff_0_none_e002_r2035,0.9871377364710034,,E13
+geo_liftoff_0_none_e002_r2045,0.949347581912792,,E13
+geo_liftoff_0_none_e002_gap_share,0.0236613453303239,,E13
+geo_liftoff_0_none_e002_others_2035,0.8903237540311189,,E13
+geo_liftoff_0_none_e002_others_2045,0.688052161599974,,E13
+geo_liftoff_0_none_e002_P2035,4.926048012960003,,E13
+geo_liftoff_0_none_e002_mine_2035,20.739996250000413,,E13
+geo_liftoff_0_none_e002_mine_2045,14.24118953214433,,E13
+geo_liftoff_0_none_e002_first_ceiling_year,2035.0,,E13
+geo_liftoff_0_none_e01_r2035,0.938293272361976,,E13
+geo_liftoff_0_none_e01_r2045,0.797988440614299,,E13
+geo_liftoff_0_none_e01_gap_share,0.1064134309871773,,E13
+geo_liftoff_0_none_e01_others_2035,0.8998919458629445,,E13
+geo_liftoff_0_none_e01_others_2045,0.6906236959153759,,E13
+geo_liftoff_0_none_e01_P2035,5.464393071892015,,E13
+geo_liftoff_0_none_e01_mine_2035,20.73999625000039,,E13
+geo_liftoff_0_none_e01_mine_2045,14.24118953214433,,E13
+geo_liftoff_0_none_e01_first_ceiling_year,2035.0,,E13
+geo_yield2045_10,0.8138071276315927,,metal output relative to the project list in mid-2045
+geo_gap_base_10_p0.9,8.06769186261882e-05,,E13
+geo_gap_base_10_p0.95,0.0246463935977101,,E13
+geo_gap_base_10_p0.99,0.4081848078660105,,E13
+geo_gap_base_10_p1.0,0.4786539896760611,,E13
+geo_base_10_weak_r2035,0.9999977713993808,,E13
+geo_base_10_weak_r2045,0.9949637076709124,,E13
+geo_base_10_weak_gap_share,0.0005989268568414,,E13
+geo_base_10_weak_others_2035,0.8748164136418969,,E13
+geo_base_10_weak_others_2045,0.731781014786336,,E13
+geo_base_10_weak_P2035,3.4774985553307878,,E13
+geo_base_10_weak_mine_2035,20.37958475934173,,E13
+geo_base_10_weak_mine_2045,15.793690528984856,,E13
+geo_base_10_weak_first_ceiling_year,2036.0,,E13
+geo_base_10_weak_e002_r2035,0.9862002715101912,,E13
+geo_base_10_weak_e002_r2045,0.9539756044964518,,E13
+geo_base_10_weak_e002_gap_share,0.0210058909548999,,E13
+geo_base_10_weak_e002_others_2035,0.87549087814857,,E13
+geo_base_10_weak_e002_others_2045,0.7316684310858935,,E13
+geo_base_10_weak_e002_P2035,3.514211052410758,,E13
+geo_base_10_weak_e002_mine_2035,20.375074766711386,,E13
+geo_base_10_weak_e002_mine_2045,15.7718166048987,,E13
+geo_base_10_weak_e002_first_ceiling_year,2036.0,,E13
+geo_base_10_weak_e01_r2035,0.9337376299350292,,E13
+geo_base_10_weak_e01_r2045,0.8038545492709113,,E13
+geo_base_10_weak_e01_gap_share,0.0972364121369331,,E13
+geo_base_10_weak_e01_others_2035,0.8787883744101482,,E13
+geo_base_10_weak_e01_others_2045,0.7331891598625492,,E13
+geo_base_10_weak_e01_P2035,3.8373589917286206,,E13
+geo_base_10_weak_e01_mine_2035,20.35790716667153,,E13
+geo_base_10_weak_e01_mine_2045,15.771094019019294,,E13
+geo_base_10_weak_e01_first_ceiling_year,2036.0,,E13
+geo_base_10_none_r2035,0.9991828191591576,,E13
+geo_base_10_none_r2045,0.9818038643651916,,E13
+geo_base_10_none_gap_share,0.0040536704653174,,E13
+geo_base_10_none_others_2035,0.8539026901101806,,E13
+geo_base_10_none_others_2045,0.6087225115055238,,E13
+geo_base_10_none_P2035,5.940000090469612,,E13
+geo_base_10_none_mine_2035,18.66345645475256,,E13
+geo_base_10_none_mine_2045,11.589969094030268,,E13
+geo_base_10_none_first_ceiling_year,2034.0,,E13
+geo_base_10_none_e002_r2035,0.9810281876475986,,E13
+geo_base_10_none_e002_r2045,0.9394546111905668,,E13
+geo_base_10_none_e002_gap_share,0.0278985727981135,,E13
+geo_base_10_none_e002_others_2035,0.8544744327332352,,E13
+geo_base_10_none_e002_others_2045,0.609155399001957,,E13
+geo_base_10_none_e002_P2035,5.923605511270315,,E13
+geo_base_10_none_e002_mine_2035,18.66345645475256,,E13
+geo_base_10_none_e002_mine_2045,11.589969094030268,,E13
+geo_base_10_none_e002_first_ceiling_year,2034.0,,E13
+geo_base_10_none_e01_r2035,0.9120448210168274,,E13
+geo_base_10_none_e01_r2045,0.7844787339985757,,E13
+geo_base_10_none_e01_gap_share,0.116340581490667,,E13
+geo_base_10_none_e01_others_2035,0.8546576371996875,,E13
+geo_base_10_none_e01_others_2045,0.6106835931113828,,E13
+geo_base_10_none_e01_P2035,5.937492333969018,,E13
+geo_base_10_none_e01_mine_2035,18.663456454752566,,E13
+geo_base_10_none_e01_mine_2045,11.589969094030268,,E13
+geo_base_10_none_e01_first_ceiling_year,2034.0,,E13
+geo_gap_liftoff_10_p0.9,8.030232934800109e-05,,E13
+geo_gap_liftoff_10_p0.95,0.236910252398466,,E13
+geo_gap_liftoff_10_p0.99,0.5666809294919201,,E13
+geo_gap_liftoff_10_p1.0,0.6183656153763675,,E13
+geo_liftoff_10_weak_r2035,0.9999960523746908,,E13
+geo_liftoff_10_weak_r2045,0.9943983099348666,,E13
+geo_liftoff_10_weak_gap_share,0.0007356634250947,,E13
+geo_liftoff_10_weak_others_2035,0.897181320338151,,E13
+geo_liftoff_10_weak_others_2045,0.729894694898441,,E13
+geo_liftoff_10_weak_P2035,5.564888765834111,,E13
+geo_liftoff_10_weak_mine_2035,20.550685797221053,,E13
+geo_liftoff_10_weak_mine_2045,15.825994129526611,,E13
+geo_liftoff_10_weak_first_ceiling_year,2035.0,,E13
+geo_liftoff_10_weak_e002_r2035,0.9853318036307868,,E13
+geo_liftoff_10_weak_e002_r2045,0.952880251769491,,E13
+geo_liftoff_10_weak_e002_gap_share,0.023826106821235,,E13
+geo_liftoff_10_weak_e002_others_2035,0.8986172490377643,,E13
+geo_liftoff_10_weak_e002_others_2045,0.7303233403653352,,E13
+geo_liftoff_10_weak_e002_P2035,5.592017568172723,,E13
+geo_liftoff_10_weak_e002_mine_2035,20.54333278670441,,E13
+geo_liftoff_10_weak_e002_mine_2045,15.817012035647386,,E13
+geo_liftoff_10_weak_e002_first_ceiling_year,2035.0,,E13
+geo_liftoff_10_weak_e01_r2035,0.9278650187089864,,E13
+geo_liftoff_10_weak_e01_r2045,0.8019074059143905,,E13
+geo_liftoff_10_weak_e01_gap_share,0.1092188147475806,,E13
+geo_liftoff_10_weak_e01_others_2035,0.9006897878547887,,E13
+geo_liftoff_10_weak_e01_others_2045,0.7319555406593935,,E13
+geo_liftoff_10_weak_e01_P2035,5.503544526156942,,E13
+geo_liftoff_10_weak_e01_mine_2035,20.515814988544427,,E13
+geo_liftoff_10_weak_e01_mine_2045,15.789349200419949,,E13
+geo_liftoff_10_weak_e01_first_ceiling_year,2035.0,,E13
+geo_liftoff_10_none_r2035,0.9999960523746908,,E13
+geo_liftoff_10_none_r2045,0.9802083393741264,,E13
+geo_liftoff_10_none_gap_share,0.0045807228423567,,E13
+geo_liftoff_10_none_others_2035,0.8483795249491414,,E13
+geo_liftoff_10_none_others_2045,0.6049789118415132,,E13
+geo_liftoff_10_none_P2035,6.112279478702514,,E13
+geo_liftoff_10_none_mine_2035,18.6634564547526,,E13
+geo_liftoff_10_none_mine_2045,11.589969094030268,,E13
+geo_liftoff_10_none_first_ceiling_year,2034.0,,E13
+geo_liftoff_10_none_e002_r2035,0.9795164547422208,,E13
+geo_liftoff_10_none_e002_r2045,0.9377536018470812,,E13
+geo_liftoff_10_none_e002_gap_share,0.0309510683604733,,E13
+geo_liftoff_10_none_e002_others_2035,0.8497863278032354,,E13
+geo_liftoff_10_none_e002_others_2045,0.6056076818020244,,E13
+geo_liftoff_10_none_e002_P2035,6.08939550833172,,E13
+geo_liftoff_10_none_e002_mine_2035,18.66345645475259,,E13
+geo_liftoff_10_none_e002_mine_2045,11.589969094030268,,E13
+geo_liftoff_10_none_e002_first_ceiling_year,2034.0,,E13
+geo_liftoff_10_none_e01_r2035,0.901963291196306,,E13
+geo_liftoff_10_none_e01_r2045,0.7824353495877613,,E13
+geo_liftoff_10_none_e01_gap_share,0.1282522895105189,,E13
+geo_liftoff_10_none_e01_others_2035,0.8556979619620229,,E13
+geo_liftoff_10_none_e01_others_2045,0.6078401853239798,,E13
+geo_liftoff_10_none_e01_P2035,5.992352919991568,,E13
+geo_liftoff_10_none_e01_mine_2035,18.663456454752573,,E13
+geo_liftoff_10_none_e01_mine_2045,11.589969094030268,,E13
+geo_liftoff_10_none_e01_first_ceiling_year,2034.0,,E13
+geo_yield2045_15,0.7335719644960256,,metal output relative to the project list in mid-2045
+geo_gap_base_15_p0.9,8.06769186261882e-05,,E13
+geo_gap_base_15_p0.95,0.0914503922634336,,E13
+geo_gap_base_15_p0.99,0.4396369043675744,,E13
+geo_gap_base_15_p1.0,0.4952928709212548,,E13
+geo_base_15_weak_r2035,0.9999977713993808,,E13
+geo_base_15_weak_r2045,0.9911849467957692,,E13
+geo_base_15_weak_gap_share,0.0014241090474683,,E13
+geo_base_15_weak_others_2035,0.8801218968950807,,E13
+geo_base_15_weak_others_2045,0.6933547193396449,,E13
+geo_base_15_weak_P2035,5.832098716896523,,E13
+geo_base_15_weak_mine_2035,19.59300380129152,,E13
+geo_base_15_weak_mine_2045,14.510505328760535,,E13
+geo_base_15_weak_first_ceiling_year,2035.0,,E13
+geo_base_15_weak_e002_r2035,0.98414606814898,,E13
+geo_base_15_weak_e002_r2045,0.949462491689434,,E13
+geo_base_15_weak_e002_gap_share,0.0240390707580319,,E13
+geo_base_15_weak_e002_others_2035,0.8803691587626271,,E13
+geo_base_15_weak_e002_others_2045,0.6936856357223992,,E13
+geo_base_15_weak_e002_P2035,5.79890999940789,,E13
+geo_base_15_weak_e002_mine_2035,19.588007490230304,,E13
+geo_base_15_weak_e002_mine_2045,14.506909605431336,,E13
+geo_base_15_weak_e002_first_ceiling_year,2035.0,,E13
+geo_base_15_weak_e01_r2035,0.9228336131679044,,E13
+geo_base_15_weak_e01_r2045,0.7953218011969753,,E13
+geo_base_15_weak_e01_gap_share,0.1078175553348026,,E13
+geo_base_15_weak_e01_others_2035,0.8818768234606538,,E13
+geo_base_15_weak_e01_others_2045,0.6947949636553029,,E13
+geo_base_15_weak_e01_P2035,5.692119255688168,,E13
+geo_base_15_weak_e01_mine_2035,19.569313345775388,,E13
+geo_base_15_weak_e01_mine_2045,14.490841024549848,,E13
+geo_base_15_weak_e01_first_ceiling_year,2035.0,,E13
+geo_base_15_none_r2035,0.9999977713993808,,E13
+geo_base_15_none_r2045,0.9766531584808256,,E13
+geo_base_15_none_gap_share,0.0057822438066611,,E13
+geo_base_15_none_others_2035,0.8188782057155268,,E13
+geo_base_15_none_others_2045,0.5726347127074273,,E13
+geo_base_15_none_P2035,6.959791157964398,,E13
+geo_base_15_none_mine_2035,17.697472088389382,,E13
+geo_base_15_none_mine_2045,10.44749394492111,,E13
+geo_base_15_none_first_ceiling_year,2034.0,,E13
+geo_base_15_none_e002_r2035,0.9781732193142284,,E13
+geo_base_15_none_e002_r2045,0.9336670031165452,,E13
+geo_base_15_none_e002_gap_share,0.0313607145210238,,E13
+geo_base_15_none_e002_others_2035,0.8203614295779574,,E13
+geo_base_15_none_e002_others_2045,0.5730761913297113,,E13
+geo_base_15_none_e002_P2035,6.892831564045819,,E13
+geo_base_15_none_e002_mine_2035,17.69747208838938,,E13
+geo_base_15_none_e002_mine_2045,10.44749394492111,,E13
+geo_base_15_none_e002_first_ceiling_year,2034.0,,E13
+geo_base_15_none_e01_r2035,0.8950983531028428,,E13
+geo_base_15_none_e01_r2045,0.7784596680032397,,E13
+geo_base_15_none_e01_gap_share,0.1260202148921261,,E13
+geo_base_15_none_e01_others_2035,0.8250569890648211,,E13
+geo_base_15_none_e01_others_2045,0.5746039572093344,,E13
+geo_base_15_none_e01_P2035,6.732863705072154,,E13
+geo_base_15_none_e01_mine_2035,17.697472088389368,,E13
+geo_base_15_none_e01_mine_2045,10.44749394492111,,E13
+geo_base_15_none_e01_first_ceiling_year,2033.0,,E13
+geo_gap_liftoff_15_p0.9,8.030232934800109e-05,,E13
+geo_gap_liftoff_15_p0.95,0.3159365814788483,,E13
+geo_gap_liftoff_15_p0.99,0.5897275022916969,,E13
+geo_gap_liftoff_15_p1.0,0.6305712464418022,,E13
+geo_liftoff_15_weak_r2035,0.9999960523746908,,E13
+geo_liftoff_15_weak_r2045,0.9904132756964414,,E13
+geo_liftoff_15_weak_gap_share,0.0015992086372324,,E13
+geo_liftoff_15_weak_others_2035,0.8804900801316804,,E13
+geo_liftoff_15_weak_others_2045,0.691081529060363,,E13
+geo_liftoff_15_weak_P2035,5.6426822697796215,,E13
+geo_liftoff_15_weak_mine_2035,19.757580616097297,,E13
+geo_liftoff_15_weak_mine_2045,14.539326319010888,,E13
+geo_liftoff_15_weak_first_ceiling_year,2034.0,,E13
+geo_liftoff_15_weak_e002_r2035,0.9817732676582954,,E13
+geo_liftoff_15_weak_e002_r2045,0.9484197616250308,,E13
+geo_liftoff_15_weak_e002_gap_share,0.0265769199285742,,E13
+geo_liftoff_15_weak_e002_others_2035,0.8811941736259161,,E13
+geo_liftoff_15_weak_e002_others_2045,0.6915351593265817,,E13
+geo_liftoff_15_weak_e002_P2035,5.633935958325287,,E13
+geo_liftoff_15_weak_e002_mine_2035,19.749134406777294,,E13
+geo_liftoff_15_weak_e002_mine_2045,14.533184965792252,,E13
+geo_liftoff_15_weak_e002_first_ceiling_year,2034.0,,E13
+geo_liftoff_15_weak_e01_r2035,0.9105432794050178,,E13
+geo_liftoff_15_weak_e01_r2045,0.7937644597092948,,E13
+geo_liftoff_15_weak_e01_gap_share,0.1191466906520759,,E13
+geo_liftoff_15_weak_e01_others_2035,0.8845461246413073,,E13
+geo_liftoff_15_weak_e01_others_2045,0.6931938257127082,,E13
+geo_liftoff_15_weak_e01_P2035,5.600054692761099,,E13
+geo_liftoff_15_weak_e01_mine_2035,19.718685566036328,,E13
+geo_liftoff_15_weak_e01_mine_2045,14.510983659429469,,E13
+geo_liftoff_15_weak_e01_first_ceiling_year,2034.0,,E13
+geo_liftoff_15_none_r2035,0.9999960523746908,,E13
+geo_liftoff_15_none_r2045,0.9750007103346526,,E13
+geo_liftoff_15_none_gap_share,0.0064688487439513,,E13
+geo_liftoff_15_none_others_2035,0.8143114232918776,,E13
+geo_liftoff_15_none_others_2045,0.5687072211752799,,E13
+geo_liftoff_15_none_P2035,7.221100698803061,,E13
+geo_liftoff_15_none_mine_2035,17.697472088389404,,E13
+geo_liftoff_15_none_mine_2045,10.44749394492111,,E13
+geo_liftoff_15_none_first_ceiling_year,2033.0,,E13
+geo_liftoff_15_none_e002_r2035,0.9766464600972046,,E13
+geo_liftoff_15_none_e002_r2045,0.9319467846469822,,E13
+geo_liftoff_15_none_e002_gap_share,0.0344855007046607,,E13
+geo_liftoff_15_none_e002_others_2035,0.8166409840005182,,E13
+geo_liftoff_15_none_e002_others_2045,0.5693382018651989,,E13
+geo_liftoff_15_none_e002_P2035,7.096281451434395,,E13
+geo_liftoff_15_none_e002_mine_2035,17.6974720883894,,E13
+geo_liftoff_15_none_e002_mine_2045,10.44749394492111,,E13
+geo_liftoff_15_none_e002_first_ceiling_year,2033.0,,E13
+geo_liftoff_15_none_e01_r2035,0.8893979080562385,,E13
+geo_liftoff_15_none_e01_r2045,0.7763327241648764,,E13
+geo_liftoff_15_none_e01_gap_share,0.1374991679184981,,E13
+geo_liftoff_15_none_e01_others_2035,0.8227048964862749,,E13
+geo_liftoff_15_none_e01_others_2045,0.571553739673004,,E13
+geo_liftoff_15_none_e01_P2035,6.86768515088549,,E13
+geo_liftoff_15_none_e01_mine_2035,17.69747208838938,,E13
+geo_liftoff_15_none_e01_mine_2045,10.44749394492111,,E13
+geo_liftoff_15_none_e01_first_ceiling_year,2033.0,,E13
+geo_yield2045_20,0.6608981736031139,,metal output relative to the project list in mid-2045
+geo_gap_base_20_p0.9,8.06769186261882e-05,,E13
+geo_gap_base_20_p0.95,0.1569953090916891,,E13
+geo_gap_base_20_p0.99,0.4605749632650264,,E13
+geo_gap_base_20_p1.0,0.5076458555099759,,E13
+geo_base_20_weak_r2035,0.9999977713993808,,E13
+geo_base_20_weak_r2045,0.9871651264085144,,E13
+geo_base_20_weak_gap_share,0.0024504261429793,,E13
+geo_base_20_weak_others_2035,0.8557086092017397,,E13
+geo_base_20_weak_others_2045,0.6553495792912168,,E13
+geo_base_20_weak_P2035,5.967251159564007,,E13
+geo_base_20_weak_mine_2035,18.824342916461813,,E13
+geo_base_20_weak_mine_2045,13.251726908390545,,E13
+geo_base_20_weak_first_ceiling_year,2034.0,,E13
+geo_base_20_weak_e002_r2035,0.9806166627969644,,E13
+geo_base_20_weak_e002_r2045,0.9449427399177937,,E13
+geo_base_20_weak_e002_gap_share,0.0267487743442885,,E13
+geo_base_20_weak_e002_others_2035,0.8564425912583751,,E13
+geo_base_20_weak_e002_others_2045,0.6555567106528922,,E13
+geo_base_20_weak_e002_P2035,5.948848171331488,,E13
+geo_base_20_weak_e002_mine_2035,18.81886896795092,,E13
+geo_base_20_weak_e002_mine_2045,13.24362331619236,,E13
+geo_base_20_weak_e002_first_ceiling_year,2034.0,,E13
+geo_base_20_weak_e01_r2035,0.9047873402096108,,E13
+geo_base_20_weak_e01_r2045,0.7885895861788836,,E13
+geo_base_20_weak_e01_gap_share,0.1173235350394094,,E13
+geo_base_20_weak_e01_others_2035,0.8600824664297076,,E13
+geo_base_20_weak_e01_others_2045,0.6567411932101702,,E13
+geo_base_20_weak_e01_P2035,5.8954256463707,,E13
+geo_base_20_weak_e01_mine_2035,18.79779800659339,,E13
+geo_base_20_weak_e01_mine_2045,13.234483651912443,,E13
+geo_base_20_weak_e01_first_ceiling_year,2034.0,,E13
+geo_base_20_none_r2035,0.9998111526276494,,E13
+geo_base_20_none_r2045,0.971632897118497,,E13
+geo_base_20_none_gap_share,0.007715248346218,,E13
+geo_base_20_none_others_2035,0.7945233479300885,,E13
+geo_base_20_none_others_2045,0.5395276078660994,,E13
+geo_base_20_none_P2035,8.203304495227808,,E13
+geo_base_20_none_mine_2035,16.776980916274876,,E13
+geo_base_20_none_mine_2045,9.412684220677932,,E13
+geo_base_20_none_first_ceiling_year,2033.0,,E13
+geo_base_20_none_e002_r2035,0.9747995501321708,,E13
+geo_base_20_none_e002_r2045,0.9283184225818352,,E13
+geo_base_20_none_e002_gap_share,0.034684922736739,,E13
+geo_base_20_none_e002_others_2035,0.7929596706598085,,E13
+geo_base_20_none_e002_others_2045,0.5399583629390128,,E13
+geo_base_20_none_e002_P2035,8.308645678079428,,E13
+geo_base_20_none_e002_mine_2035,16.776980916274884,,E13
+geo_base_20_none_e002_mine_2045,9.412684220677932,,E13
+geo_base_20_none_e002_first_ceiling_year,2033.0,,E13
+geo_base_20_none_e01_r2035,0.8812365571567854,,E13
+geo_base_20_none_e01_r2045,0.7735746275343385,,E13
+geo_base_20_none_e01_gap_share,0.1342620754350089,,E13
+geo_base_20_none_e01_others_2035,0.7976943856917562,,E13
+geo_base_20_none_e01_others_2045,0.5414683311393266,,E13
+geo_base_20_none_e01_P2035,8.000740673169163,,E13
+geo_base_20_none_e01_mine_2035,16.776980916274866,,E13
+geo_base_20_none_e01_mine_2045,9.412684220677932,,E13
+geo_base_20_none_e01_first_ceiling_year,2033.0,,E13
+geo_gap_liftoff_20_p0.9,0.0056994287538841,,E13
+geo_gap_liftoff_20_p0.95,0.3736666662933319,,E13
+geo_gap_liftoff_20_p0.99,0.6051276591023222,,E13
+geo_gap_liftoff_20_p1.0,0.6396058679093265,,E13
+geo_liftoff_20_weak_r2035,0.9999960523746908,,E13
+geo_liftoff_20_weak_r2045,0.986196249247755,,E13
+geo_liftoff_20_weak_gap_share,0.0027136387150111,,E13
+geo_liftoff_20_weak_others_2035,0.8571349978269491,,E13
+geo_liftoff_20_weak_others_2045,0.6528532457977173,,E13
+geo_liftoff_20_weak_P2035,5.979425199385194,,E13
+geo_liftoff_20_weak_mine_2035,18.98001107384364,,E13
+geo_liftoff_20_weak_mine_2045,13.27795853204237,,E13
+geo_liftoff_20_weak_first_ceiling_year,2034.0,,E13
+geo_liftoff_20_weak_e002_r2035,0.9789655757913578,,E13
+geo_liftoff_20_weak_e002_r2045,0.943812617269269,,E13
+geo_liftoff_20_weak_e002_gap_share,0.0293709183985626,,E13
+geo_liftoff_20_weak_e002_others_2035,0.8582299124594606,,E13
+geo_liftoff_20_weak_e002_others_2045,0.6531019109860486,,E13
+geo_liftoff_20_weak_e002_P2035,5.964626645107121,,E13
+geo_liftoff_20_weak_e002_mine_2035,18.97022192541233,,E13
+geo_liftoff_20_weak_e002_mine_2045,13.264705707050922,,E13
+geo_liftoff_20_weak_e002_first_ceiling_year,2034.0,,E13
+geo_liftoff_20_weak_e01_r2035,0.8980288544915396,,E13
+geo_liftoff_20_weak_e01_r2045,0.7872550390351896,,E13
+geo_liftoff_20_weak_e01_gap_share,0.1279531703328326,,E13
+geo_liftoff_20_weak_e01_others_2035,0.8635152190991643,,E13
+geo_liftoff_20_weak_e01_others_2045,0.6547647469567222,,E13
+geo_liftoff_20_weak_e01_P2035,5.896389830944219,,E13
+geo_liftoff_20_weak_e01_mine_2035,18.93534696797592,,E13
+geo_liftoff_20_weak_e01_mine_2045,13.24829884934465,,E13
+geo_liftoff_20_weak_e01_first_ceiling_year,2034.0,,E13
+geo_liftoff_20_none_r2035,0.9999114977423176,,E13
+geo_liftoff_20_none_r2045,0.969706286033285,,E13
+geo_liftoff_20_none_gap_share,0.0085600926419737,,E13
+geo_liftoff_20_none_others_2035,0.7926878769678852,,E13
+geo_liftoff_20_none_others_2045,0.5354601003709966,,E13
+geo_liftoff_20_none_P2035,8.444243339368766,,E13
+geo_liftoff_20_none_mine_2035,16.776980916274887,,E13
+geo_liftoff_20_none_mine_2045,9.412684220677932,,E13
+geo_liftoff_20_none_first_ceiling_year,2033.0,,E13
+geo_liftoff_20_none_e002_r2035,0.9736144104401512,,E13
+geo_liftoff_20_none_e002_r2045,0.9264170939355492,,E13
+geo_liftoff_20_none_e002_gap_share,0.0378964990198829,,E13
+geo_liftoff_20_none_e002_others_2035,0.7893306143830322,,E13
+geo_liftoff_20_none_e002_others_2045,0.5360990565641499,,E13
+geo_liftoff_20_none_e002_P2035,8.669947112024847,,E13
+geo_liftoff_20_none_e002_mine_2035,16.776980916274898,,E13
+geo_liftoff_20_none_e002_mine_2045,9.412684220677932,,E13
+geo_liftoff_20_none_e002_first_ceiling_year,2033.0,,E13
+geo_liftoff_20_none_e01_r2035,0.8762254492389429,,E13
+geo_liftoff_20_none_e01_r2045,0.7714083961204089,,E13
+geo_liftoff_20_none_e01_gap_share,0.1456485688252173,,E13
+geo_liftoff_20_none_e01_others_2035,0.7979394097122635,,E13
+geo_liftoff_20_none_e01_others_2045,0.538334021784886,,E13
+geo_liftoff_20_none_e01_P2035,8.077752576943404,,E13
+geo_liftoff_20_none_e01_mine_2035,16.776980916274873,,E13
+geo_liftoff_20_none_e01_mine_2045,9.412684220677932,,E13
+geo_liftoff_20_none_e01_first_ceiling_year,2033.0,,E13
+geo_yield2045_30,0.5355753156906679,,metal output relative to the project list in mid-2045
+geo_gap_base_30_p0.9,8.06769186261882e-05,,E13
+geo_gap_base_30_p0.95,0.2505598096683657,,E13
+geo_gap_base_30_p0.99,0.4870482407213887,,E13
+geo_gap_base_30_p1.0,0.5238828587111174,,E13
+geo_base_30_weak_r2035,0.999876784975806,,E13
+geo_base_30_weak_r2045,0.9783202324216084,,E13
+geo_base_30_weak_gap_share,0.0052124044020371,,E13
+geo_base_30_weak_others_2035,0.8106542426130111,,E13
+geo_base_30_weak_others_2045,0.5841419123881614,,E13
+geo_base_30_weak_P2035,7.374638765732818,,E13
+geo_base_30_weak_mine_2035,17.34018957902847,,E13
+geo_base_30_weak_mine_2045,10.919876495127411,,E13
+geo_base_30_weak_first_ceiling_year,2033.0,,E13
+geo_base_30_weak_e002_r2035,0.9750530450856768,,E13
+geo_base_30_weak_e002_r2045,0.934863980805588,,E13
+geo_base_30_weak_e002_gap_share,0.0324162108450123,,E13
+geo_base_30_weak_e002_others_2035,0.8103125828507972,,E13
+geo_base_30_weak_e002_others_2045,0.584399159426209,,E13
+geo_base_30_weak_e002_P2035,7.386728092748775,,E13
+geo_base_30_weak_e002_mine_2035,17.33242189437086,,E13
+geo_base_30_weak_e002_mine_2045,10.91523960605239,,E13
+geo_base_30_weak_e002_first_ceiling_year,2033.0,,E13
+geo_base_30_weak_e01_r2035,0.8817347271246809,,E13
+geo_base_30_weak_e01_r2045,0.7782142022942888,,E13
+geo_base_30_weak_e01_gap_share,0.1327240308424619,,E13
+geo_base_30_weak_e01_others_2035,0.8123887264604042,,E13
+geo_base_30_weak_e01_others_2045,0.585513467812892,,E13
+geo_base_30_weak_e01_P2035,7.3008557419297615,,E13
+geo_base_30_weak_e01_mine_2035,17.307762640778563,,E13
+geo_base_30_weak_e01_mine_2045,10.905493567144214,,E13
+geo_base_30_weak_e01_first_ceiling_year,2033.0,,E13
+geo_base_30_none_r2035,0.9977757140349685,,E13
+geo_base_30_none_r2045,0.9617207948596634,,E13
+geo_base_30_none_gap_share,0.0119187190784325,,E13
+geo_base_30_none_others_2035,0.7465279429076938,,E13
+geo_base_30_none_others_2045,0.4813675862201973,,E13
+geo_base_30_none_P2035,10.0,,E13
+geo_base_30_none_mine_2035,15.064836998299148,,E13
+geo_base_30_none_mine_2045,7.628187778257622,,E13
+geo_base_30_none_first_ceiling_year,2032.0,,E13
+geo_base_30_none_e002_r2035,0.9670919170639048,,E13
+geo_base_30_none_e002_r2045,0.9181083781864112,,E13
+geo_base_30_none_e002_gap_share,0.0410994306555375,,E13
+geo_base_30_none_e002_others_2035,0.7490937528416568,,E13
+geo_base_30_none_e002_others_2045,0.4817976857091126,,E13
+geo_base_30_none_e002_P2035,10.0,,E13
+geo_base_30_none_e002_mine_2035,15.064836998299148,,E13
+geo_base_30_none_e002_mine_2045,7.628187778257622,,E13
+geo_base_30_none_e002_first_ceiling_year,2032.0,,E13
+geo_base_30_none_e01_r2035,0.8546508025126721,,E13
+geo_base_30_none_e01_r2045,0.7628278718894701,,E13
+geo_base_30_none_e01_gap_share,0.1484789062882921,,E13
+geo_base_30_none_e01_others_2035,0.752387892545544,,E13
+geo_base_30_none_e01_others_2045,0.4833423010405236,,E13
+geo_base_30_none_e01_P2035,10.0,,E13
+geo_base_30_none_e01_mine_2035,15.064836998299148,,E13
+geo_base_30_none_e01_mine_2045,7.628187778257622,,E13
+geo_base_30_none_e01_first_ceiling_year,2032.0,,E13
+geo_gap_liftoff_30_p0.9,0.1116067140288349,,E13
+geo_gap_liftoff_30_p0.95,0.4491073957258752,,E13
+geo_gap_liftoff_30_p0.99,0.6245362680021369,,E13
+geo_gap_liftoff_30_p1.0,0.6514911752994943,,E13
+geo_liftoff_30_weak_r2035,0.9998762702696956,,E13
+geo_liftoff_30_weak_r2045,0.9768992929812216,,E13
+geo_liftoff_30_weak_gap_share,0.0057306224455043,,E13
+geo_liftoff_30_weak_others_2035,0.8116575240606938,,E13
+geo_liftoff_30_weak_others_2045,0.5811881423682638,,E13
+geo_liftoff_30_weak_P2035,7.383592084592994,,E13
+geo_liftoff_30_weak_mine_2035,17.489266650429403,,E13
+geo_liftoff_30_weak_mine_2045,10.938126697655678,,E13
+geo_liftoff_30_weak_first_ceiling_year,2033.0,,E13
+geo_liftoff_30_weak_e002_r2035,0.9743060165250824,,E13
+geo_liftoff_30_weak_e002_r2045,0.9334660865524088,,E13
+geo_liftoff_30_weak_e002_gap_share,0.0350924600942381,,E13
+geo_liftoff_30_weak_e002_others_2035,0.8113143120135617,,E13
+geo_liftoff_30_weak_e002_others_2045,0.581639353059478,,E13
+geo_liftoff_30_weak_e002_P2035,7.396965542044768,,E13
+geo_liftoff_30_weak_e002_mine_2035,17.4771499449528,,E13
+geo_liftoff_30_weak_e002_mine_2045,10.933565079685492,,E13
+geo_liftoff_30_weak_e002_first_ceiling_year,2033.0,,E13
+geo_liftoff_30_weak_e01_r2035,0.8788208029389291,,E13
+geo_liftoff_30_weak_e01_r2045,0.7765643011482302,,E13
+geo_liftoff_30_weak_e01_gap_share,0.1429129562416758,,E13
+geo_liftoff_30_weak_e01_others_2035,0.8140040508228742,,E13
+geo_liftoff_30_weak_e01_others_2045,0.583216482117227,,E13
+geo_liftoff_30_weak_e01_P2035,7.28112962686312,,E13
+geo_liftoff_30_weak_e01_mine_2035,17.430208651135242,,E13
+geo_liftoff_30_weak_e01_mine_2045,10.918077297864446,,E13
+geo_liftoff_30_weak_e01_first_ceiling_year,2033.0,,E13
+geo_liftoff_30_none_r2035,0.9970407286358282,,E13
+geo_liftoff_30_none_r2045,0.9594057094247253,,E13
+geo_liftoff_30_none_gap_share,0.0131344443037821,,E13
+geo_liftoff_30_none_others_2035,0.7403575583094795,,E13
+geo_liftoff_30_none_others_2045,0.4771598150828887,,E13
+geo_liftoff_30_none_P2035,10.0,,E13
+geo_liftoff_30_none_mine_2035,15.064836998299148,,E13
+geo_liftoff_30_none_mine_2045,7.628187778257622,,E13
+geo_liftoff_30_none_first_ceiling_year,2032.0,,E13
+geo_liftoff_30_none_e002_r2035,0.9655269682767256,,E13
+geo_liftoff_30_none_e002_r2045,0.9158336945145268,,E13
+geo_liftoff_30_none_e002_gap_share,0.044556121069337,,E13
+geo_liftoff_30_none_e002_others_2035,0.7401235280857082,,E13
+geo_liftoff_30_none_e002_others_2045,0.4777933898247264,,E13
+geo_liftoff_30_none_e002_P2035,10.0,,E13
+geo_liftoff_30_none_e002_mine_2035,15.064836998299148,,E13
+geo_liftoff_30_none_e002_mine_2045,7.628187778257622,,E13
+geo_liftoff_30_none_e002_first_ceiling_year,2032.0,,E13
+geo_liftoff_30_none_e01_r2035,0.851444172167715,,E13
+geo_liftoff_30_none_e01_r2045,0.7610688618118853,,E13
+geo_liftoff_30_none_e01_gap_share,0.1594691438184939,,E13
+geo_liftoff_30_none_e01_others_2035,0.7452752896197127,,E13
+geo_liftoff_30_none_e01_others_2045,0.4800553992997732,,E13
+geo_liftoff_30_none_e01_P2035,10.0,,E13
+geo_liftoff_30_none_e01_mine_2035,15.064836998299148,,E13
+geo_liftoff_30_none_e01_mine_2045,7.628187778257622,,E13
+geo_liftoff_30_none_e01_first_ceiling_year,2032.0,,E13
+trade_base_0_p0.9,8.06769186261882e-05,,E14
+trade_base_0_p0.95,8.06769186261882e-05,,E14
+trade_base_0_p0.99,0.2593491464784712,,E14
+trade_base_0_p1.0,0.3916490211185394,,E14
+trade_base_0_announced_strong_min_ratio,0.999993302477618,,E14
+trade_base_0_announced_strong_price_peak,1.1422450888871774,,E14
+trade_base_0_announced_strong_others_window,1.0634966819043177,,E14
+trade_base_0_announced_weak_min_ratio,0.999993302477618,,E14
+trade_base_0_announced_weak_price_peak,1.668303820850982,,E14
+trade_base_0_announced_weak_others_window,0.9822239657433344,,E14
+trade_base_10_p0.9,8.06769186261882e-05,,E14
+trade_base_10_p0.95,0.0193457636055037,,E14
+trade_base_10_p0.99,0.3007485462175459,,E14
+trade_base_10_p1.0,0.3973781422024289,,E14
+trade_base_10_announced_strong_min_ratio,0.999993302477618,,E14
+trade_base_10_announced_strong_price_peak,1.48815284493533,,E14
+trade_base_10_announced_strong_others_window,1.0193252508994086,,E14
+trade_base_10_announced_weak_min_ratio,0.999993302477618,,E14
+trade_base_10_announced_weak_price_peak,2.222319316874473,,E14
+trade_base_10_announced_weak_others_window,0.9330303872200548,,E14
+trade_base_20_p0.9,8.06769186261882e-05,,E14
+trade_base_20_p0.95,0.0193457636055037,,E14
+trade_base_20_p0.99,0.3007485462175459,,E14
+trade_base_20_p1.0,0.3973781422024289,,E14
+trade_base_20_announced_strong_min_ratio,0.999993302477618,,E14
+trade_base_20_announced_strong_price_peak,4.454925936244809,,E14
+trade_base_20_announced_strong_others_window,0.9673492571677048,,E14
+trade_base_20_announced_weak_min_ratio,0.999993302477618,,E14
+trade_base_20_announced_weak_price_peak,10.0,,E14
+trade_base_20_announced_weak_others_window,0.91270119021093,,E14
+trade_base_30_p0.9,8.06769186261882e-05,,E14
+trade_base_30_p0.95,0.0193457636055037,,E14
+trade_base_30_p0.99,0.3007485462175459,,E14
+trade_base_30_p1.0,0.3973781422024289,,E14
+trade_base_30_announced_strong_min_ratio,0.9996329981715542,,E14
+trade_base_30_announced_strong_price_peak,10.0,,E14
+trade_base_30_announced_strong_others_window,0.9081722537029184,,E14
+trade_base_30_announced_weak_min_ratio,0.9989297139958524,,E14
+trade_base_30_announced_weak_price_peak,10.0,,E14
+trade_base_30_announced_weak_others_window,0.8543542563214345,,E14
+power_base_1yr_25_r2030,0.9660371948276636,,E14
+power_base_1yr_25_gap_share,0.017403588070479,,E14
+power_base_1yr_25_idle_max_GW,2.5576762416271777,,E14
+power_base_1yr_50_r2030,0.932079273163877,,E14
+power_base_1yr_50_gap_share,0.0347241732511989,,E14
+power_base_1yr_50_idle_max_GW,5.115352483254362,,E14
+power_base_1yr_100_r2030,0.8641634298363039,,E14
+power_base_1yr_100_gap_share,0.0693653436126385,,E14
+power_base_1yr_100_idle_max_GW,10.230704966508725,,E14
+power_base_2yr_25_r2030,0.9328491227553486,,E14
+power_base_2yr_25_gap_share,0.0340117507775919,,E14
+power_base_2yr_25_idle_max_GW,5.022521166365941,,E14
+power_base_2yr_50_r2030,0.8657031290192472,,E14
+power_base_2yr_50_gap_share,0.0679404986654246,,E14
+power_base_2yr_50_idle_max_GW,10.045042332731882,,E14
+power_base_2yr_100_r2030,0.7314111415470441,,E14
+power_base_2yr_100_gap_share,0.1357979944410901,,E14
+power_base_2yr_100_idle_max_GW,20.090084665463763,,E14
+power_base_3yr_25_r2030,0.8984111171052499,,E14
+power_base_3yr_25_gap_share,0.0499732938837543,,E14
+power_base_3yr_25_idle_max_GW,7.544542050413696,,E14
+power_base_3yr_50_r2030,0.7968271177190497,,E14
+power_base_3yr_50_gap_share,0.0998635848777493,,E14
+power_base_3yr_50_idle_max_GW,15.0890841008274,,E14
+power_base_3yr_100_r2030,0.5936591189466492,,E14
+power_base_3yr_100_gap_share,0.1996441668657395,,E14
+power_base_3yr_100_idle_max_GW,30.1781682016548,,E14
+power_base_4yr_25_r2030,0.8657070598794235,,E14
+power_base_4yr_25_gap_share,0.0653575831007746,,E14
+power_base_4yr_25_idle_max_GW,9.973439676518597,,E14
+power_base_4yr_50_r2030,0.7314190032673971,,E14
+power_base_4yr_50_gap_share,0.1306321633117901,,E14
+power_base_4yr_50_idle_max_GW,19.94687935303719,,E14
+power_base_4yr_100_r2030,0.462842890043344,,E14
+power_base_4yr_100_gap_share,0.2611813237338209,,E14
+power_base_4yr_100_idle_max_GW,39.89375870607437,,E14
+trade_liftoff_0_p0.9,8.030232934800109e-05,,E14
+trade_liftoff_0_p0.95,0.0158602267663089,,E14
+trade_liftoff_0_p0.99,0.4559220946515955,,E14
+trade_liftoff_0_p1.0,0.5545296005234175,,E14
+trade_liftoff_0_announced_strong_min_ratio,0.9999932867315924,,E14
+trade_liftoff_0_announced_strong_price_peak,1.168647789223331,,E14
+trade_liftoff_0_announced_strong_others_window,1.0549068065427962,,E14
+trade_liftoff_0_announced_weak_min_ratio,0.9999932867315924,,E14
+trade_liftoff_0_announced_weak_price_peak,1.856026140132771,,E14
+trade_liftoff_0_announced_weak_others_window,0.9722957021706988,,E14
+trade_liftoff_10_p0.9,8.030232934800109e-05,,E14
+trade_liftoff_10_p0.95,0.2274666717196856,,E14
+trade_liftoff_10_p0.99,0.487621249909254,,E14
+trade_liftoff_10_p1.0,0.5587389593164752,,E14
+trade_liftoff_10_announced_strong_min_ratio,0.9999932867315924,,E14
+trade_liftoff_10_announced_strong_price_peak,1.5815074912847653,,E14
+trade_liftoff_10_announced_strong_others_window,1.01062964016601,,E14
+trade_liftoff_10_announced_weak_min_ratio,0.9999932867315924,,E14
+trade_liftoff_10_announced_weak_price_peak,2.454234301617448,,E14
+trade_liftoff_10_announced_weak_others_window,0.9239529679443804,,E14
+trade_liftoff_20_p0.9,0.0076327880240186,,E14
+trade_liftoff_20_p0.95,0.2274666717196856,,E14
+trade_liftoff_20_p0.99,0.4876212499092539,,E14
+trade_liftoff_20_p1.0,0.5587389593164752,,E14
+trade_liftoff_20_announced_strong_min_ratio,0.9999932867315924,,E14
+trade_liftoff_20_announced_strong_price_peak,5.0515221069885925,,E14
+trade_liftoff_20_announced_strong_others_window,0.957380370758142,,E14
+trade_liftoff_20_announced_weak_min_ratio,0.9999932867315924,,E14
+trade_liftoff_20_announced_weak_price_peak,10.0,,E14
+trade_liftoff_20_announced_weak_others_window,0.9035123268950164,,E14
+trade_liftoff_30_p0.9,0.0076327880240186,,E14
+trade_liftoff_30_p0.95,0.2274666717196855,,E14
+trade_liftoff_30_p0.99,0.4876212499092542,,E14
+trade_liftoff_30_p1.0,0.5587389593164753,,E14
+trade_liftoff_30_announced_strong_min_ratio,0.9992051058179208,,E14
+trade_liftoff_30_announced_strong_price_peak,10.0,,E14
+trade_liftoff_30_announced_strong_others_window,0.8993393903750253,,E14
+trade_liftoff_30_announced_weak_min_ratio,0.998447913927188,,E14
+trade_liftoff_30_announced_weak_price_peak,10.0,,E14
+trade_liftoff_30_announced_weak_others_window,0.8458106899204432,,E14
+power_liftoff_1yr_25_r2030,0.9552765871160268,,E14
+power_liftoff_1yr_25_gap_share,0.0185954478485809,,E14
+power_liftoff_1yr_25_idle_max_GW,4.411082044495998,,E14
+power_liftoff_1yr_50_r2030,0.9105581590862598,,E14
+power_liftoff_1yr_50_gap_share,0.0371080729174161,,E14
+power_liftoff_1yr_50_idle_max_GW,8.822164088991983,,E14
+power_liftoff_1yr_100_r2030,0.8211213030267256,,E14
+power_liftoff_1yr_100_gap_share,0.0741333230550867,,E14
+power_liftoff_1yr_100_idle_max_GW,17.64432817798398,,E14
+power_liftoff_2yr_25_r2030,0.9174786704067276,,E14
+power_liftoff_2yr_25_gap_share,0.0364540899319862,,E14
+power_liftoff_2yr_25_idle_max_GW,8.528161090339978,,E14
+power_liftoff_2yr_50_r2030,0.8349623256676609,,E14
+power_liftoff_2yr_50_gap_share,0.0728253570842268,,E14
+power_liftoff_2yr_50_idle_max_GW,17.056322180679956,,E14
+power_liftoff_2yr_100_r2030,0.6699296361895278,,E14
+power_liftoff_2yr_100_gap_share,0.1455678913887081,,E14
+power_liftoff_2yr_100_idle_max_GW,34.112644361359926,,E14
+power_liftoff_3yr_25_r2030,0.8860567519155154,,E14
+power_liftoff_3yr_25_gap_share,0.0537340292520064,,E14
+power_liftoff_3yr_25_idle_max_GW,12.624261814760048,,E14
+power_liftoff_3yr_50_r2030,0.7721184886852366,,E14
+power_liftoff_3yr_50_gap_share,0.1073852357242673,,E14
+power_liftoff_3yr_50_idle_max_GW,25.24852362952008,,E14
+power_liftoff_3yr_100_r2030,0.5442419622246791,,E14
+power_liftoff_3yr_100_gap_share,0.214687648668789,,E14
+power_liftoff_3yr_100_idle_max_GW,50.49704725904016,,E14
+power_liftoff_4yr_25_r2030,0.856172847414624,,E14
+power_liftoff_4yr_25_gap_share,0.0705099104712268,,E14
+power_liftoff_4yr_25_idle_max_GW,16.491789275005317,,E14
+power_liftoff_4yr_50_r2030,0.712350679683454,,E14
+power_liftoff_4yr_50_gap_share,0.1409369981627081,,E14
+power_liftoff_4yr_50_idle_max_GW,32.98357855001062,,E14
+power_liftoff_4yr_100_r2030,0.424706344221114,,E14
+power_liftoff_4yr_100_gap_share,0.2817911735456705,,E14
+power_liftoff_4yr_100_idle_max_GW,65.96715710002124,,E14
+trade_min_ratio,0.998447913927188,,E14

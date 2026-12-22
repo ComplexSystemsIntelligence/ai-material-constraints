@@ -1,0 +1,9 @@
+# versions with which the reported results were produced (Python 3.11)
+numpy==2.4.6
+scipy==1.17.1
+pandas==2.3.3
+matplotlib==3.11.2
+SALib==1.6.0
+pytest==9.2.0
+nbformat==5.11.1
+pymupdf==2.0

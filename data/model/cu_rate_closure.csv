@@ -1,0 +1,15 @@
+param,value
+beta,0.39701455630289684
+cov_star,0.37954644741544485
+cal_cost,2.223379525166682
+level_rule_cal_cost,0.9273563092876214
+hold_mape_price,0.3328
+hold_mape_stocks,0.8512
+full_cal_cost,1.3408316038035766
+full_hold_mape_price,0.222
+full_hold_mape_usage,0.0187
+full_hold_mape_mine,0.0315
+full_beta,0.9999999830675521
+full_cov_star,0.3213020794487535
+level_rule_free_parameters,9.0
+rate_rule_free_parameters,8.0

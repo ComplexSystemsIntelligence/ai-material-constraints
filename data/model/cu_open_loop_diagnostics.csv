@@ -1,0 +1,13 @@
+quantity,estimate,std_error,r2
+"demand, open loop: long-run price elasticity",0.09265981030324953,0.03422169743626463,0.6303896233774682
+price change on lagged coverage (rate rule): slope,0.14904570998024075,0.4730731616285247,0.005805036793868901
+log price on log coverage (level rule): slope,-1.410372162037612,0.25174791588692147,0.6355240863273255
+"level rule, hold-out 2016-2025: mean abs. error of price",0.146839426514392,,
+capacity growth on log price lagged 1-3 yr: slope,-0.007653861405542936,0.005456683729880951,0.06791932509957432
+capacity growth on log price lagged 3-6 yr: slope,-0.009391134365100053,0.005492877324532899,0.09768557663426669
+capacity growth on log price lagged 5-10 yr: slope,-0.005553472122154217,0.0061234740264499215,0.029562241065827166
+utilisation on log price (with trend): slope,-0.051135645324279236,0.016586645056688783,0.8102887457684051
+"calibrated reference trend of mine capacity, 1/yr",0.02515000624160067,,
+"secondary refined output / end-of-life outflow, 2016-2025 mean",0.30023800911905546,,
+"in-use stock 2010, Mt (literature 350)",278.1070402393617,,
+"in-use stock 2020, Mt (literature 470)",360.6931040496254,,

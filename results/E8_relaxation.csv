@@ -1,0 +1,24 @@
+setting,relaxation,extra_Mt,gain_GWyr,dual_prediction_GWyr
+"envelope, competing uses fully protected",copper potential +0.1%,0.5708488624766452,22.847392015605465,21.704401996826867
+"envelope, competing uses fully protected",copper potential +1.0%,5.708488624766452,250.15121421364097,217.04401996826869
+"envelope, competing uses fully protected",value of 1 Mt of extra copper in a surplus quarter,1.0,216.50378889335335,216.50378889335335
+"envelope, competing uses fully protected","reference: served, desired, gap (GW-years); surplus quarters",14.0,1138.218521933553,1870.9898750000027
+"finite intervention, base","least additional copper for the ample-supply path, injected in surplus quarters",5.242796744376175,732.620407368554,1135.0853595551796
+"finite intervention, base","least additional copper for the ample-supply path, injected in any quarter",5.242796744376175,732.620407368554,1135.0853595551796
+"finite intervention, base",copper of the AI capacity not built (ample supply minus protected bound),5.242799617251422,732.620407368554,
+"finite intervention, base",cumulative supply potential (Mt); gap left without intervention (GW-years),570.8488624766452,732.7713530664495,0.15094569789579726
+"bound against simulation, base",protect 1: quarters with simulated capacity above the optimal path; largest excess (GW); simulated GW-years,5.0,7.726343146037301,378.86308342762004
+"bound against simulation, base",protect 0.99: quarters with simulated capacity above the optimal path; largest excess (GW); simulated GW-years,4.0,8.109996725755721,389.6479758406658
+"finite intervention, liftoff","least additional copper for the ample-supply path, injected in surplus quarters",9.252079955404618,1417.1921344777736,2010.6120934452372
+"finite intervention, liftoff","least additional copper for the ample-supply path, injected in any quarter",9.252079955404616,1417.1921344777736,2010.6120934452367
+"finite intervention, liftoff",copper of the AI capacity not built (ample supply minus protected bound),9.252081316560648,1417.1921344777736,
+"finite intervention, liftoff",cumulative supply potential (Mt); gap left without intervention (GW-years),570.8488624766452,1417.397390088887,0.2052556111134205
+"bound against simulation, liftoff",protect 1: quarters with simulated capacity above the optimal path; largest excess (GW); simulated GW-years,4.0,6.01733492998903,347.1232428830407
+"bound against simulation, liftoff",protect 0.99: quarters with simulated capacity above the optimal path; largest excess (GW); simulated GW-years,4.0,8.109996725755721,357.39068146371824
+"B1 simulation, AI as residual user",mined copper +0.1%,,12.221088077284833,
+"B1 simulation, AI as residual user",mined copper +1%,,96.45879461234074,
+"B1 simulation, AI as residual user",AI copper intensity -1%,,1.8715674371438809,
+"B1 simulation, AI as residual user",AI copper intensity -10%,,23.97038377442152,
+"B1 simulation, AI as residual user",protected share of competing uses -1 pp,,10.784892413045782,
+"B1 simulation, AI as residual user",hardware life +1 yr (larger stock per shipment),,70.38786246260372,
+"B1 simulation, AI as residual user",site lead time -1 quarter,,0.0008111534846193535,

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this model or data, please cite the article and this repository."
+title: "Material constraints on AI infrastructure growth: model, data and reproduction notebook"
+type: software
+authors:
+  - family-names: Abonyi
+    given-names: János
+    orcid: "https://orcid.org/0000-0001-8593-1493"
+    affiliation: "HUN-REN–PE Complex Systems Monitoring Research Group, University of Pannonia"
+  - family-names: Gelencsér
+    given-names: András
+    affiliation: "HUN-REN–PE Air Chemistry Research Group, University of Pannonia"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: MIT
+repository-code: "https://github.com/ComplexSystemsIntelligence/ai-material-constraints"
